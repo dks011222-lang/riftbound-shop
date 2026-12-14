@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>0가보자0의 리프트바운드 판매창</title>
+<meta name="description" content="리프트바운드 카드 싱글 판매 — 오리진·스피릿포지드·증명의 전장·쿠튀르·등급 카드, 노말/포일 가격과 주문서">
+<meta name="theme-color" content="#12101c">
+<style>
+  :root{
+    --paper:#f2ece1;
+    --paper-2:#e8e0d1;
+    --card:#fffdf7;
+    --ink:#16141f;
+    --muted:#6d6878;
+    --line:#dcd3c2;
+    --accent:#5b3df5;
+    --accent-ink:#fff;
+    --gold:#b8860b;
+    --gold-soft:#f6e7b4;
+    --ok:#0b7a53;
+    --warn:#a3541f;
+    --tile-shadow:0 1px 0 rgba(22,20,31,.06), 0 10px 22px -14px rgba(22,20,31,.4);
+    --display:"Black Han Sans", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    --sans:"Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0d0b15;
+      --paper-2:#15121f;
+      --card:#181527;
+      --ink:#f3f0ea;
+      --muted:#9c97ad;
+      --line:#2a2438;
+      --accent:#8f7bff;
+      --accent-ink:#0d0b15;
+      --gold:#e8c063;
+      --gold-soft:#3a2f14;
+      --ok:#43d39b;
+      --warn:#f0a86a;
+      --tile-shadow:0 1px 0 rgba(255,255,255,.04), 0 14px 26px -18px rgba(0,0,0,.9);
+    }
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{
+    background:
+      radial-gradient(120% 60% at 50% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%),
+      var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    line-height:1.45;
+    padding-bottom:calc(104px + env(safe-area-inset-bottom));
+    -webkit-text-size-adjust:100%;
+  }
+  .mono{font-family:var(--mono); font-variant-numeric:tabular-nums}
+  button{font:inherit; color:inherit; cursor:pointer}
+  a{color:inherit}
+
+  /* ---------- 간판 ---------- */
+  .sign{position:relative; overflow:hidden; border-bottom:1px solid var(--line)}
+  .sign::before{
+    content:""; position:absolute; inset:0;
+    background:repeating-linear-gradient(115deg,
+      color-mix(in srgb, var(--accent) 9%, transparent) 0 2px, transparent 2px 14px);
+    opacity:.9; pointer-events:none;
+  }
+  .sign-in{position:relative; max-width:1080px; margin:0 auto; padding:22px 16px 18px}
+  .kicker{
+    margin:0 0 6px; font-family:var(--mono); font-size:11px; letter-spacing:.22em;
+    text-transform:uppercase; color:var(--muted)
+  }
+  h1{
+    margin:0; font-family:var(--display); font-weight:400;
+    font-size:clamp(27px, 8.4vw, 44px); line-height:1.1; letter-spacing:-.01em;
+  }
+  h1 em{font-style:normal; color:var(--accent)}
+  .shopstats{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .stat{
+    display:flex; align-items:baseline; gap:6px;
+    padding:7px 11px; border:1px solid var(--line); border-radius:999px;
+    background:color-mix(in srgb, var(--card) 70%, transparent);
+    font-size:12px; color:var(--muted)
+  }
+  .stat b{font-family:var(--mono); font-size:14px; color:var(--ink)}
+
+  /* ---------- 안내 띠 ---------- */
+  .banner{
+    position:relative; z-index:1;
+    display:flex; gap:9px; align-items:flex-start;
+    margin:12px 16px 0; padding:11px 13px;
+    border:1px solid color-mix(in srgb, var(--gold) 55%, var(--line));
+    border-radius:12px;
+    background:color-mix(in srgb, var(--gold-soft) 65%, var(--card));
+    color:var(--ink); font-size:12.5px; line-height:1.5;
+  }
+  .banner b{color:var(--gold)}
+  .banner p{margin:0}
+  @media (min-width:760px){ .banner{max-width:1048px; margin-left:auto; margin-right:auto} }
+
+  /* ---------- 배송 규칙 ---------- */
+  .rules{
+    display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px;
+    scrollbar-width:none
+  }
+  .rules::-webkit-scrollbar{display:none}
+  .rules div{
+    flex:0 0 auto; padding:8px 12px; border-radius:11px;
+    background:var(--paper-2); border:1px solid var(--line);
+    font-size:11.5px; color:var(--muted); white-space:nowrap
+  }
+  .rules b{color:var(--ink); font-weight:700}
+  @media (min-width:760px){ .rules{max-width:1080px; margin:0 auto} }
+
+  /* ---------- 도구 모음 ---------- */
+  .toolbar{position:sticky; top:0; z-index:30; padding:10px 0 8px; background:color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .toolbar-in{max-width:1080px; margin:0 auto; padding:0 16px; display:grid; gap:8px; min-width:0}
+  .searchrow{display:flex; gap:8px; align-items:center; min-width:0}
+  .search{
+    flex:1 1 auto; min-width:0; display:flex; align-items:center; gap:8px;
+    padding:0 12px; height:42px; border-radius:12px;
+    background:var(--card); border:1px solid var(--line)
+  }
+  .search svg{flex:0 0 auto; opacity:.5}
+  .search input{flex:1 1 auto; min-width:0; border:0; background:transparent; color:var(--ink); font-size:15px; outline:none; padding:0}
+  .search input::placeholder{color:var(--muted)}
+  .clear{border:0; background:var(--paper-2); border-radius:9px; width:26px; height:26px; flex:0 0 auto; display:none; place-items:center; font-size:13px}
+  .search.has .clear{display:grid}
+
+  .tabs{display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; scrollbar-width:none; min-width:0}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card);
+    padding:8px 13px; border-radius:999px; font-size:13px; color:var(--muted); font-weight:600;
+    transition:transform .12s ease, background .15s, color .15s, border-color .15s
+  }
+  .tab:active{transform:scale(.96)}
+  .tab small{font-family:var(--mono); font-size:10.5px; opacity:.65; margin-left:4px}
+  .tab.on{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+
+  .filters{display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; min-width:0}
+  .filters::-webkit-scrollbar{display:none}
+  .filters select{
+    flex:0 0 auto; appearance:none; padding:7px 26px 7px 11px; border-radius:10px;
+    border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:12px; font-weight:600;
+    background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+    background-position:calc(100% - 14px) 53%, calc(100% - 9px) 53%;
+    background-size:5px 5px, 5px 5px; background-repeat:no-repeat
+  }
+  .filters select.on{border-color:var(--accent); color:var(--accent)}
+
+  /* ---------- 카드 그리드 ---------- */
+  main{max-width:1080px; margin:0 auto; padding:14px 16px 0}
+  .count{font-size:12px; color:var(--muted); margin:0 0 10px}
+  .count b{font-family:var(--mono); color:var(--ink)}
+  .grid{display:grid; gap:10px; grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (min-width:560px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (min-width:820px){ .grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px} }
+  @media (min-width:1040px){ .grid{grid-template-columns:repeat(5,minmax(0,1fr))} }
+
+  .tile{
+    display:flex; flex-direction:column; min-width:0;
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    overflow:hidden; box-shadow:var(--tile-shadow);
+  }
+  .art{
+    position:relative; display:block; width:100%; border:0; padding:0;
+    aspect-ratio:5/7; background:var(--paper-2); overflow:hidden;
+  }
+  .art img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .25s ease
+  }
+  .art:active img{transform:scale(1.03)}
+  .art .ph{
+    position:absolute; inset:0; display:none; flex-direction:column; justify-content:center;
+    align-items:center; gap:6px; padding:10px; text-align:center;
+    background:linear-gradient(150deg, color-mix(in srgb, var(--accent) 30%, var(--paper-2)), var(--paper-2) 65%);
+    color:var(--ink)
+  }
+  .art.noimg img{display:none}
+  .art.noimg .ph{display:flex}
+  .ph b{font-family:var(--mono); font-size:12px; opacity:.8}
+  .ph i{font-style:normal; font-size:12px; font-weight:700; line-height:1.3; opacity:.95}
+  .ph span{font-size:10.5px; color:var(--muted)}
+
+  .no-badge{
+    position:absolute; left:7px; bottom:7px; z-index:2;
+    padding:3px 6px; border-radius:6px; font-family:var(--mono); font-size:10px;
+    background:rgba(12,10,18,.72); color:#fff; backdrop-filter:blur(4px);
+    letter-spacing:.02em
+  }
+  .rar-badge{
+    position:absolute; right:7px; top:7px; z-index:2;
+    padding:3px 7px; border-radius:999px; font-size:10px; font-weight:800; letter-spacing:.01em;
+    background:rgba(255,255,255,.9); color:#1b1726
+  }
+  .rar-badge[data-r="에픽"]{background:#f0c14b; color:#2a1d00}
+  .rar-badge[data-r="레어"]{background:#bfe1ff; color:#0b2d4a}
+  .rar-badge[data-r="언커먼"]{background:#d3f2d8; color:#0d3519}
+  .rar-badge[data-r="쇼케이스"]{background:linear-gradient(100deg,#ffd9f2,#d9e6ff 60%,#fff3c9); color:#3c1240}
+  .rar-badge[data-r="쿠튀르"]{background:#1b1726; color:#f7d9ff}
+  .rar-badge[data-r="등급"]{background:#2b2b2b; color:#ffd97a}
+
+  .body{padding:8px 9px 9px; display:flex; flex-direction:column; gap:6px; min-width:0}
+  .body h3{
+    margin:0; font-size:12.5px; font-weight:800; line-height:1.3; letter-spacing:-.01em;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.6em
+  }
+  .meta{margin:0; font-size:10.5px; color:var(--muted); display:flex; gap:4px; flex-wrap:wrap}
+  .meta i{font-style:normal; padding:1px 5px; border-radius:5px; background:var(--paper-2)}
+
+  .buy{display:grid; gap:4px; margin-top:auto}
+  .pbtn{
+    display:flex; align-items:center; justify-content:space-between; gap:4px;
+    border:1px solid var(--line); background:var(--paper-2); border-radius:9px;
+    padding:6px 8px; font-size:11px; font-weight:700; color:var(--ink);
+    transition:transform .1s ease, background .15s, border-color .15s
+  }
+  .pbtn span{color:var(--muted); font-weight:600}
+  .pbtn b{font-family:var(--mono); font-size:11.5px}
+  .pbtn:active{transform:scale(.97)}
+  .pbtn.on{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, var(--card))}
+  .pbtn.on span{color:var(--accent)}
+  .pbtn.off{opacity:.45; cursor:default; background:transparent}
+  .pbtn .n{
+    display:none; min-width:16px; height:16px; padding:0 4px; border-radius:999px;
+    background:var(--accent); color:var(--accent-ink); font-family:var(--mono); font-size:10px;
+    line-height:16px; text-align:center
+  }
+  .pbtn.on .n{display:inline-block}
+
+  .more-wrap{max-width:1080px; margin:16px auto 0; padding:0 16px}
+  .more{
+    width:100%; height:46px; border-radius:12px; border:1px dashed var(--line);
+    background:transparent; color:var(--muted); font-weight:700; font-size:13px
+  }
+  .empty{text-align:center; padding:40px 10px; color:var(--muted); font-size:13px}
+  .empty b{display:block; color:var(--ink); font-size:15px; margin-bottom:6px}
+
+  footer{max-width:1080px; margin:26px auto 0; padding:0 16px 8px; font-size:11px; color:var(--muted); line-height:1.7}
+  footer b{color:var(--ink)}
+
+  /* ---------- 장바구니 바 ---------- */
+  .cartbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:40;
+    padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+    background:color-mix(in srgb, var(--card) 94%, transparent);
+    border-top:1px solid var(--line); backdrop-filter:blur(12px);
+    display:flex; gap:10px; align-items:center;
+    box-shadow:0 -10px 30px -20px rgba(0,0,0,.6)
+  }
+  .cartbar-in{max-width:1080px; margin:0 auto; width:100%; display:flex; gap:10px; align-items:center}
+  .cartsum{flex:1 1 auto; min-width:0}
+  .cartsum .l1{font-size:11px; color:var(--muted)}
+  .cartsum .l2{font-family:var(--mono); font-size:17px; font-weight:700}
+  .go{
+    flex:0 0 auto; border:0; border-radius:12px; padding:12px 16px;
+    background:var(--accent); color:var(--accent-ink); font-weight:800; font-size:13.5px
+  }
+  .go:disabled{background:var(--paper-2); color:var(--muted)}
+
+  /* ---------- 시트 ---------- */
+  .sheet{
+    position:fixed; inset:0; z-index:60; display:none; align-items:flex-end; justify-content:center;
+    background:rgba(10,8,16,.55); backdrop-filter:blur(3px)
+  }
+  .sheet.open{display:flex}
+  .sheet-in{
+    width:100%; max-width:560px; max-height:88vh; overflow-y:auto;
+    background:var(--card); border-radius:18px 18px 0 0; padding:14px 14px calc(16px + env(safe-area-inset-bottom));
+    border-top:1px solid var(--line); animation:up .22s ease
+  }
+  @keyframes up{from{transform:translateY(18px); opacity:.6} to{transform:none; opacity:1}}
+  .sheet-head{display:flex; align-items:center; justify-content:space-between; margin-bottom:10px}
+  .sheet-head h2{margin:0; font-size:16px}
+  .x{border:0; background:var(--paper-2); width:30px; height:30px; border-radius:999px; font-size:15px}
+  .lines{display:grid; gap:6px; margin-bottom:12px}
+  .line{
+    display:flex; gap:8px; align-items:center; padding:8px 9px; border-radius:11px;
+    background:var(--paper-2); font-size:12px
+  }
+  .line .ln{flex:1 1 auto; min-width:0}
+  .line .ln b{display:block; font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .line .ln span{color:var(--muted); font-family:var(--mono); font-size:10.5px}
+  .step{display:flex; align-items:center; gap:0; border:1px solid var(--line); border-radius:9px; overflow:hidden; background:var(--card)}
+  .step button{width:26px; height:26px; border:0; background:transparent; font-size:14px; font-weight:700}
+  .step b{min-width:20px; text-align:center; font-family:var(--mono); font-size:12px}
+  .line .sub{font-family:var(--mono); font-size:11.5px; font-weight:700; min-width:56px; text-align:right}
+  .ship{display:grid; gap:5px; margin-bottom:12px}
+  .ship label{
+    display:flex; align-items:center; justify-content:space-between; gap:8px;
+    padding:9px 10px; border:1px solid var(--line); border-radius:10px; font-size:12.5px; cursor:pointer
+  }
+  .ship label:has(input:checked){border-color:var(--accent); background:color-mix(in srgb, var(--accent) 8%, var(--card))}
+  .ship input{margin:0 8px 0 0; accent-color:var(--accent)}
+  .ship em{font-style:normal; font-family:var(--mono); font-size:12px; font-weight:700}
+  .hint{font-size:11.5px; font-weight:700; color:var(--ok); margin:0 0 6px}
+  .sum{border-top:1px dashed var(--line); padding-top:9px; margin-bottom:12px; display:grid; gap:3px; font-size:12.5px}
+  .sum div{display:flex; justify-content:space-between}
+  .sum .total{font-size:15px; font-weight:800; margin-top:3px; color:var(--accent)}
+  .acts{display:grid; gap:7px}
+  .btn{
+    width:100%; border:0; border-radius:12px; padding:12px; font-size:13.5px; font-weight:800;
+    text-align:center; text-decoration:none; display:block
+  }
+  .btn-a{background:var(--accent); color:var(--accent-ink)}
+  .btn-b{background:var(--paper-2); color:var(--ink)}
+  .btn-k{background:#fee500; color:#191919}
+  .btn-c{background:transparent; color:var(--muted); font-weight:700; font-size:12px}
+  details.txt{margin-top:8px; font-size:11.5px; color:var(--muted)}
+  details.txt summary{cursor:pointer; font-weight:700}
+  details.txt pre{
+    margin:8px 0 0; padding:10px; background:var(--paper-2); border-radius:10px;
+    white-space:pre-wrap; word-break:break-word; color:var(--ink); font-size:11.5px;
+    user-select:text; -webkit-user-select:text; font-family:var(--mono)
+  }
+
+  /* ---------- 라이트박스 ---------- */
+  .lightbox{position:fixed; inset:0; z-index:70; display:none; padding:20px; background:rgba(8,6,12,.82); backdrop-filter:blur(6px)}
+  .lightbox.open{display:grid; place-items:center}
+  .lightbox img{max-width:100%; max-height:80vh; border-radius:12px; box-shadow:0 30px 60px -20px #000}
+  .lightbox .cap{color:#fff; font-size:12px; text-align:center; margin-top:10px; opacity:.85}
+  .lbx{position:absolute; top:calc(12px + env(safe-area-inset-top)); right:14px; border:0; width:34px; height:34px; border-radius:999px; background:rgba(255,255,255,.16); color:#fff; font-size:16px}
+
+  .toast{
+    position:fixed; left:50%; bottom:calc(88px + env(safe-area-inset-bottom)); transform:translate(-50%,10px);
+    background:#17131f; color:#fff; padding:9px 15px; border-radius:999px; font-size:12.5px; font-weight:700;
+    opacity:0; pointer-events:none; transition:opacity .18s, transform .18s; z-index:80; max-width:88vw; text-align:center
+  }
+  .toast.show{opacity:1; transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="sign">
+  <div class="sign-in">
+    <p class="kicker">Riftbound Singles · 0가보자0</p>
+    <h1>0가보자0의<br><em>리프트바운드</em> 판매창</h1>
+    <div class="shopstats">
+      <div class="stat">판매 카드 <b id="stKinds">0</b>종</div>
+      <div class="stat">세트 <b id="stSets">0</b>개</div>
+      <div class="stat">기준 <b>2026-12-15</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="banner">
+  <span>🧪</span>
+  <p><b>테스트 모드</b> — cardham.app에 올라온 카드 종류·가격(노말/포일)을 전부 옮겨 왔습니다. 실재고는 아직 반영 전이라 종류당 최대 3장까지 담아 볼 수 있어요. 주문서·배송비 계산을 미리 확인해 보세요.</p>
+</div>
+
+<div class="rules">
+  <div><b>반값택배·준등기</b> 3만원↑ 무료 / 미만 2,000원</div>
+  <div><b>일반택배</b> 5만원↑ 무료 / 미만 4,000원</div>
+  <div><b>직거래</b> 0원</div>
+  <div><b>주문 방법</b> 담기 → 장바구니 → 주문서 이미지/텍스트 → 카톡 전송</div>
+</div>
+
+<div class="toolbar">
+  <div class="toolbar-in">
+    <div class="searchrow">
+      <label class="search" id="searchWrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="카드 이름 · 번호 (예: 아리, SFD-039, 029a)">
+        <button class="clear" id="qClear" aria-label="검색 지우기">✕</button>
+      </label>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="filters">
+      <select id="fRar" aria-label="레어도"><option value="">레어도 전체</option></select>
+      <select id="fType" aria-label="타입"><option value="">타입 전체</option></select>
+      <select id="fSort" aria-label="정렬">
+        <option value="no">번호순</option>
+        <option value="priceAsc">가격 낮은순</option>
+        <option value="priceDesc">가격 높은순</option>
+        <option value="name">이름순</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<main>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+  <div id="emptyBox"></div>
+</main>
+
+<div class="more-wrap" id="moreWrap" hidden>
+  <button class="more" id="moreBtn">더 보기</button>
+</div>
+
+<footer>
+  <b>0가보자0</b> · 리프트바운드 싱글 카드 판매<br>
+  카드 목록·가격 기준: cardham.app (2026-12-15) · 카드 이미지는 cardham.app에서 불러옵니다.<br>
+  문의·주문: 카카오톡 오픈채팅 <span class="mono">open.kakao.com/o/sr3Zvu1i</span>
+</footer>
+
+<div class="cartbar">
+  <div class="cartbar-in">
+    <div class="cartsum">
+      <div class="l1">담은 카드 <b id="barCount" class="mono">0</b>장</div>
+      <div class="l2" id="barTotal">0원</div>
+    </div>
+    <button class="go" id="openCart" disabled>장바구니 · 주문서</button>
+  </div>
+</div>
+
+<div class="sheet" id="cartSheet">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <h2>🧾 주문서 확인</h2>
+      <button class="x" id="closeCart" aria-label="닫기">✕</button>
+    </div>
+    <div class="lines" id="cartLines"></div>
+
+    <div class="ship" id="shipBox">
+      <label><span><input type="radio" name="ship" value="half" checked>GS25 반값택배 (3만원↑ 무료)</span><em id="feeHalf">2,000원</em></label>
+      <label><span><input type="radio" name="ship" value="semi">준등기 (3만원↑ 무료)</span><em id="feeSemi">2,000원</em></label>
+      <label><span><input type="radio" name="ship" value="parcel">일반택배 (5만원↑ 무료)</span><em id="feeParcel">4,000원</em></label>
+      <label><span><input type="radio" name="ship" value="direct">직거래 (장소·시간 협의)</span><em>0원</em></label>
+    </div>
+
+    <p class="hint" id="freeHint"></p>
+    <div class="sum">
+      <div><span>카드 합계</span><b class="mono" id="sumCards">0원</b></div>
+      <div><span>배송비</span><b class="mono" id="sumShip">0원</b></div>
+      <div class="total"><span>받으실 금액</span><b class="mono" id="sumFinal">0원</b></div>
+    </div>
+
+    <div class="acts">
+      <button class="btn btn-a" id="receiptBtn">🖼️ 주문서 이미지(PNG) 저장</button>
+      <a class="btn btn-k" href="https://open.kakao.com/o/sr3Zvu1i" target="_blank" rel="noopener">0가보자0 카드구매 채팅방 열기</a>
+      <button class="btn btn-b" id="clearBtn">장바구니 비우기</button>
+    </div>
+
+    <details class="txt">
+      <summary>📋 주문서 텍스트 (길게 눌러 복사)</summary>
+      <pre id="orderTextPreview"></pre>
+    </details>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="lbx" id="lbClose" aria-label="닫기">✕</button>
+  <div>
+    <img id="lbImg" alt="" referrerpolicy="no-referrer">
+    <div class="cap" id="lbCap"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* 카드 데이터 (cardham.app 2026-12-15 기준 · build_page.py가 채웁니다) */
+const RAW = [{"id":"001/298","s":"OGN","c":"OGN-001/298","n":"타오르는 화염용","e":"Blazing Scorcher","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/001.jpg","pn":200,"pf":1000},{"id":"002/298","s":"OGN","c":"OGN-002/298","n":"뻔뻔한 해적","e":"Brazen Buccaneer","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/002.jpg","pn":200,"pf":500},{"id":"003/298","s":"OGN","c":"OGN-003/298","n":"화학공학 집행자","e":"Chemtech Enforcer","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/003.jpg","pn":200,"pf":700},{"id":"004/298","s":"OGN","c":"OGN-004/298","n":"쪼개기","e":"Cleave","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/004.jpg","pn":200,"pf":1500},{"id":"005/298","s":"OGN","c":"OGN-005/298","n":"붕괴","e":"Disintegrate","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/005.jpg","pn":200,"pf":500},{"id":"006/298","s":"OGN","c":"OGN-006/298","n":"와작와작 뻥","e":"Flame Chompers","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/006.jpg","pn":200,"pf":700},{"id":"007/298","s":"OGN","c":"OGN-007/298","n":"분노 룬","e":"Fury Rune","r":"커먼","t":"룬","d":"분노","i":"https://cardham.app/img/c/007.jpg","pn":300,"pf":null},{"id":"007a/298","s":"OGN","c":"OGN-007a/298","n":"분노 룬","e":"Fury Rune","r":"쇼케이스","t":"룬","d":"분노","i":"https://cardham.app/img/c/007a.jpg","pn":null,"pf":9000},{"id":"008/298","s":"OGN","c":"OGN-008/298","n":"신난다!","e":"Get Excited!","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/008.jpg","pn":200,"pf":700},{"id":"009/298","s":"OGN","c":"OGN-009/298","n":"마법공학 광선","e":"Hextech Ray","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/009.jpg","pn":200,"pf":1500},{"id":"010/298","s":"OGN","c":"OGN-010/298","n":"군단 후위병","e":"Legion Rearguard","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/010.jpg","pn":200,"pf":500},{"id":"011/298","s":"OGN","c":"OGN-011/298","n":"용암 이무기","e":"Magma Wurm","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/011.jpg","pn":200,"pf":700},{"id":"012/298","s":"OGN","c":"OGN-012/298","n":"녹서스의 기대주","e":"Noxus Hopeful","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/012.jpg","pn":500,"pf":3500},{"id":"013/298","s":"OGN","c":"OGN-013/298","n":"뾰로통한 포로","e":"Pouty Poro","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/013.jpg","pn":200,"pf":1000},{"id":"014/298","s":"OGN","c":"OGN-014/298","n":"천공 분열","e":"Sky Splitter","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/014.jpg","pn":200,"pf":700},{"id":"015/298","s":"OGN","c":"OGN-015/298","n":"파론 대위","e":"Captain Farron","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/015.jpg","pn":300,"pf":500},{"id":"016/298","s":"OGN","c":"OGN-016/298","n":"위험한 듀오","e":"Dangerous Duo","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/016.jpg","pn":300,"pf":1500},{"id":"017/298","s":"OGN","c":"OGN-017/298","n":"강철 쇠뇌","e":"Iron Ballista","r":"언커먼","t":"도구","d":"분노","i":"https://cardham.app/img/c/017.jpg","pn":300,"pf":1000},{"id":"018/298","s":"OGN","c":"OGN-018/298","n":"녹서스 파괴 공작원","e":"Noxus Saboteur","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/018.jpg","pn":300,"pf":500},{"id":"019/298","s":"OGN","c":"OGN-019/298","n":"성난 혼령","e":"Raging Soul","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/019.jpg","pn":300,"pf":500},{"id":"020/298","s":"OGN","c":"OGN-020/298","n":"고철장 챔피언","e":"Scrapyard Champion","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/c/020.jpg","pn":300,"pf":500},{"id":"021/298","s":"OGN","c":"OGN-021/298","n":"태양 원판","e":"Sun Disc","r":"언커먼","t":"도구","d":"분노","i":"https://cardham.app/img/c/021.jpg","pn":300,"pf":500},{"id":"022/298","s":"OGN","c":"OGN-022/298","n":"발열 광선","e":"Thermo Beam","r":"언커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/022.jpg","pn":300,"pf":2000},{"id":"023/298","s":"OGN","c":"OGN-023/298","n":"무허가 무기고","e":"Unlicensed Armory","r":"언커먼","t":"도구","d":"분노","i":"https://cardham.app/img/c/023.jpg","pn":300,"pf":2000},{"id":"024/298","s":"OGN","c":"OGN-024/298","n":"공허추적자","e":"Void Seeker","r":"언커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/024.jpg","pn":300,"pf":2500},{"id":"025/298","s":"OGN","c":"OGN-025/298","n":"무분별한 분노","e":"Blind Fury","r":"레어","t":"주문","d":"분노","i":"https://cardham.app/img/c/025.jpg","pn":null,"pf":500},{"id":"026/298","s":"OGN","c":"OGN-026/298","n":"브린히르 썬더송","e":"Brynhir Thundersong","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/026.jpg","pn":null,"pf":700},{"id":"027/298","s":"OGN","c":"OGN-027/298","n":"다리우스 트리파르","e":"Darius, Trifarian","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/027.jpg","pn":null,"pf":1500},{"id":"027a/298","s":"OGN","c":"OGN-027a/298","n":"다리우스 트리파르","e":"Darius, Trifarian","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/c/027a.jpg","pn":null,"pf":4000},{"id":"028/298","s":"OGN","c":"OGN-028/298","n":"드레이븐 과시","e":"Draven, Showboat","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/028.jpg","pn":null,"pf":500},{"id":"029/298","s":"OGN","c":"OGN-029/298","n":"유성","e":"Falling Star","r":"레어","t":"주문","d":"분노","i":"https://cardham.app/img/c/029.jpg","pn":null,"pf":1500},{"id":"030/298","s":"OGN","c":"OGN-030/298","n":"징크스 폭파광","e":"Jinx, Demolitionist","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/030.jpg","pn":null,"pf":500},{"id":"030a/298","s":"OGN","c":"OGN-030a/298","n":"징크스 폭파광","e":"Jinx, Demolitionist","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/c/030a.jpg","pn":null,"pf":3000},{"id":"031/298","s":"OGN","c":"OGN-031/298","n":"성난 화염용","e":"Raging Firebrand","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/031.jpg","pn":null,"pf":500},{"id":"032/298","s":"OGN","c":"OGN-032/298","n":"레이븐본 고서","e":"Ravenborn Tome","r":"레어","t":"도구","d":"분노","i":"https://cardham.app/img/c/032.jpg","pn":null,"pf":500},{"id":"033/298","s":"OGN","c":"OGN-033/298","n":"갈취","e":"Shakedown","r":"레어","t":"주문","d":"분노","i":"https://cardham.app/img/c/033.jpg","pn":null,"pf":500},{"id":"034/298","s":"OGN","c":"OGN-034/298","n":"트린다미어 야만전사","e":"Tryndamere, Barbarian","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/034.jpg","pn":null,"pf":500},{"id":"035/298","s":"OGN","c":"OGN-035/298","n":"베인 사냥꾼","e":"Vayne, Hunter","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/035.jpg","pn":null,"pf":500},{"id":"036/298","s":"OGN","c":"OGN-036/298","n":"바이 파괴","e":"Vi, Destructive","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/c/036.jpg","pn":null,"pf":1000},{"id":"037/298","s":"OGN","c":"OGN-037/298","n":"불멸의 불사조","e":"Immortal Phoenix","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/c/037.jpg","pn":null,"pf":2000},{"id":"038/298","s":"OGN","c":"OGN-038/298","n":"지옥불 카드레그린","e":"Kadregrin the Infernal","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/c/038.jpg","pn":null,"pf":2000},{"id":"039/298","s":"OGN","c":"OGN-039/298","n":"카이사 생존자","e":"Kai'Sa, Survivor","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/c/039.jpg","pn":null,"pf":25000},{"id":"039a/298","s":"OGN","c":"OGN-039a/298","n":"카이사 생존자","e":"Kai'Sa, Survivor (Alternate Art)","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/c/039a.jpg","pn":null,"pf":25000},{"id":"040/298","s":"OGN","c":"OGN-040/298","n":"분노의 문장","e":"Seal of Rage","r":"에픽","t":"도구","d":"분노","i":"https://cardham.app/img/c/040.jpg","pn":null,"pf":9000},{"id":"041/298","s":"OGN","c":"OGN-041/298","n":"볼리베어 격노","e":"Volibear, Furious","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/c/041.jpg","pn":null,"pf":2500},{"id":"041a/298","s":"OGN","c":"OGN-041a/298","n":"볼리베어 격노","e":"Volibear, Furious","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/c/041a.jpg","pn":null,"pf":2000},{"id":"042/298","s":"OGN","c":"OGN-042/298","n":"평정 룬","e":"Calm Rune","r":"커먼","t":"룬","d":"평정","i":"https://cardham.app/img/c/042.jpg","pn":300,"pf":null},{"id":"042a/298","s":"OGN","c":"OGN-042a/298","n":"평정 룬","e":"Calm Rune","r":"쇼케이스","t":"룬","d":"평정","i":"https://cardham.app/img/c/042a.jpg","pn":null,"pf":9000},{"id":"043/298","s":"OGN","c":"OGN-043/298","n":"매혹","e":"Charm","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/043.jpg","pn":200,"pf":2000},{"id":"044/298","s":"OGN","c":"OGN-044/298","n":"시계태엽 지킴이","e":"Clockwork Keeper","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/044.jpg","pn":200,"pf":1000},{"id":"045/298","s":"OGN","c":"OGN-045/298","n":"반항","e":"Defy","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/045.jpg","pn":500,"pf":3500},{"id":"046/298","s":"OGN","c":"OGN-046/298","n":"준비 태세","e":"En Garde","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/046.jpg","pn":200,"pf":1000},{"id":"047/298","s":"OGN","c":"OGN-047/298","n":"중심 잡기","e":"Find Your Center","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/047.jpg","pn":200,"pf":1500},{"id":"048/298","s":"OGN","c":"OGN-048/298","n":"명상","e":"Meditation","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/048.jpg","pn":200,"pf":500},{"id":"049/298","s":"OGN","c":"OGN-049/298","n":"장난꾸러기 유령","e":"Playful Phantom","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/049.jpg","pn":200,"pf":500},{"id":"050/298","s":"OGN","c":"OGN-050/298","n":"룬 감옥","e":"Rune Prison","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/050.jpg","pn":200,"pf":700},{"id":"051/298","s":"OGN","c":"OGN-051/298","n":"솔라리 방패지기","e":"Solari Shieldbearer","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/051.jpg","pn":200,"pf":500},{"id":"052/298","s":"OGN","c":"OGN-052/298","n":"불굴의 포로","e":"Stalwart Poro","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/052.jpg","pn":200,"pf":500},{"id":"053/298","s":"OGN","c":"OGN-053/298","n":"단결된 의지","e":"Stand United","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/053.jpg","pn":200,"pf":500},{"id":"054/298","s":"OGN","c":"OGN-054/298","n":"햇빛 수호자","e":"Sunlit Guardian","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/054.jpg","pn":200,"pf":500},{"id":"055/298","s":"OGN","c":"OGN-055/298","n":"물의 주인","e":"Wielder of Water","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/055.jpg","pn":200,"pf":500},{"id":"056/298","s":"OGN","c":"OGN-056/298","n":"적응형 기기","e":"Adaptatron","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/056.jpg","pn":300,"pf":1500},{"id":"057/298","s":"OGN","c":"OGN-057/298","n":"막기","e":"Block","r":"언커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/057.jpg","pn":300,"pf":2000},{"id":"058/298","s":"OGN","c":"OGN-058/298","n":"규율","e":"Discipline","r":"언커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/058.jpg","pn":1500,"pf":5000},{"id":"059/298","s":"OGN","c":"OGN-059/298","n":"월식의 전령","e":"Eclipse Herald","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/059.jpg","pn":300,"pf":1000},{"id":"060/298","s":"OGN","c":"OGN-060/298","n":"예지의 가면","e":"Mask of Foresight","r":"언커먼","t":"도구","d":"평정","i":"https://cardham.app/img/c/060.jpg","pn":300,"pf":2000},{"id":"061/298","s":"OGN","c":"OGN-061/298","n":"포로치기","e":"Poro Herder","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/061.jpg","pn":300,"pf":500},{"id":"062/298","s":"OGN","c":"OGN-062/298","n":"지원","e":"Reinforce","r":"언커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/062.jpg","pn":300,"pf":1000},{"id":"063/298","s":"OGN","c":"OGN-063/298","n":"의지의 결계","e":"Spirit's Refuge","r":"언커먼","t":"도구","d":"평정","i":"https://cardham.app/img/c/063.jpg","pn":300,"pf":1000},{"id":"064/298","s":"OGN","c":"OGN-064/298","n":"바람 장막","e":"Wind Wall","r":"언커먼","t":"주문","d":"평정","i":"https://cardham.app/img/c/064.jpg","pn":300,"pf":1500},{"id":"065/298","s":"OGN","c":"OGN-065/298","n":"오랜 연륜의 장로","e":"Wizened Elder","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/065.jpg","pn":300,"pf":1000},{"id":"066/298","s":"OGN","c":"OGN-066/298","n":"아리 황홀","e":"Ahri, Alluring","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/066.jpg","pn":null,"pf":2000},{"id":"066a/298","s":"OGN","c":"OGN-066a/298","n":"아리 황홀","e":"Ahri, Alluring","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/c/066a.jpg","pn":null,"pf":3500},{"id":"067/298","s":"OGN","c":"OGN-067/298","n":"블리츠크랭크 무감정","e":"Blitzcrank, Impassive","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/067.jpg","pn":null,"pf":500},{"id":"068/298","s":"OGN","c":"OGN-068/298","n":"케이틀린 순찰","e":"Caitlyn, Patrolling","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/068.jpg","pn":null,"pf":500},{"id":"069/298","s":"OGN","c":"OGN-069/298","n":"최후의 저항","e":"Last Stand","r":"레어","t":"주문","d":"평정","i":"https://cardham.app/img/c/069.jpg","pn":null,"pf":500},{"id":"070/298","s":"OGN","c":"OGN-070/298","n":"마력척결관 간수","e":"Mageseeker Warden","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/070.jpg","pn":null,"pf":500},{"id":"071/298","s":"OGN","c":"OGN-071/298","n":"축제 경품","e":"Party Favors","r":"레어","t":"주문","d":"평정","i":"https://cardham.app/img/c/071.jpg","pn":null,"pf":500},{"id":"072/298","s":"OGN","c":"OGN-072/298","n":"솔라리 성지","e":"Solari Shrine","r":"레어","t":"도구","d":"평정","i":"https://cardham.app/img/c/072.jpg","pn":null,"pf":500},{"id":"073/298","s":"OGN","c":"OGN-073/298","n":"소나 조화","e":"Sona, Harmonious","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/073.jpg","pn":null,"pf":1000},{"id":"074/298","s":"OGN","c":"OGN-074/298","n":"타릭 수호자","e":"Taric, Protector","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/074.jpg","pn":null,"pf":500},{"id":"075/298","s":"OGN","c":"OGN-075/298","n":"맛있는 요정단","e":"Tasty Faefolk","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/075.jpg","pn":null,"pf":1000},{"id":"076/298","s":"OGN","c":"OGN-076/298","n":"야스오 회한","e":"Yasuo, Remorseful","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/076.jpg","pn":null,"pf":1000},{"id":"076a/298","s":"OGN","c":"OGN-076a/298","n":"야스오 회한","e":"Yasuo, Remorseful","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/c/076a.jpg","pn":null,"pf":3000},{"id":"077/298","s":"OGN","c":"OGN-077/298","n":"존야의 모래시계","e":"Zhonya's Hourglass","r":"레어","t":"도구","d":"평정","i":"https://cardham.app/img/c/077.jpg","pn":null,"pf":2000},{"id":"078/298","s":"OGN","c":"OGN-078/298","n":"리신 고행","e":"Lee Sin, Ascetic","r":"에픽","t":"유닛","d":"평정","i":"https://cardham.app/img/c/078.jpg","pn":null,"pf":1000},{"id":"078a/298","s":"OGN","c":"OGN-078a/298","n":"리신 고행","e":"Lee Sin, Ascetic","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/c/078a.jpg","pn":null,"pf":2500},{"id":"079/298","s":"OGN","c":"OGN-079/298","n":"레오나 신봉자","e":"Leona, Zealot","r":"에픽","t":"유닛","d":"평정","i":"https://cardham.app/img/c/079.jpg","pn":null,"pf":3000},{"id":"079a/298","s":"OGN","c":"OGN-079a/298","n":"레오나 신봉자","e":"Leona, Zealot","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/c/079a.jpg","pn":null,"pf":4000},{"id":"080/298","s":"OGN","c":"OGN-080/298","n":"신비한 전환","e":"Mystic Reversal","r":"에픽","t":"주문","d":"평정","i":"https://cardham.app/img/c/080.jpg","pn":null,"pf":2000},{"id":"081/298","s":"OGN","c":"OGN-081/298","n":"집중의 문장","e":"Seal of Focus","r":"에픽","t":"도구","d":"평정","i":"https://cardham.app/img/c/081.jpg","pn":null,"pf":8000},{"id":"082/298","s":"OGN","c":"OGN-082/298","n":"하얀불꽃 수호자","e":"Whiteflame Protector","r":"에픽","t":"유닛","d":"평정","i":"https://cardham.app/img/c/082.jpg","pn":null,"pf":12000},{"id":"083/298","s":"OGN","c":"OGN-083/298","n":"과거의 조언","e":"Consult the Past","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/083.jpg","pn":200,"pf":1000},{"id":"084/298","s":"OGN","c":"OGN-084/298","n":"열정적인 수습생","e":"Eager Apprentice","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/084.jpg","pn":200,"pf":500},{"id":"085/298","s":"OGN","c":"OGN-085/298","n":"혜성 낙하","e":"Falling Comet","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/085.jpg","pn":200,"pf":500},{"id":"086/298","s":"OGN","c":"OGN-086/298","n":"보석 거신","e":"Jeweled Colossus","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/086.jpg","pn":200,"pf":700},{"id":"087/298","s":"OGN","c":"OGN-087/298","n":"설교하는 요들","e":"Lecturing Yordle","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/087.jpg","pn":200,"pf":2000},{"id":"088/298","s":"OGN","c":"OGN-088/298","n":"메가 메크","e":"Mega-Mech","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/088.jpg","pn":200,"pf":700},{"id":"089/298","s":"OGN","c":"OGN-089/298","n":"정신 룬","e":"Mind Rune","r":"커먼","t":"룬","d":"정신","i":"https://cardham.app/img/c/089.jpg","pn":300,"pf":null},{"id":"089a/298","s":"OGN","c":"OGN-089a/298","n":"정신 룬","e":"Mind Rune","r":"쇼케이스","t":"룬","d":"정신","i":"https://cardham.app/img/c/089a.jpg","pn":null,"pf":9000},{"id":"090/298","s":"OGN","c":"OGN-090/298","n":"후회의 구슬","e":"Orb of Regret","r":"커먼","t":"도구","d":"정신","i":"https://cardham.app/img/c/090.jpg","pn":200,"pf":500},{"id":"091/298","s":"OGN","c":"OGN-091/298","n":"정비 팀","e":"Pit Crew","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/091.jpg","pn":200,"pf":500},{"id":"092/298","s":"OGN","c":"OGN-092/298","n":"역조 렉스","e":"Riptide Rex","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/092.jpg","pn":200,"pf":500},{"id":"093/298","s":"OGN","c":"OGN-093/298","n":"연막탄","e":"Smoke Screen","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/093.jpg","pn":200,"pf":1500},{"id":"094/298","s":"OGN","c":"OGN-094/298","n":"정령 부름","e":"Sprite Call","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/094.jpg","pn":200,"pf":500},{"id":"095/298","s":"OGN","c":"OGN-095/298","n":"마비","e":"Stupefy","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/095.jpg","pn":200,"pf":2000},{"id":"096/298","s":"OGN","c":"OGN-096/298","n":"감시하는 보초","e":"Watchful Sentry","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/096.jpg","pn":200,"pf":3000},{"id":"097/298","s":"OGN","c":"OGN-097/298","n":"솔방울탄 요정","e":"Blastcone Fae","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/097.jpg","pn":300,"pf":500},{"id":"098/298","s":"OGN","c":"OGN-098/298","n":"에너지 전도체","e":"Energy Conduit","r":"언커먼","t":"도구","d":"정신","i":"https://cardham.app/img/c/098.jpg","pn":300,"pf":500},{"id":"099/298","s":"OGN","c":"OGN-099/298","n":"쓰레기 수집기","e":"Garbage Grabber","r":"언커먼","t":"도구","d":"정신","i":"https://cardham.app/img/c/099.jpg","pn":300,"pf":1500},{"id":"100/298","s":"OGN","c":"OGN-100/298","n":"보석 공예 예언자","e":"Gemcraft Seer","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/100.jpg","pn":300,"pf":1000},{"id":"101/298","s":"OGN","c":"OGN-101/298","n":"버섯 주머니","e":"Mushroom Pouch","r":"언커먼","t":"도구","d":"정신","i":"https://cardham.app/img/c/101.jpg","pn":300,"pf":500},{"id":"102/298","s":"OGN","c":"OGN-102/298","n":"차원문 구출","e":"Portal Rescue","r":"언커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/102.jpg","pn":300,"pf":1000},{"id":"103/298","s":"OGN","c":"OGN-103/298","n":"레이븐블룸 학생","e":"Ravenbloom Student","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/103.jpg","pn":500,"pf":4000},{"id":"104/298","s":"OGN","c":"OGN-104/298","n":"후퇴","e":"Retreat","r":"언커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/104.jpg","pn":500,"pf":4000},{"id":"105/298","s":"OGN","c":"OGN-105/298","n":"특이점","e":"Singularity","r":"언커먼","t":"주문","d":"정신","i":"https://cardham.app/img/c/105.jpg","pn":500,"pf":2500},{"id":"106/298","s":"OGN","c":"OGN-106/298","n":"정령 어머니","e":"Sprite Mother","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/c/106.jpg","pn":500,"pf":5000},{"id":"107/298","s":"OGN","c":"OGN-107/298","n":"열정 대원 에이바","e":"Ava Achiever","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/107.jpg","pn":null,"pf":500},{"id":"108/298","s":"OGN","c":"OGN-108/298","n":"수렴 변이","e":"Convergent Mutation","r":"레어","t":"주문","d":"정신","i":"https://cardham.app/img/c/108.jpg","pn":null,"pf":500},{"id":"109/298","s":"OGN","c":"OGN-109/298","n":"문도 박사 전문가","e":"Dr. Mundo, Expert","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/109.jpg","pn":null,"pf":1000},{"id":"110/298","s":"OGN","c":"OGN-110/298","n":"에코 반복","e":"Ekko, Recurrent","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/110.jpg","pn":null,"pf":1000},{"id":"111/298","s":"OGN","c":"OGN-111/298","n":"하이머딩거 발명가","e":"Heimerdinger, Inventor","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/111.jpg","pn":null,"pf":500},{"id":"112/298","s":"OGN","c":"OGN-112/298","n":"카이사 진화","e":"Kai'Sa, Evolutionary","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/112.jpg","pn":null,"pf":1000},{"id":"112a/298","s":"OGN","c":"OGN-112a/298","n":"카이사 진화","e":"Kai'Sa, Evolutionary","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/c/112a.jpg","pn":null,"pf":4000},{"id":"113/298","s":"OGN","c":"OGN-113/298","n":"말자하 광신도","e":"Malzahar, Fanatic","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/113.jpg","pn":null,"pf":500},{"id":"114/298","s":"OGN","c":"OGN-114/298","n":"진보의 날","e":"Progress Day","r":"레어","t":"주문","d":"정신","i":"https://cardham.app/img/c/114.jpg","pn":null,"pf":700},{"id":"115/298","s":"OGN","c":"OGN-115/298","n":"유망한 미래","e":"Promising Future","r":"레어","t":"주문","d":"정신","i":"https://cardham.app/img/c/115.jpg","pn":null,"pf":1000},{"id":"116/298","s":"OGN","c":"OGN-116/298","n":"꼬리 천 개 주시자","e":"Thousand-Tailed Watcher","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/116.jpg","pn":null,"pf":14000},{"id":"117/298","s":"OGN","c":"OGN-117/298","n":"빅토르 혁신가","e":"Viktor, Innovator","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/117.jpg","pn":null,"pf":500},{"id":"117a/298","s":"OGN","c":"OGN-117a/298","n":"빅토르 혁신가","e":"Viktor, Innovator","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/c/117a.jpg","pn":null,"pf":2000},{"id":"118/298","s":"OGN","c":"OGN-118/298","n":"메아리의 망령","e":"Wraith of Echoes","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/118.jpg","pn":null,"pf":500},{"id":"119/298","s":"OGN","c":"OGN-119/298","n":"아리 호기심","e":"Ahri, Inquisitive","r":"에픽","t":"유닛","d":"정신","i":"https://cardham.app/img/c/119.jpg","pn":null,"pf":2000},{"id":"119a/298","s":"OGN","c":"OGN-119a/298","n":"아리 호기심","e":"Ahri, Inquisitive (Alternate Art)","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/c/119a.jpg","pn":null,"pf":6000},{"id":"120/298","s":"OGN","c":"OGN-120/298","n":"통찰의 문장","e":"Seal of Insight","r":"에픽","t":"도구","d":"정신","i":"https://cardham.app/img/c/120.jpg","pn":null,"pf":7000},{"id":"121/298","s":"OGN","c":"OGN-121/298","n":"티모 전략가","e":"Teemo, Strategist","r":"에픽","t":"유닛","d":"정신","i":"https://cardham.app/img/c/121.jpg","pn":null,"pf":2500},{"id":"121a/298","s":"OGN","c":"OGN-121a/298","n":"티모 전략가","e":"Teemo, Strategist","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/c/121a.jpg","pn":null,"pf":3000},{"id":"122/298","s":"OGN","c":"OGN-122/298","n":"시간 왜곡","e":"Time Warp","r":"에픽","t":"주문","d":"정신","i":"https://cardham.app/img/c/122.jpg","pn":null,"pf":27000},{"id":"123/298","s":"OGN","c":"OGN-123/298","n":"통제되지 않은 힘","e":"Unchecked Power","r":"에픽","t":"주문","d":"정신","i":"https://cardham.app/img/c/123.jpg","pn":null,"pf":7500},{"id":"124/298","s":"OGN","c":"OGN-124/298","n":"투기장 술집","e":"Arena Bar","r":"커먼","t":"도구","d":"신체","i":"https://cardham.app/img/c/124.jpg","pn":200,"pf":500},{"id":"125/298","s":"OGN","c":"OGN-125/298","n":"빌지워터 불량배","e":"Bilgewater Bully","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/125.jpg","pn":200,"pf":500},{"id":"126/298","s":"OGN","c":"OGN-126/298","n":"신체 룬","e":"Body Rune","r":"커먼","t":"룬","d":"신체","i":"https://cardham.app/img/c/126.jpg","pn":300,"pf":null},{"id":"126a/298","s":"OGN","c":"OGN-126a/298","n":"신체 룬","e":"Body Rune","r":"쇼케이스","t":"룬","d":"신체","i":"https://cardham.app/img/c/126a.jpg","pn":null,"pf":9000},{"id":"127/298","s":"OGN","c":"OGN-127/298","n":"포탄 세계","e":"Cannon Barrage","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/127.jpg","pn":200,"pf":500},{"id":"128/298","s":"OGN","c":"OGN-128/298","n":"도전","e":"Challenge","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/128.jpg","pn":200,"pf":1000},{"id":"129/298","s":"OGN","c":"OGN-129/298","n":"정면 승부","e":"Confront","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/129.jpg","pn":200,"pf":500},{"id":"130/298","s":"OGN","c":"OGN-130/298","n":"명사수 해적","e":"Crackshot Corsair","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/130.jpg","pn":200,"pf":500},{"id":"131/298","s":"OGN","c":"OGN-131/298","n":"모래 언덕 드래곤","e":"Dune Drake","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/131.jpg","pn":200,"pf":1000},{"id":"132/298","s":"OGN","c":"OGN-132/298","n":"일등항해사","e":"First Mate","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/132.jpg","pn":200,"pf":1000},{"id":"133/298","s":"OGN","c":"OGN-133/298","n":"칼날 돌풍","e":"Flurry of Blades","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/133.jpg","pn":200,"pf":700},{"id":"134/298","s":"OGN","c":"OGN-134/298","n":"동원","e":"Mobilize","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/134.jpg","pn":200,"pf":1000},{"id":"135/298","s":"OGN","c":"OGN-135/298","n":"새끼 파카아","e":"Pakaa Cub","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/135.jpg","pn":200,"pf":1000},{"id":"136/298","s":"OGN","c":"OGN-136/298","n":"투기장 신참","e":"Pit Rookie","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/136.jpg","pn":200,"pf":1500},{"id":"137/298","s":"OGN","c":"OGN-137/298","n":"폭풍발톱 어사인","e":"Stormclaw Ursine","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/137.jpg","pn":200,"pf":500},{"id":"138/298","s":"OGN","c":"OGN-138/298","n":"억겁의 카탈리스트","e":"Catalyst of Aeons","r":"언커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/138.jpg","pn":500,"pf":2000},{"id":"139/298","s":"OGN","c":"OGN-139/298","n":"클라우필드의 시트리아","e":"Cithria of Cloudfield","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/139.jpg","pn":300,"pf":5000},{"id":"140/298","s":"OGN","c":"OGN-140/298","n":"비늘의 전령","e":"Herald of Scales","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/140.jpg","pn":300,"pf":1000},{"id":"141/298","s":"OGN","c":"OGN-141/298","n":"킨코우 수도승","e":"Kinkou Monk","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/141.jpg","pn":300,"pf":4000},{"id":"142/298","s":"OGN","c":"OGN-142/298","n":"대지의 드래곤","e":"Mountain Drake","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/142.jpg","pn":300,"pf":1000},{"id":"143/298","s":"OGN","c":"OGN-143/298","n":"해적의 안식처","e":"Pirate's Haven","r":"언커먼","t":"도구","d":"신체","i":"https://cardham.app/img/c/143.jpg","pn":300,"pf":1000},{"id":"144/298","s":"OGN","c":"OGN-144/298","n":"전리품","e":"Spoils of War","r":"언커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/144.jpg","pn":300,"pf":1500},{"id":"145/298","s":"OGN","c":"OGN-145/298","n":"물러서지 않는 영혼","e":"Unyielding Spirit","r":"언커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/145.jpg","pn":300,"pf":2000},{"id":"146/298","s":"OGN","c":"OGN-146/298","n":"쿵쾅","e":"Wallop","r":"언커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/146.jpg","pn":300,"pf":1000},{"id":"147/298","s":"OGN","c":"OGN-147/298","n":"거친발톱 주술사","e":"Wildclaw Shaman","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/c/147.jpg","pn":300,"pf":500},{"id":"148/298","s":"OGN","c":"OGN-148/298","n":"애니비아 원시","e":"Anivia, Primal","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/148.jpg","pn":null,"pf":500},{"id":"149/298","s":"OGN","c":"OGN-149/298","n":"육식성 덩굴","e":"Carnivorous Snapvine","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/149.jpg","pn":null,"pf":500},{"id":"150/298","s":"OGN","c":"OGN-150/298","n":"크라켄 사냥꾼","e":"Kraken Hunter","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/150.jpg","pn":null,"pf":500},{"id":"151/298","s":"OGN","c":"OGN-151/298","n":"리 신 집중","e":"Lee Sin, Centered","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/151.jpg","pn":null,"pf":1500},{"id":"151a/298","s":"OGN","c":"OGN-151a/298","n":"리 신 집중","e":"Lee Sin, Centered ","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/c/151a.jpg","pn":null,"pf":3000},{"id":"152/298","s":"OGN","c":"OGN-152/298","n":"안개폭포","e":"Mistfall","r":"레어","t":"도구","d":"신체","i":"https://cardham.app/img/c/152.jpg","pn":null,"pf":500},{"id":"153/298","s":"OGN","c":"OGN-153/298","n":"대담한 작전","e":"Overt Operation","r":"레어","t":"주문","d":"신체","i":"https://cardham.app/img/c/153.jpg","pn":null,"pf":500},{"id":"154/298","s":"OGN","c":"OGN-154/298","n":"원시의 힘","e":"Primal Strength","r":"레어","t":"주문","d":"신체","i":"https://cardham.app/img/c/154.jpg","pn":null,"pf":500},{"id":"155/298","s":"OGN","c":"OGN-155/298","n":"키아나 승리자","e":"Qiyana, Victorious","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/155.jpg","pn":null,"pf":1000},{"id":"156/298","s":"OGN","c":"OGN-156/298","n":"파괴 공작","e":"Sabotage","r":"레어","t":"주문","d":"신체","i":"https://cardham.app/img/c/156.jpg","pn":null,"pf":1500},{"id":"157/298","s":"OGN","c":"OGN-157/298","n":"우디르 야인","e":"Udyr, Wildman","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/157.jpg","pn":null,"pf":500},{"id":"158/298","s":"OGN","c":"OGN-158/298","n":"볼리베어 위압","e":"Volibear, Imposing","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/158.jpg","pn":null,"pf":1000},{"id":"158a/298","s":"OGN","c":"OGN-158a/298","n":"볼리베어 위압","e":"Volibear, Imposing","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/c/158a.jpg","pn":null,"pf":3000},{"id":"159/298","s":"OGN","c":"OGN-159/298","n":"워윅 사냥꾼","e":"Warwick, Hunter","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/159.jpg","pn":null,"pf":500},{"id":"160/298","s":"OGN","c":"OGN-160/298","n":"눈부신 오로라","e":"Dazzling Aurora","r":"에픽","t":"도구","d":"신체","i":"https://cardham.app/img/c/160.jpg","pn":null,"pf":22000},{"id":"161/298","s":"OGN","c":"OGN-161/298","n":"죽음꽃 포식자","e":"Deadbloom Predator","r":"에픽","t":"유닛","d":"신체","i":"https://cardham.app/img/c/161.jpg","pn":null,"pf":17000},{"id":"162/298","s":"OGN","c":"OGN-162/298","n":"미스 포츈 선장","e":"Miss Fortune, Captain","r":"에픽","t":"유닛","d":"신체","i":"https://cardham.app/img/c/162.jpg","pn":null,"pf":2000},{"id":"162a/298","s":"OGN","c":"OGN-162a/298","n":"미스 포츈 선장","e":"Miss Fortune, Captain (Alternate Art)","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/c/162a.jpg","pn":null,"pf":6000},{"id":"163/298","s":"OGN","c":"OGN-163/298","n":"힘의 문장","e":"Seal of Strength","r":"에픽","t":"도구","d":"신체","i":"https://cardham.app/img/c/163.jpg","pn":null,"pf":6000},{"id":"164/298","s":"OGN","c":"OGN-164/298","n":"세트 싸움꾼","e":"Sett, Brawler","r":"에픽","t":"유닛","d":"신체","i":"https://cardham.app/img/c/164.jpg","pn":null,"pf":6000},{"id":"164a/298","s":"OGN","c":"OGN-164a/298","n":"세트 싸움꾼","e":"Sett, Brawler (Alternate Art)","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/c/164a.jpg","pn":null,"pf":6000},{"id":"165/298","s":"OGN","c":"OGN-165/298","n":"묘지 관리인","e":"Cemetery Attendant","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/165.jpg","pn":200,"pf":500},{"id":"166/298","s":"OGN","c":"OGN-166/298","n":"혼돈 룬","e":"Chaos Rune","r":"커먼","t":"룬","d":"혼돈","i":"https://cardham.app/img/c/166.jpg","pn":300,"pf":null},{"id":"166a/298","s":"OGN","c":"OGN-166a/298","n":"혼돈 룬","e":"Chaos Rune","r":"쇼케이스","t":"룬","d":"혼돈","i":"https://cardham.app/img/c/166a.jpg","pn":null,"pf":9000},{"id":"167/298","s":"OGN","c":"OGN-167/298","n":"불꽃 수도승","e":"Ember Monk","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/167.jpg","pn":200,"pf":700},{"id":"168/298","s":"OGN","c":"OGN-168/298","n":"싸우거나 도망치거나","e":"Fight or Flight","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/168.jpg","pn":200,"pf":500},{"id":"169/298","s":"OGN","c":"OGN-169/298","n":"돌풍","e":"Gust","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/169.jpg","pn":200,"pf":1500},{"id":"170/298","s":"OGN","c":"OGN-170/298","n":"소름끼치는 귀환","e":"Morbid Return","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/170.jpg","pn":200,"pf":500},{"id":"171/298","s":"OGN","c":"OGN-171/298","n":"신비한 포로","e":"Mystic Poro","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/171.jpg","pn":200,"pf":1000},{"id":"172/298","s":"OGN","c":"OGN-172/298","n":"처벌","e":"Rebuke","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/172.jpg","pn":200,"pf":500},{"id":"173/298","s":"OGN","c":"OGN-173/298","n":"바람을 타고","e":"Ride The Wind","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/173.jpg","pn":200,"pf":2500},{"id":"174/298","s":"OGN","c":"OGN-174/298","n":"사막 정찰꾼","e":"Sai Scout","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/174.jpg","pn":200,"pf":700},{"id":"175/298","s":"OGN","c":"OGN-175/298","n":"조선소 잠복꾼","e":"Shipyard Skulker","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/175.jpg","pn":200,"pf":500},{"id":"176/298","s":"OGN","c":"OGN-176/298","n":"교활한 갑판원","e":"Sneaky Deckhand","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/176.jpg","pn":200,"pf":1000},{"id":"177/298","s":"OGN","c":"OGN-177/298","n":"은밀한 추적자","e":"Stealthy Pursuer","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/177.jpg","pn":300,"pf":1000},{"id":"178/298","s":"OGN","c":"OGN-178/298","n":"잠입 요원","e":"Undercover Agent","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/178.jpg","pn":200,"pf":500},{"id":"179/298","s":"OGN","c":"OGN-179/298","n":"허용 손실","e":"Acceptable Losses","r":"언커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/179.jpg","pn":300,"pf":2000},{"id":"180/298","s":"OGN","c":"OGN-180/298","n":"바래지는 기억","e":"Fading Memories","r":"언커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/180.jpg","pn":300,"pf":700},{"id":"181/298","s":"OGN","c":"OGN-181/298","n":"불가사의한 꾸러미","e":"Pack of Wonders","r":"언커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/c/181.jpg","pn":300,"pf":2000},{"id":"182/298","s":"OGN","c":"OGN-182/298","n":"고철 더미","e":"Scrapheap","r":"언커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/c/182.jpg","pn":200,"pf":500},{"id":"183/298","s":"OGN","c":"OGN-183/298","n":"속임수 덱","e":"Stacked Deck","r":"언커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/183.jpg","pn":800,"pf":1500},{"id":"184/298","s":"OGN","c":"OGN-184/298","n":"사이렌호","e":"The Syren","r":"언커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/c/184.jpg","pn":300,"pf":1500},{"id":"185/298","s":"OGN","c":"OGN-185/298","n":"행상인","e":"Traveling Merchant","r":"언커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/185.jpg","pn":300,"pf":5000},{"id":"186/298","s":"OGN","c":"OGN-186/298","n":"보물 창고","e":"Treasure Trove","r":"언커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/c/186.jpg","pn":300,"pf":2000},{"id":"187/298","s":"OGN","c":"OGN-187/298","n":"회오리바람","e":"Whirlwind","r":"언커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/187.jpg","pn":300,"pf":700},{"id":"188/298","s":"OGN","c":"OGN-188/298","n":"자운 문지기","e":"Zaunite Bouncer","r":"언커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/188.jpg","pn":300,"pf":1000},{"id":"189/298","s":"OGN","c":"OGN-189/298","n":"케인 해방","e":"Kayn, Unleashed","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/189.jpg","pn":null,"pf":500},{"id":"190/298","s":"OGN","c":"OGN-190/298","n":"코그모 부식","e":"Kog'Maw, Caustic","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/190.jpg","pn":null,"pf":500},{"id":"191/298","s":"OGN","c":"OGN-191/298","n":"정신 나간 습격자","e":"Maddened Marauder","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/191.jpg","pn":null,"pf":500},{"id":"192/298","s":"OGN","c":"OGN-192/298","n":"정신 분쇄자","e":"Mindsplitter","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/192.jpg","pn":null,"pf":2000},{"id":"193/298","s":"OGN","c":"OGN-193/298","n":"미스 포츈 해적단","e":"Miss Fortune, Buccaneer","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/193.jpg","pn":null,"pf":1000},{"id":"193a/298","s":"OGN","c":"OGN-193a/298","n":"미스 포츈 해적단","e":"Miss Fortune, Buccaneer","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/193a.jpg","pn":null,"pf":5000},{"id":"194/298","s":"OGN","c":"OGN-194/298","n":"녹턴 공포","e":"Nocturne, Horrifying","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/194.jpg","pn":null,"pf":1000},{"id":"195/298","s":"OGN","c":"OGN-195/298","n":"파괴자 라사","e":"Rhasa the Sunderer","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/195.jpg","pn":null,"pf":1000},{"id":"196/298","s":"OGN","c":"OGN-196/298","n":"영혼탐식자","e":"Soulgorger","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/196.jpg","pn":null,"pf":500},{"id":"197/298","s":"OGN","c":"OGN-197/298","n":"티모 정찰병","e":"Teemo, Scout","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/197.jpg","pn":null,"pf":500},{"id":"197a/298","s":"OGN","c":"OGN-197a/298","n":"티모 정찰병","e":"Teemo, Scout (Alternate Art)","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/197a.jpg","pn":null,"pf":6000},{"id":"198/298","s":"OGN","c":"OGN-198/298","n":"해로윙","e":"The Harrowing","r":"레어","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/198.jpg","pn":null,"pf":500},{"id":"199/298","s":"OGN","c":"OGN-199/298","n":"파도전환자","e":"Tideturner","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/199.jpg","pn":null,"pf":2500},{"id":"200/298","s":"OGN","c":"OGN-200/298","n":"트위스티드 페이트 도박꾼","e":"Twisted Fate, Gambler","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/200.jpg","pn":null,"pf":500},{"id":"201/298","s":"OGN","c":"OGN-201/298","n":"시간선 뒤집기","e":"Invert Timelines","r":"에픽","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/201.jpg","pn":null,"pf":8000},{"id":"202/298","s":"OGN","c":"OGN-202/298","n":"징크스 반항아","e":"Jinx, Rebel","r":"에픽","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/202.jpg","pn":null,"pf":2000},{"id":"202a/298","s":"OGN","c":"OGN-202a/298","n":"징크스 반항아","e":"Jinx, Rebel","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/202a.jpg","pn":null,"pf":4000},{"id":"203/298","s":"OGN","c":"OGN-203/298","n":"지배","e":"Possession","r":"에픽","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/203.jpg","pn":null,"pf":2000},{"id":"204/298","s":"OGN","c":"OGN-204/298","n":"불화의 문장","e":"Seal of Discord","r":"에픽","t":"도구","d":"혼돈","i":"https://cardham.app/img/c/204.jpg","pn":null,"pf":8000},{"id":"205/298","s":"OGN","c":"OGN-205/298","n":"야스오 바람을 타는 자","e":"Yasuo, Windrider","r":"에픽","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/205.jpg","pn":null,"pf":1000},{"id":"205a/298","s":"OGN","c":"OGN-205a/298","n":"야스오 바람을 타는 자","e":"Yasuo, Windrider","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/205a.jpg","pn":null,"pf":3000},{"id":"206/298","s":"OGN","c":"OGN-206/298","n":"등에 등을 맞대고","e":"Back to Back","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/206.jpg","pn":200,"pf":1500},{"id":"207/298","s":"OGN","c":"OGN-207/298","n":"영광의 부름","e":"Call to Glory","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/207.jpg","pn":200,"pf":1000},{"id":"208/298","s":"OGN","c":"OGN-208/298","n":"잔인한 후원자","e":"Cruel Patron","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/208.jpg","pn":200,"pf":500},{"id":"209/298","s":"OGN","c":"OGN-209/298","n":"약자 도륙","e":"Cull the Weak","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/209.jpg","pn":200,"pf":1500},{"id":"210/298","s":"OGN","c":"OGN-210/298","n":"대담한 포로","e":"Daring Poro","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/210.jpg","pn":200,"pf":500},{"id":"211/298","s":"OGN","c":"OGN-211/298","n":"충직한 제작자","e":"Faithful Manufactor","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/211.jpg","pn":200,"pf":1500},{"id":"212/298","s":"OGN","c":"OGN-212/298","n":"미래의 대장간","e":"Forge of the Future","r":"커먼","t":"도구","d":"질서","i":"https://cardham.app/img/c/212.jpg","pn":200,"pf":500},{"id":"213/298","s":"OGN","c":"OGN-213/298","n":"숨겨진 칼날","e":"Hidden Blade","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/213.jpg","pn":200,"pf":2500},{"id":"214/298","s":"OGN","c":"OGN-214/298","n":"질서 룬","e":"Order Rune","r":"커먼","t":"룬","d":"질서","i":"https://cardham.app/img/c/214.jpg","pn":300,"pf":null},{"id":"214a/298","s":"OGN","c":"OGN-214a/298","n":"질서 룬","e":"Order Rune","r":"쇼케이스","t":"룬","d":"질서","i":"https://cardham.app/img/c/214a.jpg","pn":null,"pf":9000},{"id":"215/298","s":"OGN","c":"OGN-215/298","n":"갑판장","e":"Petty Officer","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/215.jpg","pn":200,"pf":500},{"id":"216/298","s":"OGN","c":"OGN-216/298","n":"높이 나는 정찰병","e":"Soaring Scout","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/216.jpg","pn":200,"pf":1500},{"id":"217/298","s":"OGN","c":"OGN-217/298","n":"영광을 좇는 트리파르 병사","e":"Trifarian Gloryseeker","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/217.jpg","pn":200,"pf":500},{"id":"218/298","s":"OGN","c":"OGN-218/298","n":"선봉대 대장","e":"Vanguard Captain","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/218.jpg","pn":200,"pf":1500},{"id":"219/298","s":"OGN","c":"OGN-219/298","n":"선봉대 병장","e":"Vanguard Sergeant","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/219.jpg","pn":200,"pf":1500},{"id":"220/298","s":"OGN","c":"OGN-220/298","n":"안면 강타","e":"Facebreaker","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/220.jpg","pn":300,"pf":1000},{"id":"221/298","s":"OGN","c":"OGN-221/298","n":"제국의 법령","e":"Imperial Decree","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/221.jpg","pn":1000,"pf":2500},{"id":"222/298","s":"OGN","c":"OGN-222/298","n":"녹서스 군악대","e":"Noxian Drummer","r":"언커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/222.jpg","pn":300,"pf":1000},{"id":"223/298","s":"OGN","c":"OGN-223/298","n":"봉우리 수호자","e":"Peak Guardian","r":"언커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/223.jpg","pn":300,"pf":500},{"id":"224/298","s":"OGN","c":"OGN-224/298","n":"인양","e":"Salvage","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/224.jpg","pn":1500,"pf":5000},{"id":"225/298","s":"OGN","c":"OGN-225/298","n":"솔라리 대장","e":"Solari Chief","r":"언커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/225.jpg","pn":300,"pf":500},{"id":"226/298","s":"OGN","c":"OGN-226/298","n":"유령 부인","e":"Spectral Matron","r":"언커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/226.jpg","pn":300,"pf":1000},{"id":"227/298","s":"OGN","c":"OGN-227/298","n":"솔라리의 상징","e":"Symbol of the Solari","r":"언커먼","t":"도구","d":"질서","i":"https://cardham.app/img/c/227.jpg","pn":300,"pf":500},{"id":"228/298","s":"OGN","c":"OGN-228/298","n":"선봉대 투구","e":"Vanguard Helm","r":"언커먼","t":"도구","d":"질서","i":"https://cardham.app/img/c/228.jpg","pn":300,"pf":1000},{"id":"229/298","s":"OGN","c":"OGN-229/298","n":"복수","e":"Vengeance","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/229.jpg","pn":300,"pf":2000},{"id":"230/298","s":"OGN","c":"OGN-230/298","n":"알버스 페로스","e":"Albus Ferros","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/230.jpg","pn":null,"pf":500},{"id":"231/298","s":"OGN","c":"OGN-231/298","n":"사령관 레드로스","e":"Commander Ledros","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/231.jpg","pn":null,"pf":500},{"id":"232/298","s":"OGN","c":"OGN-232/298","n":"피오라 승리자","e":"Fiora, Victorious","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/232.jpg","pn":null,"pf":2000},{"id":"233/298","s":"OGN","c":"OGN-233/298","n":"웅장한 책략","e":"Grand Strategem","r":"레어","t":"주문","d":"질서","i":"https://cardham.app/img/c/233.jpg","pn":null,"pf":1000},{"id":"234/298","s":"OGN","c":"OGN-234/298","n":"길들인 드래곤","e":"Harnessed Dragon","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/234.jpg","pn":null,"pf":500},{"id":"235/298","s":"OGN","c":"OGN-235/298","n":"카르마 정신 집중","e":"Karma, Channeler","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/235.jpg","pn":null,"pf":500},{"id":"236/298","s":"OGN","c":"OGN-236/298","n":"카서스 영원","e":"Karthus, Eternal","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/236.jpg","pn":null,"pf":500},{"id":"237/298","s":"OGN","c":"OGN-237/298","n":"왕의 칙령","e":"King's Edict","r":"레어","t":"주문","d":"질서","i":"https://cardham.app/img/c/237.jpg","pn":null,"pf":500},{"id":"238/298","s":"OGN","c":"OGN-238/298","n":"레오나 결연","e":"Leona, Determined","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/238.jpg","pn":null,"pf":600},{"id":"238a/298","s":"OGN","c":"OGN-238a/298","n":"레오나 결연","e":"Leona, Determined","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/c/238a.jpg","pn":null,"pf":3000},{"id":"239/298","s":"OGN","c":"OGN-239/298","n":"기계 복음","e":"Machine Evangel","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/239.jpg","pn":null,"pf":700},{"id":"240/298","s":"OGN","c":"OGN-240/298","n":"세트 두목","e":"Sett, Kingpin","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/240.jpg","pn":null,"pf":2000},{"id":"240a/298","s":"OGN","c":"OGN-240a/298","n":"세트 두목","e":"Sett, Kingpin","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/c/240a.jpg","pn":null,"pf":4000},{"id":"241/298","s":"OGN","c":"OGN-241/298","n":"쉔 킨코우","e":"Shen, Kinkou","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/c/241.jpg","pn":null,"pf":1500},{"id":"242/298","s":"OGN","c":"OGN-242/298","n":"미끼 갈고리","e":"Baited Hook","r":"에픽","t":"도구","d":"질서","i":"https://cardham.app/img/c/242.jpg","pn":null,"pf":8000},{"id":"243/298","s":"OGN","c":"OGN-243/298","n":"다리우스 처형자","e":"Darius, Executioner","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/c/243.jpg","pn":null,"pf":2000},{"id":"243a/298","s":"OGN","c":"OGN-243a/298","n":"다리우스 처형자","e":"Darius, Executioner","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/c/243a.jpg","pn":null,"pf":2000},{"id":"244/298","s":"OGN","c":"OGN-244/298","n":"신성한 심판","e":"Divine Judgment","r":"에픽","t":"주문","d":"질서","i":"https://cardham.app/img/c/244.jpg","pn":null,"pf":2000},{"id":"245/298","s":"OGN","c":"OGN-245/298","n":"단합의 문장","e":"Seal of Unity","r":"에픽","t":"도구","d":"질서","i":"https://cardham.app/img/c/245.jpg","pn":null,"pf":7500},{"id":"246/298","s":"OGN","c":"OGN-246/298","n":"빅토르 지도자","e":"Viktor, Leader","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/c/246.jpg","pn":null,"pf":2500},{"id":"246a/298","s":"OGN","c":"OGN-246a/298","n":"빅토르 지도자","e":"Viktor, Leader","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/c/246a.jpg","pn":null,"pf":4000},{"id":"247/298","s":"OGN","c":"OGN-247/298","n":"카이사 공허의 딸","e":"Kai'Sa, Daughter of the Void","r":"레어","t":"레전드","d":"분노·정신","i":"https://cardham.app/img/c/247.jpg","pn":null,"pf":1000},{"id":"248/298","s":"OGN","c":"OGN-248/298","n":"이케시아 폭우","e":"Icathian Rain","r":"에픽","t":"주문","d":"분노·정신","i":"https://cardham.app/img/c/248.jpg","pn":null,"pf":7000},{"id":"249/298","s":"OGN","c":"OGN-249/298","n":"볼리베어 무자비한 폭풍","e":"Volibear, Relentless Storm","r":"레어","t":"레전드","d":"분노·신체","i":"https://cardham.app/img/c/249.jpg","pn":null,"pf":1000},{"id":"250/298","s":"OGN","c":"OGN-250/298","n":"폭풍을 부르는 자","e":"Stormbringer","r":"에픽","t":"주문","d":"분노·신체","i":"https://cardham.app/img/c/250.jpg","pn":null,"pf":2000},{"id":"251/298","s":"OGN","c":"OGN-251/298","n":"징크스 난폭한 말괄량이","e":"Jinx, Loose Cannon","r":"레어","t":"레전드","d":"분노·혼돈","i":"https://cardham.app/img/c/251.jpg","pn":null,"pf":1000},{"id":"252/298","s":"OGN","c":"OGN-252/298","n":"초강력 초토화 로켓!","e":"Super Mega Death Rocket!","r":"에픽","t":"주문","d":"분노·혼돈","i":"https://cardham.app/img/c/252.jpg","pn":null,"pf":2500},{"id":"253/298","s":"OGN","c":"OGN-253/298","n":"다리우스 녹서스의 실력자","e":"Darius, Hand of Noxus","r":"레어","t":"레전드","d":"분노·질서","i":"https://cardham.app/img/c/253.jpg","pn":null,"pf":1000},{"id":"254/298","s":"OGN","c":"OGN-254/298","n":"녹서스의 단두대","e":"Noxian Guillotine","r":"에픽","t":"주문","d":"분노·질서","i":"https://cardham.app/img/c/254.jpg","pn":null,"pf":2000},{"id":"255/298","s":"OGN","c":"OGN-255/298","n":"아리 구미호","e":"Ahri, Nine-Tailed Fox","r":"레어","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/c/255.jpg","pn":null,"pf":2000},{"id":"256/298","s":"OGN","c":"OGN-256/298","n":"여우불","e":"Fox-Fire","r":"에픽","t":"주문","d":"평정·정신","i":"https://cardham.app/img/c/256.jpg","pn":null,"pf":2000},{"id":"257/298","s":"OGN","c":"OGN-257/298","n":"리 신 눈먼 수도승","e":"Lee Sin, Blind Monk","r":"레어","t":"레전드","d":"평정·신체","i":"https://cardham.app/img/c/257.jpg","pn":null,"pf":1000},{"id":"258/298","s":"OGN","c":"OGN-258/298","n":"용의 분노","e":"Dragon's Rage","r":"에픽","t":"주문","d":"평정·신체","i":"https://cardham.app/img/c/258.jpg","pn":null,"pf":2000},{"id":"259/298","s":"OGN","c":"OGN-259/298","n":"야스오 용서받지 못한 자","e":"Yasuo, Unforgiven","r":"레어","t":"레전드","d":"평정·혼돈","i":"https://cardham.app/img/c/259.jpg","pn":null,"pf":1000},{"id":"260/298","s":"OGN","c":"OGN-260/298","n":"최후의 숨결","e":"Last Breath","r":"에픽","t":"주문","d":"평정·혼돈","i":"https://cardham.app/img/c/260.jpg","pn":null,"pf":2000},{"id":"261/298","s":"OGN","c":"OGN-261/298","n":"레오나 여명의 빛","e":"Leona, Radiant Dawn","r":"레어","t":"레전드","d":"평정·질서","i":"https://cardham.app/img/c/261.jpg","pn":null,"pf":1000},{"id":"262/298","s":"OGN","c":"OGN-262/298","n":"천공의 검","e":"Zenith Blade","r":"에픽","t":"주문","d":"평정·질서","i":"https://cardham.app/img/c/262.jpg","pn":null,"pf":3000},{"id":"263/298","s":"OGN","c":"OGN-263/298","n":"티모 날쌘 정찰병","e":"Teemo, Swift Scout","r":"레어","t":"레전드","d":"정신·혼돈","i":"https://cardham.app/img/c/263.jpg","pn":null,"pf":1000},{"id":"264/298","s":"OGN","c":"OGN-264/298","n":"유격 전투","e":"Guerilla Warfare","r":"에픽","t":"주문","d":"정신·혼돈","i":"https://cardham.app/img/c/264.jpg","pn":null,"pf":2500},{"id":"265/298","s":"OGN","c":"OGN-265/298","n":"빅토르 아케인의 전령관","e":"Viktor, Herald of the Arcane","r":"레어","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/c/265.jpg","pn":null,"pf":1000},{"id":"266/298","s":"OGN","c":"OGN-266/298","n":"힘의 흡수","e":"Siphon Power","r":"에픽","t":"주문","d":"정신·질서","i":"https://cardham.app/img/c/266.jpg","pn":null,"pf":2000},{"id":"267/298","s":"OGN","c":"OGN-267/298","n":"미스 포츈 현상금 사냥꾼","e":"Miss Fortune, Bounty Hunter","r":"레어","t":"레전드","d":"신체·혼돈","i":"https://cardham.app/img/c/267.jpg","pn":null,"pf":1000},{"id":"268/298","s":"OGN","c":"OGN-268/298","n":"쌍권총 난사","e":"Bullet Time","r":"에픽","t":"주문","d":"신체·혼돈","i":"https://cardham.app/img/c/268.jpg","pn":null,"pf":2000},{"id":"269/298","s":"OGN","c":"OGN-269/298","n":"세트 우두머리","e":"Sett, The Boss","r":"레어","t":"레전드","d":"신체·질서","i":"https://cardham.app/img/c/269.jpg","pn":null,"pf":1000},{"id":"270/298","s":"OGN","c":"OGN-270/298","n":"대미 장식","e":"Showstopper","r":"에픽","t":"주문","d":"신체·질서","i":"https://cardham.app/img/c/270.jpg","pn":null,"pf":4000},{"id":"271/298","s":"OGN","c":"OGN-271/298","n":"신병 (데마시아)","e":"Recruit (271) // Buff","r":"커먼","t":"유닛","d":"무색","i":"https://cardham.app/img/c/271.jpg","pn":300,"pf":null},{"id":"272/298","s":"OGN","c":"OGN-272/298","n":"신병 (녹서스)","e":"Recruit (272) // Buff","r":"커먼","t":"유닛","d":"무색","i":"https://cardham.app/img/c/272.jpg","pn":300,"pf":null},{"id":"273/298","s":"OGN","c":"OGN-273/298","n":"신병 (자운)","e":"Recruit (273) // Buff","r":"커먼","t":"유닛","d":"무색","i":"https://cardham.app/img/c/273.jpg","pn":300,"pf":null},{"id":"274/298","s":"OGN","c":"OGN-274/298","n":"정령","e":"Sprite (274) // Buff","r":"커먼","t":"유닛","d":"무색","i":"https://cardham.app/img/c/274.jpg","pn":300,"pf":null},{"id":"275/298","s":"OGN","c":"OGN-275/298","n":"단합의 제단","e":"Altar to Unity","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/275.jpg","pn":300,"pf":1000},{"id":"276/298","s":"OGN","c":"OGN-276/298","n":"수행자의 오르막","e":"Aspirant's Climb","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/276.jpg","pn":300,"pf":1000},{"id":"277/298","s":"OGN","c":"OGN-277/298","n":"뒷골목 술집","e":"Back-Alley Bar","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/277.jpg","pn":300,"pf":1000},{"id":"278/298","s":"OGN","c":"OGN-278/298","n":"벤들 나무","e":"Bandle Tree","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/278.jpg","pn":300,"pf":1500},{"id":"279/298","s":"OGN","c":"OGN-279/298","n":"요새화 진형","e":"Fortified Position","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/279.jpg","pn":300,"pf":1000},{"id":"280/298","s":"OGN","c":"OGN-280/298","n":"신의 버드나무 숲","e":"Grove of the God-Willow","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/280.jpg","pn":300,"pf":3000},{"id":"281/298","s":"OGN","c":"OGN-281/298","n":"신성한 무덤","e":"Hallowed Tomb","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/281.jpg","pn":300,"pf":1000},{"id":"282/298","s":"OGN","c":"OGN-282/298","n":"히라나 수도원","e":"Monastery of Hirana","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/282.jpg","pn":300,"pf":1000},{"id":"283/298","s":"OGN","c":"OGN-283/298","n":"나보리 투기장","e":"Navori Fighting Pit","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/283.jpg","pn":300,"pf":1500},{"id":"284/298","s":"OGN","c":"OGN-284/298","n":"힘의 오벨리스크","e":"Obelisk of Power","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/284.jpg","pn":200,"pf":500},{"id":"285/298","s":"OGN","c":"OGN-285/298","n":"약탈자의 노","e":"Reaver's Row","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/285.jpg","pn":200,"pf":500},{"id":"286/298","s":"OGN","c":"OGN-286/298","n":"검투사 투기장","e":"Reckoner's Arena","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/286.jpg","pn":300,"pf":1000},{"id":"287/298","s":"OGN","c":"OGN-287/298","n":"폭풍의 인장","e":"Sigil of the Storm","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/287.jpg","pn":300,"pf":1000},{"id":"288/298","s":"OGN","c":"OGN-288/298","n":"별 봉우리","e":"Startipped Peak","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/288.jpg","pn":300,"pf":1000},{"id":"289/298","s":"OGN","c":"OGN-289/298","n":"타곤의 봉우리","e":"Targon's Peak","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/289.jpg","pn":300,"pf":4000},{"id":"290/298","s":"OGN","c":"OGN-290/298","n":"투기장의 최고봉","e":"The Arena's Greatest","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/290.jpg","pn":300,"pf":1500},{"id":"291/298","s":"OGN","c":"OGN-291/298","n":"촛불 성소","e":"The Candlelit Sanctum","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/291.jpg","pn":300,"pf":2000},{"id":"292/298","s":"OGN","c":"OGN-292/298","n":"꿈꾸는 나무","e":"The Dreaming Tree","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/292.jpg","pn":200,"pf":500},{"id":"293/298","s":"OGN","c":"OGN-293/298","n":"대광장","e":"The Grand Plaza","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/293.jpg","pn":300,"pf":1000},{"id":"294/298","s":"OGN","c":"OGN-294/298","n":"트리파르 주둔지","e":"Trifarian War Camp","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/294.jpg","pn":300,"pf":1500},{"id":"295/298","s":"OGN","c":"OGN-295/298","n":"썩은 아귀 둥지","e":"Vilemaw's Lair","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/295.jpg","pn":300,"pf":4000},{"id":"296/298","s":"OGN","c":"OGN-296/298","n":"공허의 문","e":"Void Gate","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/296.jpg","pn":300,"pf":1500},{"id":"297/298","s":"OGN","c":"OGN-297/298","n":"바람이 부는 언덕","e":"Windswept Hillock","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/297.jpg","pn":300,"pf":1500},{"id":"298/298","s":"OGN","c":"OGN-298/298","n":"자운 땅굴","e":"Zaun Warrens","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/c/298.jpg","pn":300,"pf":2000},{"id":"299/298","s":"OGN","c":"OGN-299/298","n":"카이사 공허의 딸 (오버넘버)","e":"Kai'Sa, Daughter of the Void (Overnumbered)","r":"쇼케이스","t":"레전드","d":"분노·정신","i":"https://cardham.app/img/c/299.jpg","pn":null,"pf":65000},{"id":"299*/298","s":"OGN","c":"OGN-299*/298","n":"카이사 공허의 딸 (시그니처)","e":"Kai'Sa, Daughter of the Void (Signature)","r":"쇼케이스","t":"레전드","d":"분노·정신","i":"https://cardham.app/img/c/299s.jpg","pn":null,"pf":550000},{"id":"300/298","s":"OGN","c":"OGN-300/298","n":"볼리베어 무자비한 폭풍 (오버넘버)","e":"Volibear, Relentless Storm (Overnumbered)","r":"쇼케이스","t":"레전드","d":"분노·신체","i":"https://cardham.app/img/c/300.jpg","pn":null,"pf":30000},{"id":"300*/298","s":"OGN","c":"OGN-300*/298","n":"볼리베어 무자비한 폭풍 (시그니처)","e":"Volibear, Relentless Storm (Signature)","r":"쇼케이스","t":"레전드","d":"분노·신체","i":"https://cardham.app/img/c/300s.jpg","pn":null,"pf":200000},{"id":"301/298","s":"OGN","c":"OGN-301/298","n":"징크스 난폭한 말괄량이 (오버넘버)","e":"Jinx, Loose Cannon (Overnumbered)","r":"쇼케이스","t":"레전드","d":"분노·혼돈","i":"https://cardham.app/img/c/301.jpg","pn":null,"pf":30000},{"id":"301*/298","s":"OGN","c":"OGN-301*/298","n":"징크스 난폭한 말괄량이 (시그니처)","e":"Jinx, Loose Cannon (Signature)","r":"쇼케이스","t":"레전드","d":"분노·혼돈","i":"https://cardham.app/img/c/301s.jpg","pn":null,"pf":null},{"id":"302/298","s":"OGN","c":"OGN-302/298","n":"다리우스 녹서스의 실력자 (오버넘버)","e":"Darius, Hand of Noxus (Overnumbered)","r":"쇼케이스","t":"레전드","d":"분노·질서","i":"https://cardham.app/img/c/302.jpg","pn":null,"pf":20000},{"id":"302*/298","s":"OGN","c":"OGN-302*/298","n":"다리우스 녹서스의 실력자 (시그니처)","e":"Darius, Hand of Noxus (Signature)","r":"쇼케이스","t":"레전드","d":"분노·질서","i":"https://cardham.app/img/c/302s.jpg","pn":null,"pf":200000},{"id":"303/298","s":"OGN","c":"OGN-303/298","n":"아리 구미호 (오버넘버)","e":"Ahri, Nine-Tailed Fox (Overnumbered)","r":"쇼케이스","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/c/303.jpg","pn":null,"pf":80000},{"id":"303a/298","s":"OGN","c":"OGN-303a/298","n":"아리 구미호 (한복 오버넘버)","e":"Ahri, Nine-Tailed Fox (Overnumbered)","r":"쇼케이스","t":"기타","d":"","i":"https://cardham.app/img/c/303a-4.jpg","pn":null,"pf":1200000},{"id":"303as/298","s":"OGN","c":"OGN-303as/298","n":"아리 구미호 (한복 시그니처)","e":"Ahri, Nine-Tailed Fox (Signature)","r":"쇼케이스","t":"기타","d":"","i":"https://cardham.app/img/c/303as-3.jpg","pn":null,"pf":null},{"id":"303*/298","s":"OGN","c":"OGN-303*/298","n":"아리 구미호 (시그니처)","e":"Ahri, Nine-Tailed Fox (Signature)","r":"쇼케이스","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/c/303s.jpg","pn":null,"pf":null},{"id":"304/298","s":"OGN","c":"OGN-304/298","n":"리 신 눈먼 수도승 (오버넘버)","e":"Lee Sin, Blind Monk (Overnumbered)","r":"쇼케이스","t":"레전드","d":"평정·신체","i":"https://cardham.app/img/c/304.jpg","pn":null,"pf":30000},{"id":"304*/298","s":"OGN","c":"OGN-304*/298","n":"리 신 눈먼 수도승 (시그니처)","e":"Lee Sin, Blind Monk (Signature)","r":"쇼케이스","t":"레전드","d":"평정·신체","i":"https://cardham.app/img/c/304s.jpg","pn":null,"pf":null},{"id":"305/298","s":"OGN","c":"OGN-305/298","n":"야스오 용서받지 못한 자 (오버넘버)","e":"Yasuo, Unforgiven (Overnumbered)","r":"쇼케이스","t":"레전드","d":"평정·혼돈","i":"https://cardham.app/img/c/305.jpg","pn":null,"pf":25000},{"id":"305*/298","s":"OGN","c":"OGN-305*/298","n":"야스오 용서받지 못한 자 (시그니처)","e":"Yasuo, Unforgiven (Signature)","r":"쇼케이스","t":"레전드","d":"평정·혼돈","i":"https://cardham.app/img/c/305s.jpg","pn":null,"pf":null},{"id":"306/298","s":"OGN","c":"OGN-306/298","n":"레오나 여명의 빛 (오버넘버)","e":"Leona, Radiant Dawn (Overnumbered)","r":"쇼케이스","t":"레전드","d":"평정·질서","i":"https://cardham.app/img/c/306.jpg","pn":null,"pf":25000},{"id":"306*/298","s":"OGN","c":"OGN-306*/298","n":"레오나 여명의 빛 (시그니처)","e":"Leona, Radiant Dawn (Signature)","r":"쇼케이스","t":"레전드","d":"평정·질서","i":"https://cardham.app/img/c/306s.jpg","pn":null,"pf":null},{"id":"307/298","s":"OGN","c":"OGN-307/298","n":"티모 날쌘 정찰병 (오버넘버)","e":"Teemo, Swift Scout (Overnumbered)","r":"쇼케이스","t":"레전드","d":"정신·혼돈","i":"https://cardham.app/img/c/307.jpg","pn":null,"pf":35000},{"id":"307*/298","s":"OGN","c":"OGN-307*/298","n":"티모 날쌘 정찰병 (시그니처)","e":"Teemo, Swift Scout (Signature)","r":"쇼케이스","t":"레전드","d":"정신·혼돈","i":"https://cardham.app/img/c/307s.jpg","pn":null,"pf":null},{"id":"308/298","s":"OGN","c":"OGN-308/298","n":"빅토르 아케인의 전령관 (오버넘버)","e":"Viktor, Herald of the Arcane (Overnumbered)","r":"쇼케이스","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/c/308.jpg","pn":null,"pf":35000},{"id":"308*/298","s":"OGN","c":"OGN-308*/298","n":"빅토르 아케인의 전령관 (시그니처)","e":"Viktor, Herald of the Arcane (Signature)","r":"쇼케이스","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/c/308s.jpg","pn":null,"pf":null},{"id":"309/298","s":"OGN","c":"OGN-309/298","n":"미스 포츈 현상금 사냥꾼 (오버넘버)","e":"Miss Fortune, Bounty Hunter (Overnumbered)","r":"쇼케이스","t":"레전드","d":"신체·혼돈","i":"https://cardham.app/img/c/309.jpg","pn":null,"pf":35000},{"id":"309*/298","s":"OGN","c":"OGN-309*/298","n":"미스 포츈 현상금 사냥꾼 (시그니처)","e":"Miss Fortune, Bounty Hunter (Signature)","r":"쇼케이스","t":"레전드","d":"신체·혼돈","i":"https://cardham.app/img/c/309s.jpg","pn":null,"pf":350000},{"id":"310/298","s":"OGN","c":"OGN-310/298","n":"세트 우두머리 (오버넘버)","e":"Sett, The Boss (Overnumbered)","r":"쇼케이스","t":"레전드","d":"신체·질서","i":"https://cardham.app/img/c/310.jpg","pn":null,"pf":32000},{"id":"310*/298","s":"OGN","c":"OGN-310*/298","n":"세트 우두머리 (시그니처)","e":"Sett, The Boss (Signature)","r":"쇼케이스","t":"레전드","d":"신체·질서","i":"https://cardham.app/img/c/310s.jpg","pn":null,"pf":null},{"id":"SFD-001","s":"SFD","c":"SFD-001/221","n":"역경을 뚫고","e":"Against the Odds","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/001.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-002","s":"SFD","c":"SFD-002/221","n":"무장한 습격자","e":"Armed Assailant","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/002.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-003","s":"SFD","c":"SFD-003/221","n":"광기의 피","e":"Blood Rush","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/003.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-004","s":"SFD","c":"SFD-004/221","n":"매복 덫","e":"Bushwhack","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/004.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-005","s":"SFD","c":"SFD-005/221","n":"폭파","e":"Detonate","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/005.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-006","s":"SFD","c":"SFD-006/221","n":"적극적인 용사냥개","e":"Eager Drakehound","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/006.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-007","s":"SFD","c":"SFD-007/221","n":"보석 교란기","e":"Gem Jammer","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/007.jpg?v=1208","pn":300,"pf":1200},{"id":"SFD-008","s":"SFD","c":"SFD-008/221","n":"선임 감시자","e":"Sentinel Adept","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/008.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-009","s":"SFD","c":"SFD-009/221","n":"톱날 단검","e":"Serrated Dirk","r":"커먼","t":"도구","d":"분노","i":"https://cardham.app/img/s/sfd/009.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-010","s":"SFD","c":"SFD-010/221","n":"공허 정찰병","e":"Void Drone","r":"커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/010.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-011","s":"SFD","c":"SFD-011/221","n":"절묘한 조준","e":"Angle Shot","r":"언커먼","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/011.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-012","s":"SFD","c":"SFD-012/221","n":"공성퇴","e":"Battering Ram","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/012.jpg?v=1208","pn":300,"pf":3000},{"id":"SFD-013","s":"SFD","c":"SFD-013/221","n":"폭파단 견습생","e":"Blast Corps Cadet","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/013.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-014","s":"SFD","c":"SFD-014/221","n":"미노타우로스 검투사","e":"Minotaur Reckoner","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/014.jpg?v=1208","pn":300,"pf":1400},{"id":"SFD-015","s":"SFD","c":"SFD-015/221","n":"걸터앉은 암흑룡","e":"Perched Grimwyrm","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/015.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-016","s":"SFD","c":"SFD-016/221","n":"곡궁","e":"Recurve Bow","r":"언커먼","t":"도구","d":"분노","i":"https://cardham.app/img/s/sfd/016.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-017","s":"SFD","c":"SFD-017/221","n":"갑작스러운 폭풍","e":"Sudden Storm","r":"언커먼","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/017.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-018","s":"SFD","c":"SFD-018/221","n":"새끼 공허충","e":"Void Hatchling","r":"언커먼","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/018.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-019","s":"SFD","c":"SFD-019/221","n":"조립 장치","e":"Assembly Rig","r":"레어","t":"도구","d":"분노","i":"https://cardham.app/img/s/sfd/019.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-020","s":"SFD","c":"SFD-020/221","n":"드레이븐 토벌자","e":"Draven","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/020.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-020a","s":"SFD","c":"SFD-020a/221","n":"드레이븐 토벌자","e":"Draven","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/020a.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-021","s":"SFD","c":"SFD-021/221","n":"강철의 선도자","e":"Ferrous Forerunner","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/021.jpg?v=1208","pn":null,"pf":4000},{"id":"SFD-022","s":"SFD","c":"SFD-022/221","n":"롱소드","e":"Long Sword","r":"레어","t":"도구","d":"분노","i":"https://cardham.app/img/s/sfd/022.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-023","s":"SFD","c":"SFD-023/221","n":"꿰뚫는 빛","e":"Piercing Light","r":"레어","t":"주문","d":"분노","i":"https://cardham.app/img/s/sfd/023.jpg?v=1208","pn":null,"pf":2000},{"id":"SFD-024","s":"SFD","c":"SFD-024/221","n":"렐 자성","e":"Rell","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/024.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-025","s":"SFD","c":"SFD-025/221","n":"렝가 습격","e":"Rengar","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/025.jpg?v=1208","pn":null,"pf":1200},{"id":"SFD-026","s":"SFD","c":"SFD-026/221","n":"럼블 다혈질","e":"Rumble","r":"레어","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/026.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-026a","s":"SFD","c":"SFD-026a/221","n":"럼블 다혈질","e":"Rumble","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/026a.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-027","s":"SFD","c":"SFD-027/221","n":"모래 언덕 파괴자","e":"Dunebreaker","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/027.jpg?v=1208","pn":null,"pf":2300},{"id":"SFD-028","s":"SFD","c":"SFD-028/221","n":"루시안 총잡이","e":"Lucian","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/028.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-028a","s":"SFD","c":"SFD-028a/221","n":"루시안 총잡이","e":"Lucian","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/028a.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-029","s":"SFD","c":"SFD-029/221","n":"렉사이 침투자","e":"Rek'Sai","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/029.jpg?v=1208","pn":null,"pf":7000},{"id":"SFD-029a","s":"SFD","c":"SFD-029a/221","n":"렉사이 침투자","e":"Rek'Sai","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/029a.jpg?v=1208","pn":null,"pf":8000},{"id":"SFD-030","s":"SFD","c":"SFD-030/221","n":"아레이온의 강하","e":"Skyfall of Areion","r":"에픽","t":"도구","d":"분노","i":"https://cardham.app/img/s/sfd/030.jpg?v=1208","pn":null,"pf":5000},{"id":"SFD-031","s":"SFD","c":"SFD-031/221","n":"사막의 부름","e":"Desert's Call","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/s/sfd/031.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-032","s":"SFD","c":"SFD-032/221","n":"무장 해제 갈퀴","e":"Disarming Rake","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/032.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-033","s":"SFD","c":"SFD-033/221","n":"도란의 방패","e":"Doran's Shield","r":"커먼","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/033.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-034","s":"SFD","c":"SFD-034/221","n":"야생의 힘","e":"Feral Strength","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/s/sfd/034.jpg?v=1208","pn":300,"pf":900},{"id":"SFD-035","s":"SFD","c":"SFD-035/221","n":"통로의 수호자","e":"Guardian of the Passage","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/035.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-036","s":"SFD","c":"SFD-036/221","n":"외로운 포로","e":"Lonely Poro","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/036.jpg?v=1208","pn":300,"pf":900},{"id":"SFD-037","s":"SFD","c":"SFD-037/221","n":"나보리 정찰병","e":"Navori Scout","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/037.jpg?v=1208","pn":300,"pf":800},{"id":"SFD-038","s":"SFD","c":"SFD-038/221","n":"리본 무용수","e":"Ribbon Dancer","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/038.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-039","s":"SFD","c":"SFD-039/221","n":"왕실 수행원","e":"Royal Entourage","r":"커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/039.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-040","s":"SFD","c":"SFD-040/221","n":"퍽!","e":"Thwonk!","r":"커먼","t":"주문","d":"평정","i":"https://cardham.app/img/s/sfd/040.jpg?v=1208","pn":300,"pf":1400},{"id":"SFD-041","s":"SFD","c":"SFD-041/221","n":"수습 대장장이","e":"Apprentice Smith","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/041.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-042","s":"SFD","c":"SFD-042/221","n":"야수화","e":"Brutalizer","r":"언커먼","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/042.jpg?v=1208","pn":1200,"pf":3000},{"id":"SFD-043","s":"SFD","c":"SFD-043/221","n":"황제의 진영","e":"Emperor's Divide","r":"언커먼","t":"주문","d":"평정","i":"https://cardham.app/img/s/sfd/043.jpg?v=1208","pn":500,"pf":3000},{"id":"SFD-044","s":"SFD","c":"SFD-044/221","n":"군단 병참장교","e":"Legion Quartermaster","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/044.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-045","s":"SFD","c":"SFD-045/221","n":"어림없다","e":"Not So Fast","r":"언커먼","t":"주문","d":"평정","i":"https://cardham.app/img/s/sfd/045.jpg?v=1208","pn":1000,"pf":3600},{"id":"SFD-046","s":"SFD","c":"SFD-046/221","n":"포로 간식","e":"Poro Snax","r":"언커먼","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/046.jpg?v=1208","pn":300,"pf":2000},{"id":"SFD-047","s":"SFD","c":"SFD-047/221","n":"유인원 선조","e":"Simian Ancestor","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/047.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-048","s":"SFD","c":"SFD-048/221","n":"스텔라콘치기","e":"Stellacorn Herder","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/048.jpg?v=1208","pn":1000,"pf":3000},{"id":"SFD-049","s":"SFD","c":"SFD-049/221","n":"아펠리오스 고귀","e":"Aphelios","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/049.jpg?v=1208","pn":null,"pf":900},{"id":"SFD-050","s":"SFD","c":"SFD-050/221","n":"아지르 초월체","e":"Azir","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/050.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-050a","s":"SFD","c":"SFD-050a/221","n":"아지르 초월체","e":"Azir","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/050a.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-051","s":"SFD","c":"SFD-051/221","n":"수호 천사","e":"Guardian Angel","r":"레어","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/051.jpg?v=1208","pn":null,"pf":4000},{"id":"SFD-052","s":"SFD","c":"SFD-052/221","n":"검은 얼음의 심장","e":"Heart of Dark Ice","r":"레어","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/052.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-053","s":"SFD","c":"SFD-053/221","n":"잔나 구원자","e":"Janna","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/053.jpg?v=1208","pn":null,"pf":900},{"id":"SFD-054","s":"SFD","c":"SFD-054/221","n":"잭스 추종 불허","e":"Jax","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/054.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-054a","s":"SFD","c":"SFD-054a/221","n":"잭스 추종 불허","e":"Jax","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/054a.jpg?v=1208","pn":null,"pf":2600},{"id":"SFD-055","s":"SFD","c":"SFD-055/221","n":"쓸데없이 큰 요들","e":"Needlessly Large Yordle","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/055.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-056","s":"SFD","c":"SFD-056/221","n":"스테락의 도전","e":"Sterak's Gage","r":"레어","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/056.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-057","s":"SFD","c":"SFD-057/221","n":"이렐리아 열성","e":"Irelia","r":"에픽","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/057.jpg?v=1208","pn":null,"pf":25000},{"id":"SFD-057a","s":"SFD","c":"SFD-057a/221","n":"이렐리아 열성","e":"Irelia","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/057a.jpg?v=1208","pn":null,"pf":30000},{"id":"SFD-058","s":"SFD","c":"SFD-058/221","n":"오른 대장장이","e":"Ornn","r":"에픽","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/058.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-058a","s":"SFD","c":"SFD-058a/221","n":"오른 대장장이","e":"Ornn","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/058a.jpg?v=1208","pn":null,"pf":3500},{"id":"SFD-059","s":"SFD","c":"SFD-059/221","n":"스벨손구르","e":"Svellsongur","r":"에픽","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/059.jpg?v=1208","pn":null,"pf":9000},{"id":"SFD-060","s":"SFD","c":"SFD-060/221","n":"티아나 크라운가드","e":"Tianna Crownguard","r":"에픽","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/060.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-061","s":"SFD","c":"SFD-061/221","n":"야심 찬 기술자","e":"Aspiring Engineer","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/061.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-062","s":"SFD","c":"SFD-062/221","n":"방울 로봇","e":"Bubble Bot","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/062.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-063","s":"SFD","c":"SFD-063/221","n":"화학공학 통","e":"Chemtech Cask","r":"커먼","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/063.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-064","s":"SFD","c":"SFD-064/221","n":"천 갑옷","e":"Cloth Armor","r":"커먼","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/064.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-065","s":"SFD","c":"SFD-065/221","n":"예측기","e":"Forecaster","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/065.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-066","s":"SFD","c":"SFD-066/221","n":"차가운 손길","e":"Frigid Touch","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/s/sfd/066.jpg?v=1208","pn":300,"pf":1100},{"id":"SFD-067","s":"SFD","c":"SFD-067/221","n":"새끼 서리털가죽","e":"Frostcoat Cub","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/067.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-068","s":"SFD","c":"SFD-068/221","n":"기계광","e":"Gearhead","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/068.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-069","s":"SFD","c":"SFD-069/221","n":"약탈자 포로","e":"Plundering Poro","r":"커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/069.jpg?v=1208","pn":500,"pf":1000},{"id":"SFD-070","s":"SFD","c":"SFD-070/221","n":"고통의 대가","e":"Wages of Pain","r":"커먼","t":"주문","d":"정신","i":"https://cardham.app/img/s/sfd/070.jpg?v=1208","pn":500,"pf":900},{"id":"SFD-071","s":"SFD","c":"SFD-071/221","n":"폭주 메크","e":"Breakneck Mech","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/071.jpg?v=1208","pn":300,"pf":1300},{"id":"SFD-072","s":"SFD","c":"SFD-072/221","n":"드롭보더","e":"Dropboarder","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/072.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-073","s":"SFD","c":"SFD-073/221","n":"실험적 마공학판","e":"Experimental Hexplate","r":"언커먼","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/073.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-074","s":"SFD","c":"SFD-074/221","n":"소매치기","e":"Pickpocket","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/074.jpg?v=1208","pn":400,"pf":2000},{"id":"SFD-075","s":"SFD","c":"SFD-075/221","n":"진보의 결실","e":"Prize of Progress","r":"언커먼","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/075.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-076","s":"SFD","c":"SFD-076/221","n":"급속 제작","e":"Production Surge","r":"언커먼","t":"주문","d":"정신","i":"https://cardham.app/img/s/sfd/076.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-077","s":"SFD","c":"SFD-077/221","n":"로켓 세례","e":"Rocket Barrage","r":"언커먼","t":"주문","d":"정신","i":"https://cardham.app/img/s/sfd/077.jpg?v=1208","pn":500,"pf":2100},{"id":"SFD-078","s":"SFD","c":"SFD-078/221","n":"시간의 차원문","e":"Temporal Portal","r":"언커먼","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/078.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-079","s":"SFD","c":"SFD-079/221","n":"바드 변화무쌍","e":"Bard","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/079.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-080","s":"SFD","c":"SFD-080/221","n":"불꽃 풀무질","e":"Bellows Breath","r":"레어","t":"주문","d":"정신","i":"https://cardham.app/img/s/sfd/080.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-081","s":"SFD","c":"SFD-081/221","n":"타짜","e":"Card Sharp","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/081.jpg?v=1208","pn":null,"pf":900},{"id":"SFD-082","s":"SFD","c":"SFD-082/221","n":"이즈리얼 맵시","e":"Ezreal","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/082.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-082a","s":"SFD","c":"SFD-082a/221","n":"이즈리얼 맵시","e":"Ezreal","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/082a.jpg?v=1208","pn":null,"pf":2000},{"id":"SFD-083","s":"SFD","c":"SFD-083/221","n":"마법공학 이상 현상","e":"Hextech Anomaly","r":"레어","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/083.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-084","s":"SFD","c":"SFD-084/221","n":"제이스 진보의 주인공","e":"Jayce","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/084.jpg?v=1208","pn":null,"pf":1200},{"id":"SFD-085","s":"SFD","c":"SFD-085/221","n":"오른 대장장이 신","e":"Ornn","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/085.jpg?v=1208","pn":null,"pf":900},{"id":"SFD-085a","s":"SFD","c":"SFD-085a/221","n":"오른 대장장이 신","e":"Ornn","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/085a.jpg?v=1208","pn":null,"pf":3000},{"id":"SFD-086","s":"SFD","c":"SFD-086/221","n":"세계 지도집","e":"World Atlas","r":"레어","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/086.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-087","s":"SFD","c":"SFD-087/221","n":"예감","e":"Premonition","r":"에픽","t":"주문","d":"정신","i":"https://cardham.app/img/s/sfd/087.jpg?v=1208","pn":null,"pf":4000},{"id":"SFD-088","s":"SFD","c":"SFD-088/221","n":"레나타 글라스크 흑막","e":"Renata Glasc","r":"에픽","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/088.jpg?v=1208","pn":null,"pf":1600},{"id":"SFD-088a","s":"SFD","c":"SFD-088a/221","n":"레나타 글라스크 흑막","e":"Renata Glasc","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/088a.jpg?v=1208","pn":null,"pf":3000},{"id":"SFD-089","s":"SFD","c":"SFD-089/221","n":"럼블 고철 수집가","e":"Rumble","r":"에픽","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/089.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-089a","s":"SFD","c":"SFD-089a/221","n":"럼블 고철 수집가","e":"Rumble","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/089a.jpg?v=1208","pn":null,"pf":2800},{"id":"SFD-090","s":"SFD","c":"SFD-090/221","n":"Z 드라이브","e":"The Zero Drive","r":"에픽","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/090.jpg?v=1208","pn":null,"pf":2000},{"id":"SFD-091","s":"SFD","c":"SFD-091/221","n":"부흐루 선장","e":"Buhru Captain","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/091.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-092","s":"SFD","c":"SFD-092/221","n":"전투 요리사","e":"Combat Chef","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/092.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-093","s":"SFD","c":"SFD-093/221","n":"불굴의 선봉대","e":"Dauntless Vanguard","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/093.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-094","s":"SFD","c":"SFD-094/221","n":"흉악날개","e":"Direwing","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/094.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-095","s":"SFD","c":"SFD-095/221","n":"도란의 검","e":"Doran's Blade","r":"커먼","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/095.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-096","s":"SFD","c":"SFD-096/221","n":"로렌트가 무기 관리인","e":"Laurent Bladekeeper","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/096.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-097","s":"SFD","c":"SFD-097/221","n":"일단 한 대 맞아","e":"Punch First","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/s/sfd/097.jpg?v=1208","pn":800,"pf":3000},{"id":"SFD-098","s":"SFD","c":"SFD-098/221","n":"바다 원숭이","e":"Sea Monkey","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/098.jpg?v=1208","pn":300,"pf":1400},{"id":"SFD-099","s":"SFD","c":"SFD-099/221","n":"베테랑 포로","e":"Veteran Poro","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/099.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-100","s":"SFD","c":"SFD-100/221","n":"요들 탐험가","e":"Yordle Explorer","r":"커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/100.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-101","s":"SFD","c":"SFD-101/221","n":"요정용","e":"Fae Dragon","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/101.jpg?v=1208","pn":300,"pf":2500},{"id":"SFD-102","s":"SFD","c":"SFD-102/221","n":"주문포식자","e":"Hexdrinker","r":"언커먼","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/102.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-103","s":"SFD","c":"SFD-103/221","n":"자울치","e":"Jaull-Fish","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/103.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-104","s":"SFD","c":"SFD-104/221","n":"페트리사이트 기념비","e":"Petricite Monument","r":"언커먼","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/104.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-105","s":"SFD","c":"SFD-105/221","n":"유물 사냥꾼","e":"Ruin Runner","r":"언커먼","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/105.jpg?v=1208","pn":800,"pf":3000},{"id":"SFD-106","s":"SFD","c":"SFD-106/221","n":"무력 과시","e":"Show of Strength","r":"언커먼","t":"주문","d":"신체","i":"https://cardham.app/img/s/sfd/106.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-107","s":"SFD","c":"SFD-107/221","n":"무너뜨리기","e":"Strike Down","r":"언커먼","t":"주문","d":"신체","i":"https://cardham.app/img/s/sfd/107.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-108","s":"SFD","c":"SFD-108/221","n":"워모그의 갑옷","e":"Warmog's Armor","r":"언커먼","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/108.jpg?v=1208","pn":300,"pf":1800},{"id":"SFD-109","s":"SFD","c":"SFD-109/221","n":"아크샨 말썽쟁이","e":"Akshan","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/109.jpg?v=1208","pn":null,"pf":4000},{"id":"SFD-110","s":"SFD","c":"SFD-110/221","n":"피오라 비교 불가","e":"Fiora","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/110.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-110a","s":"SFD","c":"SFD-110a/221","n":"피오라 비교 불가","e":"Fiora","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/110a.jpg?v=1208","pn":null,"pf":3000},{"id":"SFD-111","s":"SFD","c":"SFD-111/221","n":"내가 도와주지","e":"Here to Help","r":"레어","t":"주문","d":"신체","i":"https://cardham.app/img/s/sfd/111.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-112","s":"SFD","c":"SFD-112/221","n":"괴력팔 케이토","e":"Kato the Arm","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/112.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-113","s":"SFD","c":"SFD-113/221","n":"루시안 무자비","e":"Lucian","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/113.jpg?v=1208","pn":null,"pf":3000},{"id":"SFD-113a","s":"SFD","c":"SFD-113a/221","n":"루시안 무자비","e":"Lucian","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/113a.jpg?v=1208","pn":null,"pf":5200},{"id":"SFD-114","s":"SFD","c":"SFD-114/221","n":"행군 명령","e":"Marching Orders","r":"레어","t":"주문","d":"신체","i":"https://cardham.app/img/s/sfd/114.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-115","s":"SFD","c":"SFD-115/221","n":"삼위일체","e":"Trinity Force","r":"레어","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/115.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-116","s":"SFD","c":"SFD-116/221","n":"요네 검사","e":"Yone","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/116.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-117","s":"SFD","c":"SFD-117/221","n":"고대 환상 열석","e":"Ancient Henge","r":"에픽","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/117.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-118","s":"SFD","c":"SFD-118/221","n":"뼈분쇄자","e":"Boneshiver","r":"에픽","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/118.jpg?v=1208","pn":null,"pf":5500},{"id":"SFD-119","s":"SFD","c":"SFD-119/221","n":"잭스 맹렬","e":"Jax","r":"에픽","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/119.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-119a","s":"SFD","c":"SFD-119a/221","n":"잭스 맹렬","e":"Jax","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/119a.jpg?v=1208","pn":null,"pf":2000},{"id":"SFD-120","s":"SFD","c":"SFD-120/221","n":"시비르 야심","e":"Sivir","r":"에픽","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/120.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-120a","s":"SFD","c":"SFD-120a/221","n":"시비르 야심","e":"Sivir","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/120a.jpg?v=1208","pn":null,"pf":3500},{"id":"SFD-121","s":"SFD","c":"SFD-121/221","n":"암시장 중개인","e":"Black Market Broker","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/121.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-122","s":"SFD","c":"SFD-122/221","n":"공격 예고","e":"Called Shot","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/s/sfd/122.jpg?v=1208","pn":200,"pf":500},{"id":"SFD-123","s":"SFD","c":"SFD-123/221","n":"부패한 집행자","e":"Corrupt Enforcer","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/123.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-124","s":"SFD","c":"SFD-124/221","n":"도란의 반지","e":"Doran's Ring","r":"커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/124.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-125","s":"SFD","c":"SFD-125/221","n":"요정 짐꾼","e":"Fae Porter","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/125.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-126","s":"SFD","c":"SFD-126/221","n":"충직한 강아지","e":"Loyal Pup","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/126.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-127","s":"SFD","c":"SFD-127/221","n":"빙웬 사부","e":"Master Bingwen","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/127.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-128","s":"SFD","c":"SFD-128/221","n":"극성 팬","e":"Overzealous Fan","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/128.jpg?v=1208","pn":300,"pf":2000},{"id":"SFD-129","s":"SFD","c":"SFD-129/221","n":"유혹","e":"Temptation","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/s/sfd/129.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-130","s":"SFD","c":"SFD-130/221","n":"보물 사냥꾼","e":"Treasure Hunter","r":"커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/130.jpg?v=1208","pn":300,"pf":1100},{"id":"SFD-131","s":"SFD","c":"SFD-131/221","n":"고대의 전쟁광","e":"Ancient Warmonger","r":"언커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/131.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-132","s":"SFD","c":"SFD-132/221","n":"심해의 괴수","e":"Beast Below","r":"언커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/132.jpg?v=1208","pn":300,"pf":1500},{"id":"SFD-133","s":"SFD","c":"SFD-133/221","n":"신속의 장화","e":"Boots of Swiftness","r":"언커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/133.jpg?v=1208","pn":800,"pf":3000},{"id":"SFD-134","s":"SFD","c":"SFD-134/221","n":"수확의 낫","e":"Cull","r":"언커먼","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/134.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-135","s":"SFD","c":"SFD-135/221","n":"전량 회수","e":"Factory Recall","r":"언커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/s/sfd/135.jpg?v=1208","pn":300,"pf":1500},{"id":"SFD-136","s":"SFD","c":"SFD-136/221","n":"강압 흥정","e":"Hard Bargain","r":"언커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/s/sfd/136.jpg?v=1208","pn":1000,"pf":4000},{"id":"SFD-137","s":"SFD","c":"SFD-137/221","n":"작살 분대","e":"Harpoon Squad","r":"언커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/137.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-138","s":"SFD","c":"SFD-138/221","n":"바람 소리꾼","e":"Windsinger","r":"언커먼","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/138.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-139","s":"SFD","c":"SFD-139/221","n":"밤의 끝자락","e":"Edge of Night","r":"레어","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/139.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-140","s":"SFD","c":"SFD-140/221","n":"피즈 재간둥이","e":"Fizz","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/140.jpg?v=1208","pn":null,"pf":4000},{"id":"SFD-141","s":"SFD","c":"SFD-141/221","n":"이렐리아 품위","e":"Irelia","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/141.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-141a","s":"SFD","c":"SFD-141a/221","n":"이렐리아 품위","e":"Irelia","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/141a.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-142","s":"SFD","c":"SFD-142/221","n":"제이 메다르다","e":"Jae Medarda","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/142.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-143","s":"SFD","c":"SFD-143/221","n":"시비르 용병","e":"Sivir","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/143.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-143a","s":"SFD","c":"SFD-143a/221","n":"시비르 용병","e":"Sivir","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/143a.jpg?v=1208","pn":null,"pf":2700},{"id":"SFD-144","s":"SFD","c":"SFD-144/221","n":"영혼의 굴레","e":"Spirit Wheel","r":"레어","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/144.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-145","s":"SFD","c":"SFD-145/221","n":"휘릭휘릭","e":"Switcheroo","r":"레어","t":"주문","d":"혼돈","i":"https://cardham.app/img/s/sfd/145.jpg?v=1208","pn":null,"pf":3500},{"id":"SFD-146","s":"SFD","c":"SFD-146/221","n":"벡스 침울","e":"Vex","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/146.jpg?v=1208","pn":null,"pf":1000},{"id":"SFD-147","s":"SFD","c":"SFD-147/221","n":"침강","e":"Downwell","r":"에픽","t":"주문","d":"혼돈","i":"https://cardham.app/img/s/sfd/147.jpg?v=1208","pn":null,"pf":3000},{"id":"SFD-148","s":"SFD","c":"SFD-148/221","n":"드레이븐 대담무쌍","e":"Draven","r":"에픽","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/148.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-148a","s":"SFD","c":"SFD-148a/221","n":"드레이븐 대담무쌍","e":"Draven","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/148a.jpg?v=1208","pn":null,"pf":3500},{"id":"SFD-149","s":"SFD","c":"SFD-149/221","n":"이즈리얼 신동","e":"Ezreal","r":"에픽","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/149.jpg?v=1208","pn":null,"pf":7000},{"id":"SFD-149a","s":"SFD","c":"SFD-149a/221","n":"이즈리얼 신동","e":"Ezreal","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/149a.jpg?v=1208","pn":null,"pf":9000},{"id":"SFD-150","s":"SFD","c":"SFD-150/221","n":"최후의 의식","e":"Last Rites","r":"에픽","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/150.jpg?v=1208","pn":null,"pf":17000},{"id":"SFD-151","s":"SFD","c":"SFD-151/221","n":"힘의 유대","e":"Bonds of Strength","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/s/sfd/151.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-152","s":"SFD","c":"SFD-152/221","n":"저명한 후원자","e":"Eminent Benefactor","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/152.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-153","s":"SFD","c":"SFD-153/221","n":"전령의 눈","e":"Eye of the Herald","r":"커먼","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/153.jpg?v=1208","pn":300,"pf":900},{"id":"SFD-154","s":"SFD","c":"SFD-154/221","n":"근위병!","e":"Guards!","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/s/sfd/154.jpg?v=1208","pn":300,"pf":1200},{"id":"SFD-155","s":"SFD","c":"SFD-155/221","n":"정직한 중개인","e":"Honest Broker","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/155.jpg?v=1208","pn":300,"pf":1200},{"id":"SFD-156","s":"SFD","c":"SFD-156/221","n":"로렌트가 결투가","e":"Laurent Duelist","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/156.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-157","s":"SFD","c":"SFD-157/221","n":"왕실 근위대","e":"Royal Guard","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/157.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-158","s":"SFD","c":"SFD-158/221","n":"모래술사","e":"Sandshifter","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/158.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-159","s":"SFD","c":"SFD-159/221","n":"믿음직한 공성사냥개","e":"Trusty Ramhound","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/159.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-160","s":"SFD","c":"SFD-160/221","n":"자운 펑크족","e":"Zaun Punk","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/160.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-161","s":"SFD","c":"SFD-161/221","n":"B.F. 대검","e":"B.F. Sword","r":"언커먼","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/161.jpg?v=1208","pn":500,"pf":2500},{"id":"SFD-162","s":"SFD","c":"SFD-162/221","n":"목숨값","e":"Blood Money","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/s/sfd/162.jpg?v=1208","pn":300,"pf":1400},{"id":"SFD-163","s":"SFD","c":"SFD-163/221","n":"죽음의 마수","e":"Deathgrip","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/s/sfd/163.jpg?v=1208","pn":800,"pf":3000},{"id":"SFD-164","s":"SFD","c":"SFD-164/221","n":"모래 아래로","e":"Drag Under","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/s/sfd/164.jpg?v=1208","pn":300,"pf":2900},{"id":"SFD-165","s":"SFD","c":"SFD-165/221","n":"글라스크가 바텐더","e":"Glasc Mixologist","r":"언커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/165.jpg?v=1208","pn":500,"pf":1400},{"id":"SFD-166","s":"SFD","c":"SFD-166/221","n":"병력 소집","e":"Rally the Troops","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/s/sfd/166.jpg?v=1208","pn":300,"pf":3000},{"id":"SFD-167","s":"SFD","c":"SFD-167/221","n":"이름 없는 영웅","e":"Unsung Hero","r":"언커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/167.jpg?v=1208","pn":300,"pf":3000},{"id":"SFD-168","s":"SFD","c":"SFD-168/221","n":"선봉대 무기고","e":"Vanguard Armory","r":"언커먼","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/168.jpg?v=1208","pn":700,"pf":null},{"id":"SFD-169","s":"SFD","c":"SFD-169/221","n":"기억의 제단","e":"Altar of Memories","r":"레어","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/169.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-170","s":"SFD","c":"SFD-170/221","n":"렉사이 무리의 여왕","e":"Rek'Sai","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/170.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-170a","s":"SFD","c":"SFD-170a/221","n":"렉사이 무리의 여왕","e":"Rek'Sai","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/170a.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-171","s":"SFD","c":"SFD-171/221","n":"레나타 글라스크 기업가","e":"Renata Glasc","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/171.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-171a","s":"SFD","c":"SFD-171a/221","n":"레나타 글라스크 기업가","e":"Renata Glasc","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/171a.jpg?v=1208","pn":null,"pf":2500},{"id":"SFD-172","s":"SFD","c":"SFD-172/221","n":"신성한 전지가위","e":"Sacred Shears","r":"레어","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/172.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-173","s":"SFD","c":"SFD-173/221","n":"소라카 방랑자","e":"Soraka","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/173.jpg?v=1208","pn":null,"pf":500},{"id":"SFD-174","s":"SFD","c":"SFD-174/221","n":"보물 창고 골렘","e":"Trove Golem","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/174.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-175","s":"SFD","c":"SFD-175/221","n":"지하의 거대괴수","e":"Undertitan","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/175.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-176","s":"SFD","c":"SFD-176/221","n":"신 짜오 경계","e":"Xin Zhao","r":"레어","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/176.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-177","s":"SFD","c":"SFD-177/221","n":"아지르 군주","e":"Azir","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/177.jpg?v=1208","pn":null,"pf":5000},{"id":"SFD-177a","s":"SFD","c":"SFD-177a/221","n":"아지르 군주","e":"Azir","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/177a.jpg?v=1208","pn":null,"pf":7000},{"id":"SFD-178","s":"SFD","c":"SFD-178/221","n":"몰락한 왕의 검","e":"Blade of the Ruined King","r":"에픽","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/178.jpg?v=1208","pn":null,"pf":2100},{"id":"SFD-179","s":"SFD","c":"SFD-179/221","n":"코리나 베라자","e":"Corina Veraza","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/179.jpg?v=1208","pn":null,"pf":1700},{"id":"SFD-180","s":"SFD","c":"SFD-180/221","n":"피오라 자격 있는 자","e":"Fiora","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/180.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-180a","s":"SFD","c":"SFD-180a/221","n":"피오라 자격 있는 자","e":"Fiora","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/180a.jpg?v=1208","pn":null,"pf":4500},{"id":"SFD-181","s":"SFD","c":"SFD-181/221","n":"기계 악동","e":"Mechanized Menace","r":"레어","t":"레전드","d":"분노·정신","i":"https://cardham.app/img/s/sfd/181.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-182","s":"SFD","c":"SFD-182/221","n":"위험 상태","e":"Danger Zone","r":"에픽","t":"주문","d":"분노·정신","i":"https://cardham.app/img/s/sfd/182.jpg?v=1208","pn":null,"pf":1000},{"id":"SFD-183","s":"SFD","c":"SFD-183/221","n":"정화의 사도","e":"Purifier","r":"레어","t":"레전드","d":"분노·신체","i":"https://cardham.app/img/s/sfd/183.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-184","s":"SFD","c":"SFD-184/221","n":"끈질긴 추격","e":"Relentless Pursuit","r":"에픽","t":"주문","d":"분노·신체","i":"https://cardham.app/img/s/sfd/184.jpg?v=1208","pn":null,"pf":1800},{"id":"SFD-185","s":"SFD","c":"SFD-185/221","n":"화려한 처형자","e":"Glorious Executioner","r":"레어","t":"레전드","d":"분노·혼돈","i":"https://cardham.app/img/s/sfd/185.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-186","s":"SFD","c":"SFD-186/221","n":"회전 도끼","e":"Spinning Axe","r":"에픽","t":"도구","d":"분노·혼돈","i":"https://cardham.app/img/s/sfd/186.jpg?v=1208","pn":null,"pf":10000},{"id":"SFD-187","s":"SFD","c":"SFD-187/221","n":"공허의 복병","e":"Void Burrower","r":"레어","t":"레전드","d":"분노·질서","i":"https://cardham.app/img/s/sfd/187.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-188","s":"SFD","c":"SFD-188/221","n":"공허의 돌진","e":"Void Rush","r":"에픽","t":"주문","d":"분노·질서","i":"https://cardham.app/img/s/sfd/188.jpg?v=1208","pn":null,"pf":5000},{"id":"SFD-189","s":"SFD","c":"SFD-189/221","n":"거산의 화염","e":"Fire Below the Mountain","r":"레어","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/s/sfd/189.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-190","s":"SFD","c":"SFD-190/221","n":"대장간 불꽃 망토","e":"Forgefire Cape","r":"에픽","t":"도구","d":"평정·정신","i":"https://cardham.app/img/s/sfd/190.jpg?v=1208","pn":null,"pf":1000},{"id":"SFD-191","s":"SFD","c":"SFD-191/221","n":"라바돈의 죽음왕관","e":"Rabadon's Deathcrown","r":"에픽","t":"도구","d":"평정·정신","i":"https://cardham.app/img/s/sfd/191.jpg?v=1208","pn":null,"pf":1000},{"id":"SFD-192","s":"SFD","c":"SFD-192/221","n":"슈렐리아의 진혼곡","e":"Shurelya's Requiem","r":"에픽","t":"도구","d":"평정·정신","i":"https://cardham.app/img/s/sfd/192.jpg?v=1208","pn":null,"pf":1500},{"id":"SFD-193","s":"SFD","c":"SFD-193/221","n":"무기의 달인","e":"Grandmaster at Arms","r":"레어","t":"레전드","d":"평정·신체","i":"https://cardham.app/img/s/sfd/193.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-194","s":"SFD","c":"SFD-194/221","n":"반격","e":"Counter Strike","r":"에픽","t":"주문","d":"평정·신체","i":"https://cardham.app/img/s/sfd/194.jpg?v=1208","pn":null,"pf":1800},{"id":"SFD-195","s":"SFD","c":"SFD-195/221","n":"칼날 무희","e":"Blade Dancer","r":"레어","t":"레전드","d":"평정·혼돈","i":"https://cardham.app/img/s/sfd/195.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-196","s":"SFD","c":"SFD-196/221","n":"저항의 춤","e":"Defiant Dance","r":"에픽","t":"주문","d":"평정·혼돈","i":"https://cardham.app/img/s/sfd/196.jpg?v=1208","pn":null,"pf":40000},{"id":"SFD-197","s":"SFD","c":"SFD-197/221","n":"사막의 황제","e":"Emperor of the Sands","r":"레어","t":"레전드","d":"평정·질서","i":"https://cardham.app/img/s/sfd/197.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-198","s":"SFD","c":"SFD-198/221","n":"일어나라!","e":"Arise!","r":"에픽","t":"주문","d":"평정·질서","i":"https://cardham.app/img/s/sfd/198.jpg?v=1208","pn":null,"pf":18000},{"id":"SFD-199","s":"SFD","c":"SFD-199/221","n":"무모한 탐험가","e":"Prodigal Explorer","r":"레어","t":"레전드","d":"정신·혼돈","i":"https://cardham.app/img/s/sfd/199.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-200","s":"SFD","c":"SFD-200/221","n":"비전 이동","e":"Arcane Shift","r":"에픽","t":"주문","d":"정신·혼돈","i":"https://cardham.app/img/s/sfd/200.jpg?v=1208","pn":null,"pf":5000},{"id":"SFD-201","s":"SFD","c":"SFD-201/221","n":"화공 남작","e":"Chem-Baroness","r":"레어","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/s/sfd/201.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-202","s":"SFD","c":"SFD-202/221","n":"적대적 인수","e":"Hostile Takeover","r":"에픽","t":"주문","d":"정신·질서","i":"https://cardham.app/img/s/sfd/202.jpg?v=1208","pn":null,"pf":1800},{"id":"SFD-203","s":"SFD","c":"SFD-203/221","n":"전장의 여제","e":"Battle Mistress","r":"레어","t":"레전드","d":"신체·혼돈","i":"https://cardham.app/img/s/sfd/203.jpg?v=1208","pn":null,"pf":800},{"id":"SFD-204","s":"SFD","c":"SFD-204/221","n":"사냥 개시","e":"On the Hunt","r":"에픽","t":"주문","d":"신체·혼돈","i":"https://cardham.app/img/s/sfd/204.jpg?v=1208","pn":null,"pf":1000},{"id":"SFD-205","s":"SFD","c":"SFD-205/221","n":"결투의 대가","e":"Grand Duelist","r":"레어","t":"레전드","d":"신체·질서","i":"https://cardham.app/img/s/sfd/205.jpg?v=1208","pn":null,"pf":700},{"id":"SFD-206","s":"SFD","c":"SFD-206/221","n":"응수","e":"Riposte","r":"에픽","t":"주문","d":"신체·질서","i":"https://cardham.app/img/s/sfd/206.jpg?v=1208","pn":null,"pf":4000},{"id":"SFD-207","s":"SFD","c":"SFD-207/221","n":"황제의 연단","e":"Emperor's Dais","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/207.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-208","s":"SFD","c":"SFD-208/221","n":"포로 뭉치 대장간","e":"Forge of the Fluft","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/208.jpg?v=1208","pn":300,"pf":1500},{"id":"SFD-209","s":"SFD","c":"SFD-209/221","n":"망각의 기념물","e":"Forgotten Monument","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/209.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-210","s":"SFD","c":"SFD-210/221","n":"전설의 전당","e":"Hall of Legends","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/210.jpg?v=1208","pn":300,"pf":1000},{"id":"SFD-211","s":"SFD","c":"SFD-211/221","n":"마라이 첨탑","e":"Marai Spire","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/211.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-212","s":"SFD","c":"SFD-212/221","n":"지뢰밭","e":"Minefield","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/212.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-213","s":"SFD","c":"SFD-213/221","n":"오른의 대장간","e":"Ornn's Forge","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/213.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-214","s":"SFD","c":"SFD-214/221","n":"힘의 넥서스","e":"Power Nexus","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/214.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-215","s":"SFD","c":"SFD-215/221","n":"레이븐블룸 예술학교","e":"Ravenbloom Conservatory","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/215.jpg?v=1208","pn":300,"pf":2000},{"id":"SFD-216","s":"SFD","c":"SFD-216/221","n":"바위가 떨어지는 길","e":"Rockfall Path","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/216.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-217","s":"SFD","c":"SFD-217/221","n":"권좌","e":"Seat of Power","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/217.jpg?v=1208","pn":300,"pf":1500},{"id":"SFD-218","s":"SFD","c":"SFD-218/221","n":"가라앉은 사원","e":"Sunken Temple","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/218.jpg?v=1208","pn":300,"pf":3000},{"id":"SFD-219","s":"SFD","c":"SFD-219/221","n":"종이나무","e":"The Papertree","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/219.jpg?v=1208","pn":300,"pf":1500},{"id":"SFD-220","s":"SFD","c":"SFD-220/221","n":"보물 궤짝","e":"Treasure Hoard","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/220.jpg?v=1208","pn":300,"pf":1500},{"id":"SFD-221","s":"SFD","c":"SFD-221/221","n":"가려진 신전","e":"Veiled Temple","r":"언커먼","t":"전장","d":"무색","i":"https://cardham.app/img/s/sfd/221.jpg?v=1208","pn":300,"pf":500},{"id":"SFD-222","s":"SFD","c":"SFD-222/221","n":"분노의 문장","e":"Seal of Rage","r":"쇼케이스","t":"도구","d":"분노","i":"https://cardham.app/img/s/sfd/222.jpg?v=1208","pn":null,"pf":35000},{"id":"SFD-223","s":"SFD","c":"SFD-223/221","n":"베인 사냥꾼","e":"Vayne","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/223.jpg?v=1208","pn":null,"pf":80000},{"id":"SFD-223*","s":"SFD","c":"SFD-223*/221","n":"베인 사냥꾼","e":"Vayne","r":"쇼케이스","t":"유닛","d":"분노","i":"https://cardham.app/img/s/sfd/223s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-224","s":"SFD","c":"SFD-224/221","n":"아펠리오스 고귀","e":"Aphelios","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/224.jpg?v=1208","pn":null,"pf":45000},{"id":"SFD-224*","s":"SFD","c":"SFD-224*/221","n":"아펠리오스 고귀","e":"Aphelios","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/224s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-225","s":"SFD","c":"SFD-225/221","n":"이렐리아 열성","e":"Irelia","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/225.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-225*","s":"SFD","c":"SFD-225*/221","n":"이렐리아 열성","e":"Irelia","r":"쇼케이스","t":"유닛","d":"평정","i":"https://cardham.app/img/s/sfd/225s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-226","s":"SFD","c":"SFD-226/221","n":"집중의 문장","e":"Seal of Focus","r":"쇼케이스","t":"도구","d":"평정","i":"https://cardham.app/img/s/sfd/226.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-227","s":"SFD","c":"SFD-227/221","n":"아리 호기심","e":"Ahri","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/227.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-227*","s":"SFD","c":"SFD-227*/221","n":"아리 호기심","e":"Ahri","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/227s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-228","s":"SFD","c":"SFD-228/221","n":"바드 변화무쌍","e":"Bard","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/228.jpg?v=1208","pn":null,"pf":40000},{"id":"SFD-228*","s":"SFD","c":"SFD-228*/221","n":"바드 변화무쌍","e":"Bard","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/228s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-229","s":"SFD","c":"SFD-229/221","n":"통찰의 문장","e":"Seal of Insight","r":"쇼케이스","t":"도구","d":"정신","i":"https://cardham.app/img/s/sfd/229.jpg?v=1208","pn":null,"pf":21000},{"id":"SFD-230","s":"SFD","c":"SFD-230/221","n":"티모 전략가","e":"Teemo","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/230.jpg?v=1208","pn":null,"pf":55000},{"id":"SFD-230*","s":"SFD","c":"SFD-230*/221","n":"티모 전략가","e":"Teemo","r":"쇼케이스","t":"유닛","d":"정신","i":"https://cardham.app/img/s/sfd/230s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-231","s":"SFD","c":"SFD-231/221","n":"힘의 문장","e":"Seal of Strength","r":"쇼케이스","t":"도구","d":"신체","i":"https://cardham.app/img/s/sfd/231.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-232","s":"SFD","c":"SFD-232/221","n":"세트 싸움꾼","e":"Sett","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/232.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-232*","s":"SFD","c":"SFD-232*/221","n":"세트 싸움꾼","e":"Sett","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/232s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-233","s":"SFD","c":"SFD-233/221","n":"요네 검사","e":"Yone","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/233.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-233*","s":"SFD","c":"SFD-233*/221","n":"요네 검사","e":"Yone","r":"쇼케이스","t":"유닛","d":"신체","i":"https://cardham.app/img/s/sfd/233s.jpg?v=1208","pn":null,"pf":300000},{"id":"SFD-234","s":"SFD","c":"SFD-234/221","n":"불화의 문장","e":"Seal of Discord","r":"쇼케이스","t":"도구","d":"혼돈","i":"https://cardham.app/img/s/sfd/234.jpg?v=1208","pn":null,"pf":40000},{"id":"SFD-235","s":"SFD","c":"SFD-235/221","n":"야스오 바람을 타는 자","e":"Yasuo","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/235.jpg?v=1208","pn":null,"pf":30000},{"id":"SFD-235*","s":"SFD","c":"SFD-235*/221","n":"야스오 바람을 타는 자","e":"Yasuo","r":"쇼케이스","t":"유닛","d":"혼돈","i":"https://cardham.app/img/s/sfd/235s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-236","s":"SFD","c":"SFD-236/221","n":"다리우스 처형자","e":"Darius","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/236.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-236*","s":"SFD","c":"SFD-236*/221","n":"다리우스 처형자","e":"Darius","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/236s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-237","s":"SFD","c":"SFD-237/221","n":"카르마 정신 집중","e":"Karma","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/237.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-237*","s":"SFD","c":"SFD-237*/221","n":"카르마 정신 집중","e":"Karma","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/237s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-238","s":"SFD","c":"SFD-238/221","n":"단합의 문장","e":"Seal of Unity","r":"쇼케이스","t":"도구","d":"질서","i":"https://cardham.app/img/s/sfd/238.jpg?v=1208","pn":null,"pf":27000},{"id":"SFD-239","s":"SFD","c":"SFD-239/221","n":"소라카 방랑자","e":"Soraka","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/239.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-239*","s":"SFD","c":"SFD-239*/221","n":"소라카 방랑자","e":"Soraka","r":"쇼케이스","t":"유닛","d":"질서","i":"https://cardham.app/img/s/sfd/239s.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-240","s":"SFD","c":"SFD-240/221","n":"기계 악동","e":"Mechanized Menace","r":"쇼케이스","t":"레전드","d":"분노·정신","i":"https://cardham.app/img/s/sfd/240.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-241","s":"SFD","c":"SFD-241/221","n":"정화의 사도","e":"Purifier","r":"쇼케이스","t":"레전드","d":"분노·신체","i":"https://cardham.app/img/s/sfd/241.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-242","s":"SFD","c":"SFD-242/221","n":"화려한 처형자","e":"Glorious Executioner","r":"쇼케이스","t":"레전드","d":"분노·혼돈","i":"https://cardham.app/img/s/sfd/242.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-243","s":"SFD","c":"SFD-243/221","n":"공허의 복병","e":"Void Burrower","r":"쇼케이스","t":"레전드","d":"분노·질서","i":"https://cardham.app/img/s/sfd/243.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-244","s":"SFD","c":"SFD-244/221","n":"거산의 화염","e":"Fire Below the Mountain","r":"쇼케이스","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/s/sfd/244.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-245","s":"SFD","c":"SFD-245/221","n":"무기의 달인","e":"Grandmaster at Arms","r":"쇼케이스","t":"레전드","d":"평정·신체","i":"https://cardham.app/img/s/sfd/245.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-246","s":"SFD","c":"SFD-246/221","n":"칼날 무희","e":"Blade Dancer","r":"쇼케이스","t":"레전드","d":"평정·혼돈","i":"https://cardham.app/img/s/sfd/246.jpg?v=1208","pn":null,"pf":90000},{"id":"SFD-247","s":"SFD","c":"SFD-247/221","n":"사막의 황제","e":"Emperor of the Sands","r":"쇼케이스","t":"레전드","d":"평정·질서","i":"https://cardham.app/img/s/sfd/247.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-248","s":"SFD","c":"SFD-248/221","n":"무모한 탐험가","e":"Prodigal Explorer","r":"쇼케이스","t":"레전드","d":"정신·혼돈","i":"https://cardham.app/img/s/sfd/248.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-249","s":"SFD","c":"SFD-249/221","n":"화공 남작","e":"Chem-Baroness","r":"쇼케이스","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/s/sfd/249.jpg?v=1208","pn":null,"pf":42000},{"id":"SFD-250","s":"SFD","c":"SFD-250/221","n":"전장의 여제","e":"Battle Mistress","r":"쇼케이스","t":"레전드","d":"신체·혼돈","i":"https://cardham.app/img/s/sfd/250.jpg?v=1208","pn":null,"pf":42000},{"id":"SFD-251","s":"SFD","c":"SFD-251/221","n":"결투의 대가","e":"Grand Duelist","r":"쇼케이스","t":"레전드","d":"신체·질서","i":"https://cardham.app/img/s/sfd/251.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-T03","s":"SFD","c":"SFD-T03","n":"골드","e":"Gold","r":"커먼","t":"도구","d":"무색","i":"https://cardham.app/img/s/sfd/t03.jpg?v=1208","pn":100,"pf":null},{"id":"SFD-R01","s":"SFD","c":"SFD-R01","n":"분노 룬","e":"Fury Rune","r":"커먼","t":"룬","d":"분노","i":"https://cardham.app/img/s/sfd/r01.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-R01a","s":"SFD","c":"SFD-R01a","n":"분노 룬","e":"Fury Rune","r":"쇼케이스","t":"룬","d":"분노","i":"https://cardham.app/img/s/sfd/r01a.jpg?v=1208","pn":null,"pf":8100},{"id":"SFD-R02","s":"SFD","c":"SFD-R02","n":"평정 룬","e":"Calm Rune","r":"커먼","t":"룬","d":"평정","i":"https://cardham.app/img/s/sfd/r02.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-R02a","s":"SFD","c":"SFD-R02a","n":"평정 룬","e":"Calm Rune","r":"쇼케이스","t":"룬","d":"평정","i":"https://cardham.app/img/s/sfd/r02a.jpg?v=1208","pn":null,"pf":8100},{"id":"SFD-R03","s":"SFD","c":"SFD-R03","n":"정신 룬","e":"Mind Rune","r":"커먼","t":"룬","d":"정신","i":"https://cardham.app/img/s/sfd/r03.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-R03a","s":"SFD","c":"SFD-R03a","n":"정신 룬","e":"Mind Rune","r":"쇼케이스","t":"룬","d":"정신","i":"https://cardham.app/img/s/sfd/r03a.jpg?v=1208","pn":null,"pf":8100},{"id":"SFD-R04","s":"SFD","c":"SFD-R04","n":"신체 룬","e":"Body Rune","r":"커먼","t":"룬","d":"신체","i":"https://cardham.app/img/s/sfd/r04.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-R04a","s":"SFD","c":"SFD-R04a","n":"신체 룬","e":"Body Rune","r":"쇼케이스","t":"룬","d":"신체","i":"https://cardham.app/img/s/sfd/r04a.jpg?v=1208","pn":null,"pf":8100},{"id":"SFD-R05","s":"SFD","c":"SFD-R05","n":"혼돈 룬","e":"Chaos Rune","r":"커먼","t":"룬","d":"혼돈","i":"https://cardham.app/img/s/sfd/r05.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-R05a","s":"SFD","c":"SFD-R05a","n":"혼돈 룬","e":"Chaos Rune","r":"쇼케이스","t":"룬","d":"혼돈","i":"https://cardham.app/img/s/sfd/r05a.jpg?v=1208","pn":null,"pf":null},{"id":"SFD-R06","s":"SFD","c":"SFD-R06","n":"질서 룬","e":"Order Rune","r":"커먼","t":"룬","d":"질서","i":"https://cardham.app/img/s/sfd/r06.jpg?v=1208","pn":300,"pf":null},{"id":"SFD-R06a","s":"SFD","c":"SFD-R06a","n":"질서 룬","e":"Order Rune","r":"쇼케이스","t":"룬","d":"질서","i":"https://cardham.app/img/s/sfd/r06a.jpg?v=1208","pn":null,"pf":8100},{"id":"SFD-T01","s":"SFD","c":"SFD-T01","n":"메크","e":"Mech","r":"커먼","t":"유닛","d":"무색","i":"https://cardham.app/img/s/sfd/t01.jpg?v=1208","pn":100,"pf":null},{"id":"SFD-T02","s":"SFD","c":"SFD-T02","n":"모래 병사","e":"Sand Soldier","r":"커먼","t":"유닛","d":"무색","i":"https://cardham.app/img/s/sfd/t02.jpg?v=1208","pn":100,"pf":null},{"id":"OGS-001","s":"OGS","c":"OGS-001/024","n":"애니 화염","e":"Annie Fiery","r":"에픽","t":"유닛","d":"분노","i":"https://cardham.app/img/c/401.jpg","pn":1500,"pf":null},{"id":"OGS-002","s":"OGS","c":"OGS-002/024","n":"불의 폭풍","e":"Firestorm","r":"언커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/402.jpg","pn":300,"pf":null},{"id":"OGS-003","s":"OGS","c":"OGS-003/024","n":"소각","e":"Incinerate","r":"커먼","t":"주문","d":"분노","i":"https://cardham.app/img/c/403.jpg","pn":300,"pf":null},{"id":"OGS-004","s":"OGS","c":"OGS-004/024","n":"마스터 이 사색","e":"Master Yi Meditative","r":"레어","t":"유닛","d":"평정","i":"https://cardham.app/img/c/404.jpg","pn":400,"pf":null},{"id":"OGS-005","s":"OGS","c":"OGS-005/024","n":"서풍의 현자","e":"Zephyr Sage","r":"언커먼","t":"유닛","d":"평정","i":"https://cardham.app/img/c/405.jpg","pn":200,"pf":null},{"id":"OGS-006","s":"OGS","c":"OGS-006/024","n":"럭스 광명","e":"Lux Illuminated","r":"레어","t":"유닛","d":"정신","i":"https://cardham.app/img/c/406.jpg","pn":300,"pf":null},{"id":"OGS-007","s":"OGS","c":"OGS-007/024","n":"가렌 강건","e":"Garen Rugged","r":"레어","t":"유닛","d":"신체","i":"https://cardham.app/img/c/407.jpg","pn":300,"pf":null},{"id":"OGS-008","s":"OGS","c":"OGS-008/024","n":"신사의 결투","e":"Gentlemen's Duel","r":"커먼","t":"주문","d":"신체","i":"https://cardham.app/img/c/408.jpg","pn":200,"pf":null},{"id":"OGS-009","s":"OGS","c":"OGS-009/024","n":"마스터 이 연마","e":"Master Yi Honed","r":"에픽","t":"유닛","d":"신체","i":"https://cardham.app/img/c/409.jpg","pn":1200,"pf":null},{"id":"OGS-010","s":"OGS","c":"OGS-010/024","n":"애니 고집불통","e":"Annie Stubborn","r":"레어","t":"유닛","d":"혼돈","i":"https://cardham.app/img/c/410.jpg","pn":3500,"pf":null},{"id":"OGS-011","s":"OGS","c":"OGS-011/024","n":"점멸","e":"Flash","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/411.jpg","pn":7000,"pf":null},{"id":"OGS-011P","s":"OGS","c":"OGS-011/024 · P","n":"점멸 프로모","e":"Flash (Promo)","r":"커먼","t":"주문","d":"혼돈","i":"https://cardham.app/img/c/411p.jpg","pn":null,"pf":null},{"id":"OGS-012","s":"OGS","c":"OGS-012/024","n":"폭발하는 힘","e":"Blast of Power","r":"커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/412.jpg","pn":200,"pf":null},{"id":"OGS-013","s":"OGS","c":"OGS-013/024","n":"가렌 지휘관","e":"Garen Commander","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/c/413.jpg","pn":900,"pf":null},{"id":"OGS-014","s":"OGS","c":"OGS-014/024","n":"럭스 크라운가드","e":"Lux Crownguard","r":"에픽","t":"유닛","d":"질서","i":"https://cardham.app/img/c/414.jpg","pn":3300,"pf":null},{"id":"OGS-015","s":"OGS","c":"OGS-015/024","n":"선봉대 모집","e":"Recruit the Vanguard","r":"언커먼","t":"주문","d":"질서","i":"https://cardham.app/img/c/415.jpg","pn":700,"pf":null},{"id":"OGS-016","s":"OGS","c":"OGS-016/024","n":"선봉대 수행원","e":"Vanguard Attendant","r":"커먼","t":"유닛","d":"질서","i":"https://cardham.app/img/c/416.jpg","pn":200,"pf":null},{"id":"OGS-017","s":"OGS","c":"OGS-017/024","n":"애니 어둠의 아이 입문자","e":"Annie – Dark Child (Starter)","r":"레어","t":"레전드","d":"분노·혼돈","i":"https://cardham.app/img/c/417.jpg","pn":5000,"pf":null},{"id":"OGS-018","s":"OGS","c":"OGS-018/024","n":"티버 애니","e":"Tibbers Annie","r":"에픽","t":"유닛","d":"분노·혼돈","i":"https://cardham.app/img/c/418.jpg","pn":400,"pf":null},{"id":"OGS-019","s":"OGS","c":"OGS-019/024","n":"마스터 이 우주 검사 입문자","e":"Master Yi – Wuju Bladesman (Starter)","r":"레어","t":"레전드","d":"평정·신체","i":"https://cardham.app/img/c/419.jpg","pn":6000,"pf":null},{"id":"OGS-020","s":"OGS","c":"OGS-020/024","n":"최후의 전사 이","e":"Highlander Yi","r":"에픽","t":"주문","d":"평정·신체","i":"https://cardham.app/img/c/420.jpg","pn":800,"pf":null},{"id":"OGS-021","s":"OGS","c":"OGS-021/024","n":"럭스 광명의 소녀 입문자","e":"Lux – Lady of Luminosity (Starter)","r":"레어","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/c/421.jpg","pn":4000,"pf":null},{"id":"OGS-022","s":"OGS","c":"OGS-022/024","n":"최후의 섬광 럭스","e":"Final Spark Lux","r":"에픽","t":"주문","d":"정신·질서","i":"https://cardham.app/img/c/422.jpg","pn":900,"pf":null},{"id":"OGS-023","s":"OGS","c":"OGS-023/024","n":"가렌 데마시아의 힘 입문자","e":"Garen – Might of Demacia (Starter)","r":"레어","t":"레전드","d":"신체·질서","i":"https://cardham.app/img/c/423.jpg","pn":900,"pf":null},{"id":"OGS-024","s":"OGS","c":"OGS-024/024","n":"결정타 가렌","e":"Decisive Strike Garen","r":"에픽","t":"주문","d":"신체·질서","i":"https://cardham.app/img/c/424.jpg","pn":300,"pf":null},{"id":"KDA-001","s":"KDA","c":"KDA-001","n":"쿠튀르 아리","e":"Ahri – Nine-Tailed Fox","r":"쿠튀르","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/intl/kda-001.jpg","pn":null,"pf":90000},{"id":"KDA-004","s":"KDA","c":"KDA-004","n":"쿠튀르 아칼리","e":"Akali – Rogue Assassin","r":"쿠튀르","t":"레전드","d":"분노·평정","i":"https://cardham.app/img/intl/kda-004.jpg","pn":null,"pf":85000},{"id":"KDA-003","s":"KDA","c":"KDA-003","n":"쿠튀르 카이사","e":"Kai'Sa – Daughter of the Void","r":"쿠튀르","t":"레전드","d":"분노·정신","i":"https://cardham.app/img/intl/kda-003.jpg","pn":null,"pf":80000},{"id":"KDA-002","s":"KDA","c":"KDA-002","n":"쿠튀르 이블린","e":"Evelynn – Agony's Embrace","r":"쿠튀르","t":"레전드","d":"신체·혼돈","i":"https://cardham.app/img/intl/kda-002.jpg","pn":null,"pf":70000},{"id":"KDA-005","s":"KDA","c":"KDA-005","n":"쿠튀르 전장 (꽉 찬 원형극장)","e":"Packed Amphitheater (battlefield)","r":"쿠튀르","t":"전장","d":"","i":"https://cardham.app/img/intl/kda-005.jpg","pn":null,"pf":25000},{"id":"BRG-303a-9","s":"BRG","c":"BRG-303a-9","n":"한복 아리 구미호 오버넘버 · BRG 9","e":"Ahri, Nine-Tailed Fox · Hanbok overnumber · BRG 9","r":"등급","t":"레전드","d":"평정·정신","i":"https://cardham.app/img/intl/brg-303a-9.jpg","pn":null,"pf":990000},{"id":"BRG-308s-9","s":"BRG","c":"BRG-308s-9","n":"빅토르 아케인의 전령관 시그니처 · BRG 9","e":"Viktor, Herald of the Arcane · Signature · BRG 9","r":"등급","t":"레전드","d":"정신·질서","i":"https://cardham.app/img/intl/brg-308s-9.jpg","pn":null,"pf":290000}];
+const TEST_STOCK = 3;
+
+const SETS = [
+  ["ALL", "전체"],
+  ["OGN", "오리진"],
+  ["SFD", "스피릿포지드"],
+  ["OGS", "증명의 전장"],
+  ["EX",  "쿠튀르·등급"]
+];
+const SETNAME = {OGN:"오리진", SFD:"스피릿포지드", OGS:"증명의 전장", KDA:"쿠튀르", BRG:"등급 카드"};
+const ORD = {OGN:0, SFD:1, OGS:2, KDA:3, BRG:4};
+
+const fmt = n => Number(n).toLocaleString("ko-KR") + "원";
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));
+const pkey = (id, t) => id + "|" + t;
+
+const CARDS = RAW.map(c => ({
+  ...c,
+  _q: (c.n + " " + c.c + " " + c.e).toLowerCase().replace(/\s+/g, ""),
+  _pr: Math.min(c.pn || Infinity, c.pf || Infinity)
+}));
+
+let state = { set: "ALL", q: "", rar: "", type: "", sort: "no", limit: 72 };
+let view = [];
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem("rb_cart") || "{}") || {}; } catch (e) { cart = {}; }
+
+const $ = id => document.getElementById(id);
+const grid = $("grid");
+
+/* ---------- 상단 통계 ---------- */
+(function stats(){
+  const sellable = CARDS.filter(c => c.pn || c.pf).length;
+  $("stKinds").textContent = sellable.toLocaleString("ko-KR");
+  $("stSets").textContent = new Set(CARDS.map(c => c.s)).size;
+})();
+
+/* ---------- 탭 ---------- */
+(function buildTabs(){
+  const box = $("tabs");
+  SETS.forEach(([k, label]) => {
+    const n = k === "ALL" ? CARDS.length : CARDS.filter(c => (k === "EX" ? (c.s === "KDA" || c.s === "BRG") : c.s === k)).length;
+    const b = document.createElement("button");
+    b.className = "tab" + (k === state.set ? " on" : "");
+    b.dataset.set = k;
+    b.innerHTML = label + '<small>' + n + '</small>';
+    b.onclick = () => {
+      state.set = k; state.limit = 72;
+      [...box.children].forEach(x => x.classList.toggle("on", x.dataset.set === k));
+      render();
+      window.scrollTo({ top: Math.max(0, document.querySelector(".toolbar").offsetTop - 2), behavior: "smooth" });
+    };
+    box.appendChild(b);
+  });
+})();
+
+/* ---------- 필터 셀렉트 ---------- */
+(function buildSelects(){
+  const rar = [...new Set(CARDS.map(c => c.r))].filter(Boolean);
+  const orderRar = ["커먼","언커먼","레어","에픽","쇼케이스","쿠튀르","등급"];
+  rar.sort((a,b) => (orderRar.indexOf(a)+1||99) - (orderRar.indexOf(b)+1||99));
+  rar.forEach(r => $("fRar").insertAdjacentHTML("beforeend", '<option value="' + esc(r) + '">' + esc(r) + '</option>'));
+  const types = [...new Set(CARDS.map(c => c.t))].filter(Boolean);
+  const orderType = ["유닛","주문","도구","전장","룬","레전드","기타"];
+  types.sort((a,b) => (orderType.indexOf(a)+1||99) - (orderType.indexOf(b)+1||99));
+  types.forEach(t => $("fType").insertAdjacentHTML("beforeend", '<option value="' + esc(t) + '">' + esc(t) + '</option>'));
+  $("fRar").onchange = e => { state.rar = e.target.value; state.limit = 72; e.target.classList.toggle("on", !!e.target.value); render(); };
+  $("fType").onchange = e => { state.type = e.target.value; state.limit = 72; e.target.classList.toggle("on", !!e.target.value); render(); };
+  $("fSort").onchange = e => { state.sort = e.target.value; render(); };
+})();
+
+/* ---------- 검색 ---------- */
+let qTimer = null;
+$("q").addEventListener("input", e => {
+  const v = e.target.value;
+  $("searchWrap").classList.toggle("has", !!v);
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => { state.q = v.trim().toLowerCase().replace(/\s+/g, ""); state.limit = 72; render(); }, 110);
+});
+$("qClear").onclick = () => { $("q").value = ""; $("searchWrap").classList.remove("has"); state.q = ""; state.limit = 72; render(); $("q").focus(); };
+
+/* ---------- 필터/정렬 ---------- */
+function filtered(){
+  const list = CARDS.filter(c => {
+    if (state.set === "EX") { if (c.s !== "KDA" && c.s !== "BRG") return false; }
+    else if (state.set !== "ALL" && c.s !== state.set) return false;
+    if (state.rar && c.r !== state.rar) return false;
+    if (state.type && c.t !== state.type) return false;
+    if (state.q && !c._q.includes(state.q)) return false;
+    return true;
+  });
+  const num = c => parseInt(String(c.c).replace(/[^0-9].*$/, ""), 10) || 0;
+  const suffix = c => String(c.c).includes("*") ? 1 : 0;
+  const sorters = {
+    no: (a,b) => (ORD[a.s]-ORD[b.s]) || (num(a)-num(b)) || (suffix(a)-suffix(b)),
+    priceAsc: (a,b) => (a._pr - b._pr) || (ORD[a.s]-ORD[b.s]) || (num(a)-num(b)),
+    priceDesc: (a,b) => ((b.pn||b.pf||0) - (a.pn||a.pf||0)) || (ORD[a.s]-ORD[b.s]),
+    name: (a,b) => a.n.localeCompare(b.n, "ko")
+  };
+  return list.sort(sorters[state.sort] || sorters.no);
+}
+
+/* ---------- 타일 ---------- */
+function tile(c){
+  const nQ = cart[pkey(c.id,"N")] || 0, fQ = cart[pkey(c.id,"F")] || 0;
+  const pbtn = (t, price, qty) => {
+    if (!price) {
+      return '<button class="pbtn off" disabled><span>' + (t === "N" ? "노말" : "포일") + '</span><b>—</b></button>';
+    }
+    return '<button class="pbtn' + (qty ? " on" : "") + '" data-add="' + esc(c.id) + '" data-t="' + t + '">'
+      + '<span>' + (t === "N" ? "노말" : "포일") + '<i class="n">' + (qty || "") + '</i></span>'
+      + '<b>' + fmt(price) + '</b></button>';
+  };
+  return '<article class="tile">'
+    + '<button class="art" data-img="' + esc(c.i) + '" data-cap="' + esc(c.c + " · " + c.n) + '" aria-label="' + esc(c.n) + ' 크게 보기">'
+    +   '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(c.i) + '" alt="' + esc(c.n) + '">'
+    +   '<span class="ph"><b>' + esc(c.c) + '</b><i>' + esc(c.n) + '</i><span>' + esc(SETNAME[c.s] || c.s) + '</span></span>'
+    +   '<span class="no-badge">' + esc(c.c) + '</span>'
+    +   '<span class="rar-badge" data-r="' + esc(c.r) + '">' + esc(c.r) + '</span>'
+    + '</button>'
+    + '<div class="body">'
+    +   '<h3>' + esc(c.n) + '</h3>'
+    +   '<p class="meta"><i>' + esc(c.t) + '</i>' + (c.d ? '<i>' + esc(c.d) + '</i>' : '') + '</p>'
+    +   '<div class="buy">' + pbtn("N", c.pn, nQ) + pbtn("F", c.pf, fQ) + '</div>'
+    + '</div>'
+    + '</article>';
+}
+
+function render(){
+  view = filtered();
+  grid.innerHTML = view.slice(0, state.limit).map(tile).join("");
+  bindImages();
+  const shown = Math.min(state.limit, view.length);
+  $("count").innerHTML = '카드 <b>' + view.length.toLocaleString("ko-KR") + '</b>종 중 <b>' + shown + '</b>종 표시 · 노말/포일 버튼을 눌러 담으세요';
+  $("emptyBox").innerHTML = view.length ? "" : '<div class="empty"><b>찾는 카드가 없어요</b>이름이나 번호를 다르게 입력하거나 필터를 풀어 보세요.</div>';
+  $("moreWrap").hidden = shown >= view.length;
+  $("moreBtn").textContent = "더 보기 (" + (view.length - shown).toLocaleString("ko-KR") + "종 남음)";
+  renderBar();
+}
+
+function bindImages(){
+  grid.querySelectorAll(".art img").forEach(img => {
+    if (img.dataset.b) return;
+    img.dataset.b = "1";
+    const fail = () => img.closest(".art").classList.add("noimg");
+    img.addEventListener("error", fail);
+    if (img.complete && img.naturalWidth === 0) fail();
+  });
+}
+
+$("moreBtn").onclick = () => { state.limit += 96; render(); };
+
+/* ---------- 담기 ---------- */
+grid.addEventListener("click", e => {
+  const add = e.target.closest("[data-add]");
+  if (add) { addCard(add.dataset.add, add.dataset.t); return; }
+  const art = e.target.closest(".art");
+  if (art) openLightbox(art.dataset.img, art.dataset.cap);
+});
+
+function capOf(c){ return TEST_STOCK; }
+
+function addCard(id, t){
+  const c = CARDS.find(x => x.id === id);
+  if (!c) return;
+  const price = t === "N" ? c.pn : c.pf;
+  if (!price) { toast("이 인쇄는 판매 목록에 없어요"); return; }
+  const k = pkey(id, t);
+  const next = (cart[k] || 0) + 1;
+  if (next > capOf(c)) { toast("테스트 모드에서는 종류당 " + capOf(c) + "장까지 담을 수 있어요"); return; }
+  cart[k] = next;
+  saveCart();
+  toast(c.n + " · " + (t === "N" ? "노말" : "포일") + " 담았어요");
+  refreshTile(id);
+  renderBar();
+  if ($("cartSheet").classList.contains("open")) renderCart();
+}
+
+function refreshTile(id){
+  const c = CARDS.find(x => x.id === id);
+  const el = [...grid.querySelectorAll("[data-add]")].find(b => b.dataset.add === id);
+  if (!el || !c) return;
+  const art = el.closest(".tile");
+  if (art) art.outerHTML = tile(c);
+  bindImages();
+}
+
+function setQty(id, t, q){
+  const c = CARDS.find(x => x.id === id);
+  const k = pkey(id, t);
+  if (q <= 0) delete cart[k];
+  else if (q > capOf(c)) { toast("테스트 모드에서는 종류당 " + capOf(c) + "장까지 담을 수 있어요"); return; }
+  else cart[k] = q;
+  saveCart();
+  refreshTile(id);
+  renderBar();
+  renderCart();
+}
+
+function saveCart(){
+  try { localStorage.setItem("rb_cart", JSON.stringify(cart)); } catch (e) {}
+  if (Object.keys(cart).length === 0) { try { localStorage.removeItem("rb_cart"); } catch (e) {} }
+}
+
+/* ---------- 합계 ---------- */
+function totals(){
+  let count = 0, cards = 0, rows = [];
+  for (const [k, q] of Object.entries(cart)) {
+    const [id, t] = k.split("|");
+    const c = CARDS.find(x => x.id === id);
+    if (!c || !q) continue;
+    const price = t === "N" ? c.pn : c.pf;
+    if (!price) continue;
+    const sub = price * q;
+    count += q; cards += sub;
+    rows.push({ c, t, q, sub });
+  }
+  const ship = document.querySelector('input[name="ship"]:checked')?.value || "half";
+  let fee = 0, label = "GS25 반값택배";
+  if (ship === "half") { label = "GS25 반값택배"; fee = cards >= 30000 ? 0 : 2000; }
+  else if (ship === "semi") { label = "준등기"; fee = cards >= 30000 ? 0 : 2000; }
+  else if (ship === "parcel") { label = "일반택배"; fee = cards >= 50000 ? 0 : 4000; }
+  else { label = "직거래"; fee = 0; }
+  return { count, cards, fee, label, final: cards + fee, rows };
+}
+
+function renderBar(){
+  const { count, cards } = totals();
+  $("barCount").textContent = count;
+  $("barTotal").textContent = fmt(cards);
+  $("openCart").disabled = count === 0;
+}
+
+/* ---------- 장바구니 시트 ---------- */
+function renderCart(){
+  const t = totals();
+  const box = $("cartLines");
+  if (!t.rows.length) {
+    box.innerHTML = '<div class="empty" style="padding:22px 6px"><b>아직 담은 카드가 없어요</b>카드의 노말/포일 버튼을 눌러 담아 보세요.</div>';
+  } else {
+    box.innerHTML = t.rows.map(r =>
+      '<div class="line">'
+      + '<div class="ln"><b>' + esc(r.c.n) + '</b><span>' + esc(r.c.c) + ' · ' + (r.t === "N" ? "노말" : "포일") + ' · ' + fmt(r.t === "N" ? r.c.pn : r.c.pf) + '</span></div>'
+      + '<div class="step"><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="-1">−</button><b>' + r.q + '</b><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="1">+</button></div>'
+      + '<div class="sub mono">' + fmt(r.sub) + '</div>'
+      + '</div>').join("");
+    box.querySelectorAll("[data-step]").forEach(b => {
+      b.onclick = () => {
+        const k = pkey(b.dataset.step, b.dataset.t);
+        setQty(b.dataset.step, b.dataset.t, (cart[k] || 0) + Number(b.dataset.d));
+      };
+    });
+  }
+  $("feeHalf").textContent = t.cards >= 30000 ? "무료" : "2,000원";
+  $("feeSemi").textContent = t.cards >= 30000 ? "무료" : "2,000원";
+  $("feeParcel").textContent = t.cards >= 50000 ? "무료" : "4,000원";
+  $("sumCards").textContent = fmt(t.cards);
+  $("sumShip").textContent = t.fee ? fmt(t.fee) : "무료";
+  $("sumFinal").textContent = fmt(t.final);
+  const hint = $("freeHint");
+  if (t.cards >= 50000) hint.textContent = "✅ 반값·준등기·일반택배 모두 무료배송!";
+  else if (t.cards >= 30000) hint.textContent = "✅ 반값·준등기 무료배송 · " + fmt(50000 - t.cards) + " 더 담으면 일반택배도 무료";
+  else if (t.cards > 0) hint.textContent = "💡 " + fmt(30000 - t.cards) + " 더 담으면 반값·준등기 무료배송";
+  else hint.textContent = "";
+  $("orderTextPreview").textContent = orderText();
+}
+
+function orderText(){
+  const t = totals();
+  const lines = ["[리프트바운드 카드 주문서 · 0가보자0]", "작성: " + new Date().toLocaleString("ko-KR"), "--------------------"];
+  t.rows.forEach(r => lines.push("· " + r.c.c + " " + r.c.n + " / " + (r.t === "N" ? "노말" : "포일") + " × " + r.q + " = " + fmt(r.sub)));
+  lines.push("--------------------");
+  lines.push("카드 합계: " + fmt(t.cards));
+  lines.push("수령 방식: " + t.label + " (" + (t.fee ? fmt(t.fee) : "무료") + ")");
+  lines.push("받으실 금액: " + fmt(t.final));
+  return lines.join("\n");
+}
+
+$("openCart").onclick = () => { renderCart(); $("cartSheet").classList.add("open"); };
+$("closeCart").onclick = () => $("cartSheet").classList.remove("open");
+$("cartSheet").addEventListener("click", e => { if (e.target === $("cartSheet")) $("cartSheet").classList.remove("open"); });
+$("shipBox").addEventListener("change", renderCart);
+$("clearBtn").onclick = () => {
+  cart = {}; saveCart();
+  grid.querySelectorAll("[data-add]").forEach(b => b.classList.remove("on"));
+  render(); renderCart();
+  toast("장바구니를 비웠어요");
+};
+
+/* ---------- 주문서 이미지 ---------- */
+$("receiptBtn").onclick = () => {
+  const t = totals();
+  if (!t.rows.length) { toast("담은 카드가 없어요"); return; }
+  const W = 760, rowH = 42, head = 250, H = head + t.rows.length * rowH + 150;
+  const cv = document.createElement("canvas");
+  cv.width = W; cv.height = H;
+  const g = cv.getContext("2d");
+  g.fillStyle = "#fffdf7"; g.fillRect(0, 0, W, H);
+  g.fillStyle = "#16141f"; g.font = "bold 27px 'Black Han Sans', sans-serif";
+  g.fillText("0가보자0 리프트바운드 주문서", 36, 56);
+  g.fillStyle = "#6d6878"; g.font = "15px sans-serif";
+  g.fillText(new Date().toLocaleString("ko-KR"), 36, 86);
+  g.strokeStyle = "#dcd3c2"; g.lineWidth = 2;
+  g.beginPath(); g.moveTo(36, 108); g.lineTo(W - 36, 108); g.stroke();
+  let y = 146;
+  g.font = "16px sans-serif";
+  t.rows.forEach(r => {
+    g.fillStyle = "#16141f";
+    g.fillText(r.c.c + "  " + r.c.n + " / " + (r.t === "N" ? "노말" : "포일") + " × " + r.q, 36, y);
+    g.textAlign = "right"; g.fillText(fmt(r.sub), W - 36, y); g.textAlign = "left";
+    y += rowH;
+  });
+  g.beginPath(); g.moveTo(36, y); g.lineTo(W - 36, y); g.stroke();
+  y += 38; g.fillStyle = "#4b4657"; g.font = "15px sans-serif";
+  g.fillText("카드 합계", 36, y); g.textAlign = "right"; g.fillText(fmt(t.cards), W - 36, y); g.textAlign = "left";
+  y += 30; g.fillText("배송 (" + t.label + ")", 36, y); g.textAlign = "right"; g.fillText(t.fee ? fmt(t.fee) : "무료", W - 36, y); g.textAlign = "left";
+  y += 44; g.fillStyle = "#5b3df5"; g.font = "bold 25px sans-serif";
+  g.fillText("받으실 금액", 36, y); g.textAlign = "right"; g.fillText(fmt(t.final), W - 36, y); g.textAlign = "left";
+  y += 34; g.fillStyle = "#9c97ad"; g.font = "13px sans-serif";
+  g.fillText("0가보자0 · 카카오톡 오픈채팅 open.kakao.com/o/sr3Zvu1i", 36, y);
+
+  const a = document.createElement("a");
+  a.download = "riftbound-order-" + Date.now() + ".png";
+  a.href = cv.toDataURL("image/png");
+  a.click();
+  toast("주문서 이미지를 저장했어요");
+};
+
+/* ---------- 라이트박스 ---------- */
+function openLightbox(src, cap){
+  const img = $("lbImg");
+  img.src = src;
+  img.onerror = () => { img.alt = "이미지를 불러오지 못했어요 (미니앱에서는 카드 그림이 열리지 않아요)"; };
+  $("lbCap").textContent = cap || "";
+  $("lightbox").classList.add("open");
+}
+$("lbClose").onclick = () => $("lightbox").classList.remove("open");
+$("lightbox").onclick = e => { if (e.target.id !== "lbImg") $("lightbox").classList.remove("open"); };
+
+/* ---------- 토스트 ---------- */
+let tT = null;
+function toast(msg){
+  const el = $("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(tT);
+  tT = setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+/* ---------- 시작 ---------- */
+render();
+</script>
+</body>
+</html>

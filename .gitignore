@@ -3,3 +3,4 @@ data/inventory.json
 data/sets.json
 data/cardtext.json
 __pycache__/
+data/pa/

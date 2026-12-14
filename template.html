@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>0가보자0의 리프트바운드 판매창</title>
-<meta name="description" content="리프트바운드 카드 싱글 판매 — 오리진·스피릿포지드·증명의 전장·쿠튀르·등급 카드, 노말/포일 가격과 주문서">
+<meta name="description" content="리프트바운드 카드 싱글 판매 — 한글판 오리진·스피릿포지드·증명의 전장 카드, 노말/포일 가격과 주문서">
 <meta name="theme-color" content="#12101c">
 <style>
   :root{
@@ -200,8 +200,8 @@
   .rar-badge[data-r="레어"]{background:#bfe1ff; color:#0b2d4a}
   .rar-badge[data-r="언커먼"]{background:#d3f2d8; color:#0d3519}
   .rar-badge[data-r="쇼케이스"]{background:linear-gradient(100deg,#ffd9f2,#d9e6ff 60%,#fff3c9); color:#3c1240}
-  .rar-badge[data-r="쿠튀르"]{background:#1b1726; color:#f7d9ff}
-  .rar-badge[data-r="등급"]{background:#2b2b2b; color:#ffd97a}
+  .rar-badge[data-r="프로모"]{background:#1b2b1f; color:#bdf7d1}
+  .rar-badge[data-r="토큰"]{background:#241f17; color:#ffd97a}
 
   .body{padding:8px 9px 9px; display:flex; flex-direction:column; gap:6px; min-width:0}
   .body h3{
@@ -224,6 +224,8 @@
   .pbtn.on{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, var(--card))}
   .pbtn.on span{color:var(--accent)}
   .pbtn.off{opacity:.45; cursor:default; background:transparent}
+  .pbtn.sold{opacity:.55; cursor:default; border-style:dashed}
+  .pbtn.sold span{color:var(--warn)}
   .pbtn .n{
     display:none; min-width:16px; height:16px; padding:0 4px; border-radius:999px;
     background:var(--accent); color:var(--accent-ink); font-family:var(--mono); font-size:10px;
@@ -348,7 +350,7 @@
 
 <div class="banner">
   <span>🧪</span>
-  <p><b>테스트 모드</b> — cardham.app에 올라온 카드 종류·가격(노말/포일)을 전부 옮겨 왔습니다. 실재고는 아직 반영 전이라 종류당 최대 3장까지 담아 볼 수 있어요. 주문서·배송비 계산을 미리 확인해 보세요.</p>
+  <p><b>테스트 모드</b> — cardham.app 한글판(오리진·스피릿포지드·증명의 전장) 카드 종류와 가격을 전부 옮겨 왔습니다. 실재고 반영 전이라 모든 카드를 노말·포일 각 1장씩만 세팅해 두었어요. 1장 담으면 품절로 바뀝니다. 주문서·배송비 계산을 미리 확인해 보세요.</p>
 </div>
 
 <div class="rules">
@@ -455,17 +457,16 @@
 <script>
 /* 카드 데이터 (cardham.app 2026-12-15 기준 · build_page.py가 채웁니다) */
 const RAW = /*__CARD_DATA__*/null;
-const TEST_STOCK = 3;
+const STOCK = 1;
 
 const SETS = [
   ["ALL", "전체"],
   ["OGN", "오리진"],
   ["SFD", "스피릿포지드"],
-  ["OGS", "증명의 전장"],
-  ["EX",  "쿠튀르·등급"]
+  ["OGS", "증명의 전장"]
 ];
-const SETNAME = {OGN:"오리진", SFD:"스피릿포지드", OGS:"증명의 전장", KDA:"쿠튀르", BRG:"등급 카드"};
-const ORD = {OGN:0, SFD:1, OGS:2, KDA:3, BRG:4};
+const SETNAME = {OGN:"오리진", SFD:"스피릿포지드", OGS:"증명의 전장"};
+const ORD = {OGN:0, SFD:1, OGS:2};
 
 const fmt = n => Number(n).toLocaleString("ko-KR") + "원";
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));
@@ -496,7 +497,7 @@ const grid = $("grid");
 (function buildTabs(){
   const box = $("tabs");
   SETS.forEach(([k, label]) => {
-    const n = k === "ALL" ? CARDS.length : CARDS.filter(c => (k === "EX" ? (c.s === "KDA" || c.s === "BRG") : c.s === k)).length;
+    const n = k === "ALL" ? CARDS.length : CARDS.filter(c => c.s === k).length;
     const b = document.createElement("button");
     b.className = "tab" + (k === state.set ? " on" : "");
     b.dataset.set = k;
@@ -514,7 +515,7 @@ const grid = $("grid");
 /* ---------- 필터 셀렉트 ---------- */
 (function buildSelects(){
   const rar = [...new Set(CARDS.map(c => c.r))].filter(Boolean);
-  const orderRar = ["커먼","언커먼","레어","에픽","쇼케이스","쿠튀르","등급"];
+  const orderRar = ["커먼","언커먼","레어","에픽","쇼케이스","프로모","토큰"];
   rar.sort((a,b) => (orderRar.indexOf(a)+1||99) - (orderRar.indexOf(b)+1||99));
   rar.forEach(r => $("fRar").insertAdjacentHTML("beforeend", '<option value="' + esc(r) + '">' + esc(r) + '</option>'));
   const types = [...new Set(CARDS.map(c => c.t))].filter(Boolean);
@@ -539,8 +540,7 @@ $("qClear").onclick = () => { $("q").value = ""; $("searchWrap").classList.remov
 /* ---------- 필터/정렬 ---------- */
 function filtered(){
   const list = CARDS.filter(c => {
-    if (state.set === "EX") { if (c.s !== "KDA" && c.s !== "BRG") return false; }
-    else if (state.set !== "ALL" && c.s !== state.set) return false;
+    if (state.set !== "ALL" && c.s !== state.set) return false;
     if (state.rar && c.r !== state.rar) return false;
     if (state.type && c.t !== state.type) return false;
     if (state.q && !c._q.includes(state.q)) return false;
@@ -561,11 +561,15 @@ function filtered(){
 function tile(c){
   const nQ = cart[pkey(c.id,"N")] || 0, fQ = cart[pkey(c.id,"F")] || 0;
   const pbtn = (t, price, qty) => {
+    const label = t === "N" ? "노말" : "포일";
     if (!price) {
-      return '<button class="pbtn off" disabled><span>' + (t === "N" ? "노말" : "포일") + '</span><b>—</b></button>';
+      return '<button class="pbtn off" disabled><span>' + label + '</span><b>—</b></button>';
+    }
+    if (qty >= capOf(c)) {
+      return '<button class="pbtn sold" disabled><span>' + label + ' 품절</span><b>' + fmt(price) + '</b></button>';
     }
     return '<button class="pbtn' + (qty ? " on" : "") + '" data-add="' + esc(c.id) + '" data-t="' + t + '">'
-      + '<span>' + (t === "N" ? "노말" : "포일") + '<i class="n">' + (qty || "") + '</i></span>'
+      + '<span>' + label + '<i class="n">' + (qty || "") + '</i></span>'
       + '<b>' + fmt(price) + '</b></button>';
   };
   return '<article class="tile">'
@@ -615,7 +619,7 @@ grid.addEventListener("click", e => {
   if (art) openLightbox(art.dataset.img, art.dataset.cap);
 });
 
-function capOf(c){ return TEST_STOCK; }
+function capOf(c){ return Number(c.st || STOCK); }
 
 function addCard(id, t){
   const c = CARDS.find(x => x.id === id);
@@ -624,7 +628,7 @@ function addCard(id, t){
   if (!price) { toast("이 인쇄는 판매 목록에 없어요"); return; }
   const k = pkey(id, t);
   const next = (cart[k] || 0) + 1;
-  if (next > capOf(c)) { toast("테스트 모드에서는 종류당 " + capOf(c) + "장까지 담을 수 있어요"); return; }
+  if (next > capOf(c)) { toast("재고가 " + capOf(c) + "장뿐이라 더 담을 수 없어요"); return; }
   cart[k] = next;
   saveCart();
   toast(c.n + " · " + (t === "N" ? "노말" : "포일") + " 담았어요");
@@ -646,7 +650,7 @@ function setQty(id, t, q){
   const c = CARDS.find(x => x.id === id);
   const k = pkey(id, t);
   if (q <= 0) delete cart[k];
-  else if (q > capOf(c)) { toast("테스트 모드에서는 종류당 " + capOf(c) + "장까지 담을 수 있어요"); return; }
+  else if (q > capOf(c)) { toast("재고가 " + capOf(c) + "장뿐이라 더 담을 수 없어요"); return; }
   else cart[k] = q;
   saveCart();
   refreshTile(id);
@@ -698,7 +702,7 @@ function renderCart(){
     box.innerHTML = t.rows.map(r =>
       '<div class="line">'
       + '<div class="ln"><b>' + esc(r.c.n) + '</b><span>' + esc(r.c.c) + ' · ' + (r.t === "N" ? "노말" : "포일") + ' · ' + fmt(r.t === "N" ? r.c.pn : r.c.pf) + '</span></div>'
-      + '<div class="step"><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="-1">−</button><b>' + r.q + '</b><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="1">+</button></div>'
+      + '<div class="step"><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="-1">−</button><b>' + r.q + '</b><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="1"' + (r.q >= capOf(r.c) ? ' disabled title="재고 ' + capOf(r.c) + '장"' : '') + '>+</button></div>'
       + '<div class="sub mono">' + fmt(r.sub) + '</div>'
       + '</div>').join("");
     box.querySelectorAll("[data-step]").forEach(b => {

@@ -12,7 +12,7 @@ cards = json.load(open(os.path.join(HERE, "cards.json"), encoding="utf-8"))
 rows = [{
     "id": c["id"], "s": c["set"], "c": c["code"], "n": c["name"], "e": c["nameEn"],
     "r": c["rarity"], "t": c["type"] or "기타", "d": "·".join(c["domain"]),
-    "i": c["img"], "pn": c["pN"], "pf": c["pF"],
+    "i": c["img"], "pn": c["pN"], "pf": c["pF"], "st": c.get("stock", 1),
 } for c in cards]
 
 payload = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))

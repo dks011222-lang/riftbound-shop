@@ -445,7 +445,7 @@
 <div class="lightbox" id="lightbox">
   <button class="lbx" id="lbClose" aria-label="닫기">✕</button>
   <div>
-    <img id="lbImg" alt="">
+    <img id="lbImg" alt="" referrerpolicy="no-referrer">
     <div class="cap" id="lbCap"></div>
   </div>
 </div>
@@ -570,7 +570,7 @@ function tile(c){
   };
   return '<article class="tile">'
     + '<button class="art" data-img="' + esc(c.i) + '" data-cap="' + esc(c.c + " · " + c.n) + '" aria-label="' + esc(c.n) + ' 크게 보기">'
-    +   '<img loading="lazy" decoding="async" src="' + esc(c.i) + '" alt="' + esc(c.n) + '">'
+    +   '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(c.i) + '" alt="' + esc(c.n) + '">'
     +   '<span class="ph"><b>' + esc(c.c) + '</b><i>' + esc(c.n) + '</i><span>' + esc(SETNAME[c.s] || c.s) + '</span></span>'
     +   '<span class="no-badge">' + esc(c.c) + '</span>'
     +   '<span class="rar-badge" data-r="' + esc(c.r) + '">' + esc(c.r) + '</span>'

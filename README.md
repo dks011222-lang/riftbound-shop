@@ -17,6 +17,19 @@
 | `build_page.py` | `cards.json` + `template.html` → `index.html` 생성 스크립트 |
 | `template.html` | 페이지 템플릿 (수정은 여기서) |
 
+## 원본 데이터
+
+`build_cards.py`가 읽는 cardham.app 원본(`data/site.html`·`data/inventory.json`·`data/sets.json`·`data/cardtext.json`)은
+용량이 커서 저장소에 넣지 않았습니다. 다시 뽑을 때는 아래처럼 내려받으면 됩니다.
+
+```
+cd data
+for f in inventory.json sets.json sfd-shop.json cardtext.json; do
+  curl -s -A "Mozilla/5.0" -o "$f" "https://cardham.app/data/$f"
+done
+curl -s -A "Mozilla/5.0" -o site.html https://cardham.app/
+```
+
 ## 재고·가격 반영 방법
 
 지금은 **테스트 모드**입니다. 실재고(카드별 장수)는 아직 넣지 않았고, 종류당 최대 3장까지 담기 테스트만 됩니다.

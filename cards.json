@@ -1,0 +1,11792 @@
+[
+{
+"id": "001/298",
+"set": "OGN",
+"no": "001",
+"code": "OGN-001/298",
+"name": "타오르는 화염용",
+"nameEn": "Blazing Scorcher",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/001.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "002/298",
+"set": "OGN",
+"no": "002",
+"code": "OGN-002/298",
+"name": "뻔뻔한 해적",
+"nameEn": "Brazen Buccaneer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/002.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "003/298",
+"set": "OGN",
+"no": "003",
+"code": "OGN-003/298",
+"name": "화학공학 집행자",
+"nameEn": "Chemtech Enforcer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/003.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "004/298",
+"set": "OGN",
+"no": "004",
+"code": "OGN-004/298",
+"name": "쪼개기",
+"nameEn": "Cleave",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/004.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "005/298",
+"set": "OGN",
+"no": "005",
+"code": "OGN-005/298",
+"name": "붕괴",
+"nameEn": "Disintegrate",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/005.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "006/298",
+"set": "OGN",
+"no": "006",
+"code": "OGN-006/298",
+"name": "와작와작 뻥",
+"nameEn": "Flame Chompers",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/006.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "007/298",
+"set": "OGN",
+"no": "007",
+"code": "OGN-007/298",
+"name": "분노 룬",
+"nameEn": "Fury Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/007.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "007a/298",
+"set": "OGN",
+"no": "007a",
+"code": "OGN-007a/298",
+"name": "분노 룬",
+"nameEn": "Fury Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/007a.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "008/298",
+"set": "OGN",
+"no": "008",
+"code": "OGN-008/298",
+"name": "신난다!",
+"nameEn": "Get Excited!",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/008.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "009/298",
+"set": "OGN",
+"no": "009",
+"code": "OGN-009/298",
+"name": "마법공학 광선",
+"nameEn": "Hextech Ray",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/009.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "010/298",
+"set": "OGN",
+"no": "010",
+"code": "OGN-010/298",
+"name": "군단 후위병",
+"nameEn": "Legion Rearguard",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/010.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "011/298",
+"set": "OGN",
+"no": "011",
+"code": "OGN-011/298",
+"name": "용암 이무기",
+"nameEn": "Magma Wurm",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/011.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "012/298",
+"set": "OGN",
+"no": "012",
+"code": "OGN-012/298",
+"name": "녹서스의 기대주",
+"nameEn": "Noxus Hopeful",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/012.jpg",
+"pN": 500,
+"pF": 3500,
+"src": "ogn"
+},
+{
+"id": "013/298",
+"set": "OGN",
+"no": "013",
+"code": "OGN-013/298",
+"name": "뾰로통한 포로",
+"nameEn": "Pouty Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/013.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "014/298",
+"set": "OGN",
+"no": "014",
+"code": "OGN-014/298",
+"name": "천공 분열",
+"nameEn": "Sky Splitter",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/014.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "015/298",
+"set": "OGN",
+"no": "015",
+"code": "OGN-015/298",
+"name": "파론 대위",
+"nameEn": "Captain Farron",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/015.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "016/298",
+"set": "OGN",
+"no": "016",
+"code": "OGN-016/298",
+"name": "위험한 듀오",
+"nameEn": "Dangerous Duo",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/016.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "017/298",
+"set": "OGN",
+"no": "017",
+"code": "OGN-017/298",
+"name": "강철 쇠뇌",
+"nameEn": "Iron Ballista",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/017.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "018/298",
+"set": "OGN",
+"no": "018",
+"code": "OGN-018/298",
+"name": "녹서스 파괴 공작원",
+"nameEn": "Noxus Saboteur",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/018.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "019/298",
+"set": "OGN",
+"no": "019",
+"code": "OGN-019/298",
+"name": "성난 혼령",
+"nameEn": "Raging Soul",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/019.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "020/298",
+"set": "OGN",
+"no": "020",
+"code": "OGN-020/298",
+"name": "고철장 챔피언",
+"nameEn": "Scrapyard Champion",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/020.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "021/298",
+"set": "OGN",
+"no": "021",
+"code": "OGN-021/298",
+"name": "태양 원판",
+"nameEn": "Sun Disc",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/021.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "022/298",
+"set": "OGN",
+"no": "022",
+"code": "OGN-022/298",
+"name": "발열 광선",
+"nameEn": "Thermo Beam",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/022.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "023/298",
+"set": "OGN",
+"no": "023",
+"code": "OGN-023/298",
+"name": "무허가 무기고",
+"nameEn": "Unlicensed Armory",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/023.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "024/298",
+"set": "OGN",
+"no": "024",
+"code": "OGN-024/298",
+"name": "공허추적자",
+"nameEn": "Void Seeker",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/024.jpg",
+"pN": 300,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "025/298",
+"set": "OGN",
+"no": "025",
+"code": "OGN-025/298",
+"name": "무분별한 분노",
+"nameEn": "Blind Fury",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/025.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "026/298",
+"set": "OGN",
+"no": "026",
+"code": "OGN-026/298",
+"name": "브린히르 썬더송",
+"nameEn": "Brynhir Thundersong",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/026.jpg",
+"pN": null,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "027/298",
+"set": "OGN",
+"no": "027",
+"code": "OGN-027/298",
+"name": "다리우스 트리파르",
+"nameEn": "Darius, Trifarian",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/027.jpg",
+"pN": null,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "027a/298",
+"set": "OGN",
+"no": "027a",
+"code": "OGN-027a/298",
+"name": "다리우스 트리파르",
+"nameEn": "Darius, Trifarian",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/027a.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "028/298",
+"set": "OGN",
+"no": "028",
+"code": "OGN-028/298",
+"name": "드레이븐 과시",
+"nameEn": "Draven, Showboat",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/028.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "029/298",
+"set": "OGN",
+"no": "029",
+"code": "OGN-029/298",
+"name": "유성",
+"nameEn": "Falling Star",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/029.jpg",
+"pN": null,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "030/298",
+"set": "OGN",
+"no": "030",
+"code": "OGN-030/298",
+"name": "징크스 폭파광",
+"nameEn": "Jinx, Demolitionist",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/030.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "030a/298",
+"set": "OGN",
+"no": "030a",
+"code": "OGN-030a/298",
+"name": "징크스 폭파광",
+"nameEn": "Jinx, Demolitionist",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/030a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "031/298",
+"set": "OGN",
+"no": "031",
+"code": "OGN-031/298",
+"name": "성난 화염용",
+"nameEn": "Raging Firebrand",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/031.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "032/298",
+"set": "OGN",
+"no": "032",
+"code": "OGN-032/298",
+"name": "레이븐본 고서",
+"nameEn": "Ravenborn Tome",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/032.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "033/298",
+"set": "OGN",
+"no": "033",
+"code": "OGN-033/298",
+"name": "갈취",
+"nameEn": "Shakedown",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/033.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "034/298",
+"set": "OGN",
+"no": "034",
+"code": "OGN-034/298",
+"name": "트린다미어 야만전사",
+"nameEn": "Tryndamere, Barbarian",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/034.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "035/298",
+"set": "OGN",
+"no": "035",
+"code": "OGN-035/298",
+"name": "베인 사냥꾼",
+"nameEn": "Vayne, Hunter",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/035.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "036/298",
+"set": "OGN",
+"no": "036",
+"code": "OGN-036/298",
+"name": "바이 파괴",
+"nameEn": "Vi, Destructive",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/036.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "037/298",
+"set": "OGN",
+"no": "037",
+"code": "OGN-037/298",
+"name": "불멸의 불사조",
+"nameEn": "Immortal Phoenix",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/037.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "038/298",
+"set": "OGN",
+"no": "038",
+"code": "OGN-038/298",
+"name": "지옥불 카드레그린",
+"nameEn": "Kadregrin the Infernal",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/038.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "039/298",
+"set": "OGN",
+"no": "039",
+"code": "OGN-039/298",
+"name": "카이사 생존자",
+"nameEn": "Kai'Sa, Survivor",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/039.jpg",
+"pN": null,
+"pF": 25000,
+"src": "ogn"
+},
+{
+"id": "039a/298",
+"set": "OGN",
+"no": "039a",
+"code": "OGN-039a/298",
+"name": "카이사 생존자",
+"nameEn": "Kai'Sa, Survivor (Alternate Art)",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/039a.jpg",
+"pN": null,
+"pF": 25000,
+"src": "ogn"
+},
+{
+"id": "040/298",
+"set": "OGN",
+"no": "040",
+"code": "OGN-040/298",
+"name": "분노의 문장",
+"nameEn": "Seal of Rage",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/040.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "041/298",
+"set": "OGN",
+"no": "041",
+"code": "OGN-041/298",
+"name": "볼리베어 격노",
+"nameEn": "Volibear, Furious",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/041.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "041a/298",
+"set": "OGN",
+"no": "041a",
+"code": "OGN-041a/298",
+"name": "볼리베어 격노",
+"nameEn": "Volibear, Furious",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/041a.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "042/298",
+"set": "OGN",
+"no": "042",
+"code": "OGN-042/298",
+"name": "평정 룬",
+"nameEn": "Calm Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/042.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "042a/298",
+"set": "OGN",
+"no": "042a",
+"code": "OGN-042a/298",
+"name": "평정 룬",
+"nameEn": "Calm Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/042a.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "043/298",
+"set": "OGN",
+"no": "043",
+"code": "OGN-043/298",
+"name": "매혹",
+"nameEn": "Charm",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/043.jpg",
+"pN": 200,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "044/298",
+"set": "OGN",
+"no": "044",
+"code": "OGN-044/298",
+"name": "시계태엽 지킴이",
+"nameEn": "Clockwork Keeper",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/044.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "045/298",
+"set": "OGN",
+"no": "045",
+"code": "OGN-045/298",
+"name": "반항",
+"nameEn": "Defy",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/045.jpg",
+"pN": 500,
+"pF": 3500,
+"src": "ogn"
+},
+{
+"id": "046/298",
+"set": "OGN",
+"no": "046",
+"code": "OGN-046/298",
+"name": "준비 태세",
+"nameEn": "En Garde",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/046.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "047/298",
+"set": "OGN",
+"no": "047",
+"code": "OGN-047/298",
+"name": "중심 잡기",
+"nameEn": "Find Your Center",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/047.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "048/298",
+"set": "OGN",
+"no": "048",
+"code": "OGN-048/298",
+"name": "명상",
+"nameEn": "Meditation",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/048.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "049/298",
+"set": "OGN",
+"no": "049",
+"code": "OGN-049/298",
+"name": "장난꾸러기 유령",
+"nameEn": "Playful Phantom",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/049.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "050/298",
+"set": "OGN",
+"no": "050",
+"code": "OGN-050/298",
+"name": "룬 감옥",
+"nameEn": "Rune Prison",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/050.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "051/298",
+"set": "OGN",
+"no": "051",
+"code": "OGN-051/298",
+"name": "솔라리 방패지기",
+"nameEn": "Solari Shieldbearer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/051.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "052/298",
+"set": "OGN",
+"no": "052",
+"code": "OGN-052/298",
+"name": "불굴의 포로",
+"nameEn": "Stalwart Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/052.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "053/298",
+"set": "OGN",
+"no": "053",
+"code": "OGN-053/298",
+"name": "단결된 의지",
+"nameEn": "Stand United",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/053.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "054/298",
+"set": "OGN",
+"no": "054",
+"code": "OGN-054/298",
+"name": "햇빛 수호자",
+"nameEn": "Sunlit Guardian",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/054.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "055/298",
+"set": "OGN",
+"no": "055",
+"code": "OGN-055/298",
+"name": "물의 주인",
+"nameEn": "Wielder of Water",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/055.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "056/298",
+"set": "OGN",
+"no": "056",
+"code": "OGN-056/298",
+"name": "적응형 기기",
+"nameEn": "Adaptatron",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/056.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "057/298",
+"set": "OGN",
+"no": "057",
+"code": "OGN-057/298",
+"name": "막기",
+"nameEn": "Block",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/057.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "058/298",
+"set": "OGN",
+"no": "058",
+"code": "OGN-058/298",
+"name": "규율",
+"nameEn": "Discipline",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/058.jpg",
+"pN": 1500,
+"pF": 5000,
+"src": "ogn"
+},
+{
+"id": "059/298",
+"set": "OGN",
+"no": "059",
+"code": "OGN-059/298",
+"name": "월식의 전령",
+"nameEn": "Eclipse Herald",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/059.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "060/298",
+"set": "OGN",
+"no": "060",
+"code": "OGN-060/298",
+"name": "예지의 가면",
+"nameEn": "Mask of Foresight",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/060.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "061/298",
+"set": "OGN",
+"no": "061",
+"code": "OGN-061/298",
+"name": "포로치기",
+"nameEn": "Poro Herder",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/061.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "062/298",
+"set": "OGN",
+"no": "062",
+"code": "OGN-062/298",
+"name": "지원",
+"nameEn": "Reinforce",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/062.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "063/298",
+"set": "OGN",
+"no": "063",
+"code": "OGN-063/298",
+"name": "의지의 결계",
+"nameEn": "Spirit's Refuge",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/063.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "064/298",
+"set": "OGN",
+"no": "064",
+"code": "OGN-064/298",
+"name": "바람 장막",
+"nameEn": "Wind Wall",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/064.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "065/298",
+"set": "OGN",
+"no": "065",
+"code": "OGN-065/298",
+"name": "오랜 연륜의 장로",
+"nameEn": "Wizened Elder",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/065.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "066/298",
+"set": "OGN",
+"no": "066",
+"code": "OGN-066/298",
+"name": "아리 황홀",
+"nameEn": "Ahri, Alluring",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/066.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "066a/298",
+"set": "OGN",
+"no": "066a",
+"code": "OGN-066a/298",
+"name": "아리 황홀",
+"nameEn": "Ahri, Alluring",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/066a.jpg",
+"pN": null,
+"pF": 3500,
+"src": "ogn"
+},
+{
+"id": "067/298",
+"set": "OGN",
+"no": "067",
+"code": "OGN-067/298",
+"name": "블리츠크랭크 무감정",
+"nameEn": "Blitzcrank, Impassive",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/067.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "068/298",
+"set": "OGN",
+"no": "068",
+"code": "OGN-068/298",
+"name": "케이틀린 순찰",
+"nameEn": "Caitlyn, Patrolling",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/068.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "069/298",
+"set": "OGN",
+"no": "069",
+"code": "OGN-069/298",
+"name": "최후의 저항",
+"nameEn": "Last Stand",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/069.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "070/298",
+"set": "OGN",
+"no": "070",
+"code": "OGN-070/298",
+"name": "마력척결관 간수",
+"nameEn": "Mageseeker Warden",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/070.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "071/298",
+"set": "OGN",
+"no": "071",
+"code": "OGN-071/298",
+"name": "축제 경품",
+"nameEn": "Party Favors",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/071.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "072/298",
+"set": "OGN",
+"no": "072",
+"code": "OGN-072/298",
+"name": "솔라리 성지",
+"nameEn": "Solari Shrine",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/072.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "073/298",
+"set": "OGN",
+"no": "073",
+"code": "OGN-073/298",
+"name": "소나 조화",
+"nameEn": "Sona, Harmonious",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/073.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "074/298",
+"set": "OGN",
+"no": "074",
+"code": "OGN-074/298",
+"name": "타릭 수호자",
+"nameEn": "Taric, Protector",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/074.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "075/298",
+"set": "OGN",
+"no": "075",
+"code": "OGN-075/298",
+"name": "맛있는 요정단",
+"nameEn": "Tasty Faefolk",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/075.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "076/298",
+"set": "OGN",
+"no": "076",
+"code": "OGN-076/298",
+"name": "야스오 회한",
+"nameEn": "Yasuo, Remorseful",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/076.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "076a/298",
+"set": "OGN",
+"no": "076a",
+"code": "OGN-076a/298",
+"name": "야스오 회한",
+"nameEn": "Yasuo, Remorseful",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/076a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "077/298",
+"set": "OGN",
+"no": "077",
+"code": "OGN-077/298",
+"name": "존야의 모래시계",
+"nameEn": "Zhonya's Hourglass",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/077.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "078/298",
+"set": "OGN",
+"no": "078",
+"code": "OGN-078/298",
+"name": "리신 고행",
+"nameEn": "Lee Sin, Ascetic",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/078.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "078a/298",
+"set": "OGN",
+"no": "078a",
+"code": "OGN-078a/298",
+"name": "리신 고행",
+"nameEn": "Lee Sin, Ascetic",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/078a.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "079/298",
+"set": "OGN",
+"no": "079",
+"code": "OGN-079/298",
+"name": "레오나 신봉자",
+"nameEn": "Leona, Zealot",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/079.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "079a/298",
+"set": "OGN",
+"no": "079a",
+"code": "OGN-079a/298",
+"name": "레오나 신봉자",
+"nameEn": "Leona, Zealot",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/079a.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "080/298",
+"set": "OGN",
+"no": "080",
+"code": "OGN-080/298",
+"name": "신비한 전환",
+"nameEn": "Mystic Reversal",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/080.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "081/298",
+"set": "OGN",
+"no": "081",
+"code": "OGN-081/298",
+"name": "집중의 문장",
+"nameEn": "Seal of Focus",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/081.jpg",
+"pN": null,
+"pF": 8000,
+"src": "ogn"
+},
+{
+"id": "082/298",
+"set": "OGN",
+"no": "082",
+"code": "OGN-082/298",
+"name": "하얀불꽃 수호자",
+"nameEn": "Whiteflame Protector",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/082.jpg",
+"pN": null,
+"pF": 12000,
+"src": "ogn"
+},
+{
+"id": "083/298",
+"set": "OGN",
+"no": "083",
+"code": "OGN-083/298",
+"name": "과거의 조언",
+"nameEn": "Consult the Past",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/083.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "084/298",
+"set": "OGN",
+"no": "084",
+"code": "OGN-084/298",
+"name": "열정적인 수습생",
+"nameEn": "Eager Apprentice",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/084.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "085/298",
+"set": "OGN",
+"no": "085",
+"code": "OGN-085/298",
+"name": "혜성 낙하",
+"nameEn": "Falling Comet",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/085.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "086/298",
+"set": "OGN",
+"no": "086",
+"code": "OGN-086/298",
+"name": "보석 거신",
+"nameEn": "Jeweled Colossus",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/086.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "087/298",
+"set": "OGN",
+"no": "087",
+"code": "OGN-087/298",
+"name": "설교하는 요들",
+"nameEn": "Lecturing Yordle",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/087.jpg",
+"pN": 200,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "088/298",
+"set": "OGN",
+"no": "088",
+"code": "OGN-088/298",
+"name": "메가 메크",
+"nameEn": "Mega-Mech",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/088.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "089/298",
+"set": "OGN",
+"no": "089",
+"code": "OGN-089/298",
+"name": "정신 룬",
+"nameEn": "Mind Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/089.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "089a/298",
+"set": "OGN",
+"no": "089a",
+"code": "OGN-089a/298",
+"name": "정신 룬",
+"nameEn": "Mind Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/089a.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "090/298",
+"set": "OGN",
+"no": "090",
+"code": "OGN-090/298",
+"name": "후회의 구슬",
+"nameEn": "Orb of Regret",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/090.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "091/298",
+"set": "OGN",
+"no": "091",
+"code": "OGN-091/298",
+"name": "정비 팀",
+"nameEn": "Pit Crew",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/091.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "092/298",
+"set": "OGN",
+"no": "092",
+"code": "OGN-092/298",
+"name": "역조 렉스",
+"nameEn": "Riptide Rex",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/092.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "093/298",
+"set": "OGN",
+"no": "093",
+"code": "OGN-093/298",
+"name": "연막탄",
+"nameEn": "Smoke Screen",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/093.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "094/298",
+"set": "OGN",
+"no": "094",
+"code": "OGN-094/298",
+"name": "정령 부름",
+"nameEn": "Sprite Call",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/094.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "095/298",
+"set": "OGN",
+"no": "095",
+"code": "OGN-095/298",
+"name": "마비",
+"nameEn": "Stupefy",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/095.jpg",
+"pN": 200,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "096/298",
+"set": "OGN",
+"no": "096",
+"code": "OGN-096/298",
+"name": "감시하는 보초",
+"nameEn": "Watchful Sentry",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/096.jpg",
+"pN": 200,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "097/298",
+"set": "OGN",
+"no": "097",
+"code": "OGN-097/298",
+"name": "솔방울탄 요정",
+"nameEn": "Blastcone Fae",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/097.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "098/298",
+"set": "OGN",
+"no": "098",
+"code": "OGN-098/298",
+"name": "에너지 전도체",
+"nameEn": "Energy Conduit",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/098.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "099/298",
+"set": "OGN",
+"no": "099",
+"code": "OGN-099/298",
+"name": "쓰레기 수집기",
+"nameEn": "Garbage Grabber",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/099.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "100/298",
+"set": "OGN",
+"no": "100",
+"code": "OGN-100/298",
+"name": "보석 공예 예언자",
+"nameEn": "Gemcraft Seer",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/100.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "101/298",
+"set": "OGN",
+"no": "101",
+"code": "OGN-101/298",
+"name": "버섯 주머니",
+"nameEn": "Mushroom Pouch",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/101.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "102/298",
+"set": "OGN",
+"no": "102",
+"code": "OGN-102/298",
+"name": "차원문 구출",
+"nameEn": "Portal Rescue",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/102.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "103/298",
+"set": "OGN",
+"no": "103",
+"code": "OGN-103/298",
+"name": "레이븐블룸 학생",
+"nameEn": "Ravenbloom Student",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/103.jpg",
+"pN": 500,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "104/298",
+"set": "OGN",
+"no": "104",
+"code": "OGN-104/298",
+"name": "후퇴",
+"nameEn": "Retreat",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/104.jpg",
+"pN": 500,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "105/298",
+"set": "OGN",
+"no": "105",
+"code": "OGN-105/298",
+"name": "특이점",
+"nameEn": "Singularity",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/105.jpg",
+"pN": 500,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "106/298",
+"set": "OGN",
+"no": "106",
+"code": "OGN-106/298",
+"name": "정령 어머니",
+"nameEn": "Sprite Mother",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/106.jpg",
+"pN": 500,
+"pF": 5000,
+"src": "ogn"
+},
+{
+"id": "107/298",
+"set": "OGN",
+"no": "107",
+"code": "OGN-107/298",
+"name": "열정 대원 에이바",
+"nameEn": "Ava Achiever",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/107.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "108/298",
+"set": "OGN",
+"no": "108",
+"code": "OGN-108/298",
+"name": "수렴 변이",
+"nameEn": "Convergent Mutation",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/108.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "109/298",
+"set": "OGN",
+"no": "109",
+"code": "OGN-109/298",
+"name": "문도 박사 전문가",
+"nameEn": "Dr. Mundo, Expert",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/109.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "110/298",
+"set": "OGN",
+"no": "110",
+"code": "OGN-110/298",
+"name": "에코 반복",
+"nameEn": "Ekko, Recurrent",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/110.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "111/298",
+"set": "OGN",
+"no": "111",
+"code": "OGN-111/298",
+"name": "하이머딩거 발명가",
+"nameEn": "Heimerdinger, Inventor",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/111.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "112/298",
+"set": "OGN",
+"no": "112",
+"code": "OGN-112/298",
+"name": "카이사 진화",
+"nameEn": "Kai'Sa, Evolutionary",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/112.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "112a/298",
+"set": "OGN",
+"no": "112a",
+"code": "OGN-112a/298",
+"name": "카이사 진화",
+"nameEn": "Kai'Sa, Evolutionary",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/112a.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "113/298",
+"set": "OGN",
+"no": "113",
+"code": "OGN-113/298",
+"name": "말자하 광신도",
+"nameEn": "Malzahar, Fanatic",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/113.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "114/298",
+"set": "OGN",
+"no": "114",
+"code": "OGN-114/298",
+"name": "진보의 날",
+"nameEn": "Progress Day",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/114.jpg",
+"pN": null,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "115/298",
+"set": "OGN",
+"no": "115",
+"code": "OGN-115/298",
+"name": "유망한 미래",
+"nameEn": "Promising Future",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/115.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "116/298",
+"set": "OGN",
+"no": "116",
+"code": "OGN-116/298",
+"name": "꼬리 천 개 주시자",
+"nameEn": "Thousand-Tailed Watcher",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/116.jpg",
+"pN": null,
+"pF": 14000,
+"src": "ogn"
+},
+{
+"id": "117/298",
+"set": "OGN",
+"no": "117",
+"code": "OGN-117/298",
+"name": "빅토르 혁신가",
+"nameEn": "Viktor, Innovator",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/117.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "117a/298",
+"set": "OGN",
+"no": "117a",
+"code": "OGN-117a/298",
+"name": "빅토르 혁신가",
+"nameEn": "Viktor, Innovator",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/117a.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "118/298",
+"set": "OGN",
+"no": "118",
+"code": "OGN-118/298",
+"name": "메아리의 망령",
+"nameEn": "Wraith of Echoes",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/118.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "119/298",
+"set": "OGN",
+"no": "119",
+"code": "OGN-119/298",
+"name": "아리 호기심",
+"nameEn": "Ahri, Inquisitive",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/119.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "119a/298",
+"set": "OGN",
+"no": "119a",
+"code": "OGN-119a/298",
+"name": "아리 호기심",
+"nameEn": "Ahri, Inquisitive (Alternate Art)",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/119a.jpg",
+"pN": null,
+"pF": 6000,
+"src": "ogn"
+},
+{
+"id": "120/298",
+"set": "OGN",
+"no": "120",
+"code": "OGN-120/298",
+"name": "통찰의 문장",
+"nameEn": "Seal of Insight",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/120.jpg",
+"pN": null,
+"pF": 7000,
+"src": "ogn"
+},
+{
+"id": "121/298",
+"set": "OGN",
+"no": "121",
+"code": "OGN-121/298",
+"name": "티모 전략가",
+"nameEn": "Teemo, Strategist",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/121.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "121a/298",
+"set": "OGN",
+"no": "121a",
+"code": "OGN-121a/298",
+"name": "티모 전략가",
+"nameEn": "Teemo, Strategist",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/121a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "122/298",
+"set": "OGN",
+"no": "122",
+"code": "OGN-122/298",
+"name": "시간 왜곡",
+"nameEn": "Time Warp",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/122.jpg",
+"pN": null,
+"pF": 27000,
+"src": "ogn"
+},
+{
+"id": "123/298",
+"set": "OGN",
+"no": "123",
+"code": "OGN-123/298",
+"name": "통제되지 않은 힘",
+"nameEn": "Unchecked Power",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/123.jpg",
+"pN": null,
+"pF": 7500,
+"src": "ogn"
+},
+{
+"id": "124/298",
+"set": "OGN",
+"no": "124",
+"code": "OGN-124/298",
+"name": "투기장 술집",
+"nameEn": "Arena Bar",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/124.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "125/298",
+"set": "OGN",
+"no": "125",
+"code": "OGN-125/298",
+"name": "빌지워터 불량배",
+"nameEn": "Bilgewater Bully",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/125.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "126/298",
+"set": "OGN",
+"no": "126",
+"code": "OGN-126/298",
+"name": "신체 룬",
+"nameEn": "Body Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/126.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "126a/298",
+"set": "OGN",
+"no": "126a",
+"code": "OGN-126a/298",
+"name": "신체 룬",
+"nameEn": "Body Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/126a.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "127/298",
+"set": "OGN",
+"no": "127",
+"code": "OGN-127/298",
+"name": "포탄 세계",
+"nameEn": "Cannon Barrage",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/127.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "128/298",
+"set": "OGN",
+"no": "128",
+"code": "OGN-128/298",
+"name": "도전",
+"nameEn": "Challenge",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/128.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "129/298",
+"set": "OGN",
+"no": "129",
+"code": "OGN-129/298",
+"name": "정면 승부",
+"nameEn": "Confront",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/129.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "130/298",
+"set": "OGN",
+"no": "130",
+"code": "OGN-130/298",
+"name": "명사수 해적",
+"nameEn": "Crackshot Corsair",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/130.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "131/298",
+"set": "OGN",
+"no": "131",
+"code": "OGN-131/298",
+"name": "모래 언덕 드래곤",
+"nameEn": "Dune Drake",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/131.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "132/298",
+"set": "OGN",
+"no": "132",
+"code": "OGN-132/298",
+"name": "일등항해사",
+"nameEn": "First Mate",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/132.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "133/298",
+"set": "OGN",
+"no": "133",
+"code": "OGN-133/298",
+"name": "칼날 돌풍",
+"nameEn": "Flurry of Blades",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/133.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "134/298",
+"set": "OGN",
+"no": "134",
+"code": "OGN-134/298",
+"name": "동원",
+"nameEn": "Mobilize",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/134.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "135/298",
+"set": "OGN",
+"no": "135",
+"code": "OGN-135/298",
+"name": "새끼 파카아",
+"nameEn": "Pakaa Cub",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/135.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "136/298",
+"set": "OGN",
+"no": "136",
+"code": "OGN-136/298",
+"name": "투기장 신참",
+"nameEn": "Pit Rookie",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/136.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "137/298",
+"set": "OGN",
+"no": "137",
+"code": "OGN-137/298",
+"name": "폭풍발톱 어사인",
+"nameEn": "Stormclaw Ursine",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/137.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "138/298",
+"set": "OGN",
+"no": "138",
+"code": "OGN-138/298",
+"name": "억겁의 카탈리스트",
+"nameEn": "Catalyst of Aeons",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/138.jpg",
+"pN": 500,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "139/298",
+"set": "OGN",
+"no": "139",
+"code": "OGN-139/298",
+"name": "클라우필드의 시트리아",
+"nameEn": "Cithria of Cloudfield",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/139.jpg",
+"pN": 300,
+"pF": 5000,
+"src": "ogn"
+},
+{
+"id": "140/298",
+"set": "OGN",
+"no": "140",
+"code": "OGN-140/298",
+"name": "비늘의 전령",
+"nameEn": "Herald of Scales",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/140.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "141/298",
+"set": "OGN",
+"no": "141",
+"code": "OGN-141/298",
+"name": "킨코우 수도승",
+"nameEn": "Kinkou Monk",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/141.jpg",
+"pN": 300,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "142/298",
+"set": "OGN",
+"no": "142",
+"code": "OGN-142/298",
+"name": "대지의 드래곤",
+"nameEn": "Mountain Drake",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/142.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "143/298",
+"set": "OGN",
+"no": "143",
+"code": "OGN-143/298",
+"name": "해적의 안식처",
+"nameEn": "Pirate's Haven",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/143.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "144/298",
+"set": "OGN",
+"no": "144",
+"code": "OGN-144/298",
+"name": "전리품",
+"nameEn": "Spoils of War",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/144.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "145/298",
+"set": "OGN",
+"no": "145",
+"code": "OGN-145/298",
+"name": "물러서지 않는 영혼",
+"nameEn": "Unyielding Spirit",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/145.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "146/298",
+"set": "OGN",
+"no": "146",
+"code": "OGN-146/298",
+"name": "쿵쾅",
+"nameEn": "Wallop",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/146.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "147/298",
+"set": "OGN",
+"no": "147",
+"code": "OGN-147/298",
+"name": "거친발톱 주술사",
+"nameEn": "Wildclaw Shaman",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/147.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "148/298",
+"set": "OGN",
+"no": "148",
+"code": "OGN-148/298",
+"name": "애니비아 원시",
+"nameEn": "Anivia, Primal",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/148.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "149/298",
+"set": "OGN",
+"no": "149",
+"code": "OGN-149/298",
+"name": "육식성 덩굴",
+"nameEn": "Carnivorous Snapvine",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/149.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "150/298",
+"set": "OGN",
+"no": "150",
+"code": "OGN-150/298",
+"name": "크라켄 사냥꾼",
+"nameEn": "Kraken Hunter",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/150.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "151/298",
+"set": "OGN",
+"no": "151",
+"code": "OGN-151/298",
+"name": "리 신 집중",
+"nameEn": "Lee Sin, Centered",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/151.jpg",
+"pN": null,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "151a/298",
+"set": "OGN",
+"no": "151a",
+"code": "OGN-151a/298",
+"name": "리 신 집중",
+"nameEn": "Lee Sin, Centered ",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/151a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "152/298",
+"set": "OGN",
+"no": "152",
+"code": "OGN-152/298",
+"name": "안개폭포",
+"nameEn": "Mistfall",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/152.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "153/298",
+"set": "OGN",
+"no": "153",
+"code": "OGN-153/298",
+"name": "대담한 작전",
+"nameEn": "Overt Operation",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/153.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "154/298",
+"set": "OGN",
+"no": "154",
+"code": "OGN-154/298",
+"name": "원시의 힘",
+"nameEn": "Primal Strength",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/154.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "155/298",
+"set": "OGN",
+"no": "155",
+"code": "OGN-155/298",
+"name": "키아나 승리자",
+"nameEn": "Qiyana, Victorious",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/155.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "156/298",
+"set": "OGN",
+"no": "156",
+"code": "OGN-156/298",
+"name": "파괴 공작",
+"nameEn": "Sabotage",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/156.jpg",
+"pN": null,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "157/298",
+"set": "OGN",
+"no": "157",
+"code": "OGN-157/298",
+"name": "우디르 야인",
+"nameEn": "Udyr, Wildman",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/157.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "158/298",
+"set": "OGN",
+"no": "158",
+"code": "OGN-158/298",
+"name": "볼리베어 위압",
+"nameEn": "Volibear, Imposing",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/158.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "158a/298",
+"set": "OGN",
+"no": "158a",
+"code": "OGN-158a/298",
+"name": "볼리베어 위압",
+"nameEn": "Volibear, Imposing",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/158a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "159/298",
+"set": "OGN",
+"no": "159",
+"code": "OGN-159/298",
+"name": "워윅 사냥꾼",
+"nameEn": "Warwick, Hunter",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/159.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "160/298",
+"set": "OGN",
+"no": "160",
+"code": "OGN-160/298",
+"name": "눈부신 오로라",
+"nameEn": "Dazzling Aurora",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/160.jpg",
+"pN": null,
+"pF": 22000,
+"src": "ogn"
+},
+{
+"id": "161/298",
+"set": "OGN",
+"no": "161",
+"code": "OGN-161/298",
+"name": "죽음꽃 포식자",
+"nameEn": "Deadbloom Predator",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/161.jpg",
+"pN": null,
+"pF": 17000,
+"src": "ogn"
+},
+{
+"id": "162/298",
+"set": "OGN",
+"no": "162",
+"code": "OGN-162/298",
+"name": "미스 포츈 선장",
+"nameEn": "Miss Fortune, Captain",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/162.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "162a/298",
+"set": "OGN",
+"no": "162a",
+"code": "OGN-162a/298",
+"name": "미스 포츈 선장",
+"nameEn": "Miss Fortune, Captain (Alternate Art)",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/162a.jpg",
+"pN": null,
+"pF": 6000,
+"src": "ogn"
+},
+{
+"id": "163/298",
+"set": "OGN",
+"no": "163",
+"code": "OGN-163/298",
+"name": "힘의 문장",
+"nameEn": "Seal of Strength",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/163.jpg",
+"pN": null,
+"pF": 6000,
+"src": "ogn"
+},
+{
+"id": "164/298",
+"set": "OGN",
+"no": "164",
+"code": "OGN-164/298",
+"name": "세트 싸움꾼",
+"nameEn": "Sett, Brawler",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/164.jpg",
+"pN": null,
+"pF": 6000,
+"src": "ogn"
+},
+{
+"id": "164a/298",
+"set": "OGN",
+"no": "164a",
+"code": "OGN-164a/298",
+"name": "세트 싸움꾼",
+"nameEn": "Sett, Brawler (Alternate Art)",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/164a.jpg",
+"pN": null,
+"pF": 6000,
+"src": "ogn"
+},
+{
+"id": "165/298",
+"set": "OGN",
+"no": "165",
+"code": "OGN-165/298",
+"name": "묘지 관리인",
+"nameEn": "Cemetery Attendant",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/165.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "166/298",
+"set": "OGN",
+"no": "166",
+"code": "OGN-166/298",
+"name": "혼돈 룬",
+"nameEn": "Chaos Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/166.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "166a/298",
+"set": "OGN",
+"no": "166a",
+"code": "OGN-166a/298",
+"name": "혼돈 룬",
+"nameEn": "Chaos Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/166a.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "167/298",
+"set": "OGN",
+"no": "167",
+"code": "OGN-167/298",
+"name": "불꽃 수도승",
+"nameEn": "Ember Monk",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/167.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "168/298",
+"set": "OGN",
+"no": "168",
+"code": "OGN-168/298",
+"name": "싸우거나 도망치거나",
+"nameEn": "Fight or Flight",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/168.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "169/298",
+"set": "OGN",
+"no": "169",
+"code": "OGN-169/298",
+"name": "돌풍",
+"nameEn": "Gust",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/169.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "170/298",
+"set": "OGN",
+"no": "170",
+"code": "OGN-170/298",
+"name": "소름끼치는 귀환",
+"nameEn": "Morbid Return",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/170.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "171/298",
+"set": "OGN",
+"no": "171",
+"code": "OGN-171/298",
+"name": "신비한 포로",
+"nameEn": "Mystic Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/171.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "172/298",
+"set": "OGN",
+"no": "172",
+"code": "OGN-172/298",
+"name": "처벌",
+"nameEn": "Rebuke",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/172.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "173/298",
+"set": "OGN",
+"no": "173",
+"code": "OGN-173/298",
+"name": "바람을 타고",
+"nameEn": "Ride The Wind",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/173.jpg",
+"pN": 200,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "174/298",
+"set": "OGN",
+"no": "174",
+"code": "OGN-174/298",
+"name": "사막 정찰꾼",
+"nameEn": "Sai Scout",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/174.jpg",
+"pN": 200,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "175/298",
+"set": "OGN",
+"no": "175",
+"code": "OGN-175/298",
+"name": "조선소 잠복꾼",
+"nameEn": "Shipyard Skulker",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/175.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "176/298",
+"set": "OGN",
+"no": "176",
+"code": "OGN-176/298",
+"name": "교활한 갑판원",
+"nameEn": "Sneaky Deckhand",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/176.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "177/298",
+"set": "OGN",
+"no": "177",
+"code": "OGN-177/298",
+"name": "은밀한 추적자",
+"nameEn": "Stealthy Pursuer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/177.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "178/298",
+"set": "OGN",
+"no": "178",
+"code": "OGN-178/298",
+"name": "잠입 요원",
+"nameEn": "Undercover Agent",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/178.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "179/298",
+"set": "OGN",
+"no": "179",
+"code": "OGN-179/298",
+"name": "허용 손실",
+"nameEn": "Acceptable Losses",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/179.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "180/298",
+"set": "OGN",
+"no": "180",
+"code": "OGN-180/298",
+"name": "바래지는 기억",
+"nameEn": "Fading Memories",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/180.jpg",
+"pN": 300,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "181/298",
+"set": "OGN",
+"no": "181",
+"code": "OGN-181/298",
+"name": "불가사의한 꾸러미",
+"nameEn": "Pack of Wonders",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/181.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "182/298",
+"set": "OGN",
+"no": "182",
+"code": "OGN-182/298",
+"name": "고철 더미",
+"nameEn": "Scrapheap",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/182.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "183/298",
+"set": "OGN",
+"no": "183",
+"code": "OGN-183/298",
+"name": "속임수 덱",
+"nameEn": "Stacked Deck",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/183.jpg",
+"pN": 800,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "184/298",
+"set": "OGN",
+"no": "184",
+"code": "OGN-184/298",
+"name": "사이렌호",
+"nameEn": "The Syren",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/184.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "185/298",
+"set": "OGN",
+"no": "185",
+"code": "OGN-185/298",
+"name": "행상인",
+"nameEn": "Traveling Merchant",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/185.jpg",
+"pN": 300,
+"pF": 5000,
+"src": "ogn"
+},
+{
+"id": "186/298",
+"set": "OGN",
+"no": "186",
+"code": "OGN-186/298",
+"name": "보물 창고",
+"nameEn": "Treasure Trove",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/186.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "187/298",
+"set": "OGN",
+"no": "187",
+"code": "OGN-187/298",
+"name": "회오리바람",
+"nameEn": "Whirlwind",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/187.jpg",
+"pN": 300,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "188/298",
+"set": "OGN",
+"no": "188",
+"code": "OGN-188/298",
+"name": "자운 문지기",
+"nameEn": "Zaunite Bouncer",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/188.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "189/298",
+"set": "OGN",
+"no": "189",
+"code": "OGN-189/298",
+"name": "케인 해방",
+"nameEn": "Kayn, Unleashed",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/189.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "190/298",
+"set": "OGN",
+"no": "190",
+"code": "OGN-190/298",
+"name": "코그모 부식",
+"nameEn": "Kog'Maw, Caustic",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/190.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "191/298",
+"set": "OGN",
+"no": "191",
+"code": "OGN-191/298",
+"name": "정신 나간 습격자",
+"nameEn": "Maddened Marauder",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/191.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "192/298",
+"set": "OGN",
+"no": "192",
+"code": "OGN-192/298",
+"name": "정신 분쇄자",
+"nameEn": "Mindsplitter",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/192.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "193/298",
+"set": "OGN",
+"no": "193",
+"code": "OGN-193/298",
+"name": "미스 포츈 해적단",
+"nameEn": "Miss Fortune, Buccaneer",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/193.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "193a/298",
+"set": "OGN",
+"no": "193a",
+"code": "OGN-193a/298",
+"name": "미스 포츈 해적단",
+"nameEn": "Miss Fortune, Buccaneer",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/193a.jpg",
+"pN": null,
+"pF": 5000,
+"src": "ogn"
+},
+{
+"id": "194/298",
+"set": "OGN",
+"no": "194",
+"code": "OGN-194/298",
+"name": "녹턴 공포",
+"nameEn": "Nocturne, Horrifying",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/194.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "195/298",
+"set": "OGN",
+"no": "195",
+"code": "OGN-195/298",
+"name": "파괴자 라사",
+"nameEn": "Rhasa the Sunderer",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/195.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "196/298",
+"set": "OGN",
+"no": "196",
+"code": "OGN-196/298",
+"name": "영혼탐식자",
+"nameEn": "Soulgorger",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/196.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "197/298",
+"set": "OGN",
+"no": "197",
+"code": "OGN-197/298",
+"name": "티모 정찰병",
+"nameEn": "Teemo, Scout",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/197.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "197a/298",
+"set": "OGN",
+"no": "197a",
+"code": "OGN-197a/298",
+"name": "티모 정찰병",
+"nameEn": "Teemo, Scout (Alternate Art)",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/197a.jpg",
+"pN": null,
+"pF": 6000,
+"src": "ogn"
+},
+{
+"id": "198/298",
+"set": "OGN",
+"no": "198",
+"code": "OGN-198/298",
+"name": "해로윙",
+"nameEn": "The Harrowing",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/198.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "199/298",
+"set": "OGN",
+"no": "199",
+"code": "OGN-199/298",
+"name": "파도전환자",
+"nameEn": "Tideturner",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/199.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "200/298",
+"set": "OGN",
+"no": "200",
+"code": "OGN-200/298",
+"name": "트위스티드 페이트 도박꾼",
+"nameEn": "Twisted Fate, Gambler",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/200.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "201/298",
+"set": "OGN",
+"no": "201",
+"code": "OGN-201/298",
+"name": "시간선 뒤집기",
+"nameEn": "Invert Timelines",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/201.jpg",
+"pN": null,
+"pF": 8000,
+"src": "ogn"
+},
+{
+"id": "202/298",
+"set": "OGN",
+"no": "202",
+"code": "OGN-202/298",
+"name": "징크스 반항아",
+"nameEn": "Jinx, Rebel",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/202.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "202a/298",
+"set": "OGN",
+"no": "202a",
+"code": "OGN-202a/298",
+"name": "징크스 반항아",
+"nameEn": "Jinx, Rebel",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/202a.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "203/298",
+"set": "OGN",
+"no": "203",
+"code": "OGN-203/298",
+"name": "지배",
+"nameEn": "Possession",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/203.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "204/298",
+"set": "OGN",
+"no": "204",
+"code": "OGN-204/298",
+"name": "불화의 문장",
+"nameEn": "Seal of Discord",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/204.jpg",
+"pN": null,
+"pF": 8000,
+"src": "ogn"
+},
+{
+"id": "205/298",
+"set": "OGN",
+"no": "205",
+"code": "OGN-205/298",
+"name": "야스오 바람을 타는 자",
+"nameEn": "Yasuo, Windrider",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/205.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "205a/298",
+"set": "OGN",
+"no": "205a",
+"code": "OGN-205a/298",
+"name": "야스오 바람을 타는 자",
+"nameEn": "Yasuo, Windrider",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/205a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "206/298",
+"set": "OGN",
+"no": "206",
+"code": "OGN-206/298",
+"name": "등에 등을 맞대고",
+"nameEn": "Back to Back",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/206.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "207/298",
+"set": "OGN",
+"no": "207",
+"code": "OGN-207/298",
+"name": "영광의 부름",
+"nameEn": "Call to Glory",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/207.jpg",
+"pN": 200,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "208/298",
+"set": "OGN",
+"no": "208",
+"code": "OGN-208/298",
+"name": "잔인한 후원자",
+"nameEn": "Cruel Patron",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/208.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "209/298",
+"set": "OGN",
+"no": "209",
+"code": "OGN-209/298",
+"name": "약자 도륙",
+"nameEn": "Cull the Weak",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/209.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "210/298",
+"set": "OGN",
+"no": "210",
+"code": "OGN-210/298",
+"name": "대담한 포로",
+"nameEn": "Daring Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/210.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "211/298",
+"set": "OGN",
+"no": "211",
+"code": "OGN-211/298",
+"name": "충직한 제작자",
+"nameEn": "Faithful Manufactor",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/211.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "212/298",
+"set": "OGN",
+"no": "212",
+"code": "OGN-212/298",
+"name": "미래의 대장간",
+"nameEn": "Forge of the Future",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/212.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "213/298",
+"set": "OGN",
+"no": "213",
+"code": "OGN-213/298",
+"name": "숨겨진 칼날",
+"nameEn": "Hidden Blade",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/213.jpg",
+"pN": 200,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "214/298",
+"set": "OGN",
+"no": "214",
+"code": "OGN-214/298",
+"name": "질서 룬",
+"nameEn": "Order Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/214.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "214a/298",
+"set": "OGN",
+"no": "214a",
+"code": "OGN-214a/298",
+"name": "질서 룬",
+"nameEn": "Order Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/214a.jpg",
+"pN": null,
+"pF": 9000,
+"src": "ogn"
+},
+{
+"id": "215/298",
+"set": "OGN",
+"no": "215",
+"code": "OGN-215/298",
+"name": "갑판장",
+"nameEn": "Petty Officer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/215.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "216/298",
+"set": "OGN",
+"no": "216",
+"code": "OGN-216/298",
+"name": "높이 나는 정찰병",
+"nameEn": "Soaring Scout",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/216.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "217/298",
+"set": "OGN",
+"no": "217",
+"code": "OGN-217/298",
+"name": "영광을 좇는 트리파르 병사",
+"nameEn": "Trifarian Gloryseeker",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/217.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "218/298",
+"set": "OGN",
+"no": "218",
+"code": "OGN-218/298",
+"name": "선봉대 대장",
+"nameEn": "Vanguard Captain",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/218.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "219/298",
+"set": "OGN",
+"no": "219",
+"code": "OGN-219/298",
+"name": "선봉대 병장",
+"nameEn": "Vanguard Sergeant",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/219.jpg",
+"pN": 200,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "220/298",
+"set": "OGN",
+"no": "220",
+"code": "OGN-220/298",
+"name": "안면 강타",
+"nameEn": "Facebreaker",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/220.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "221/298",
+"set": "OGN",
+"no": "221",
+"code": "OGN-221/298",
+"name": "제국의 법령",
+"nameEn": "Imperial Decree",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/221.jpg",
+"pN": 1000,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "222/298",
+"set": "OGN",
+"no": "222",
+"code": "OGN-222/298",
+"name": "녹서스 군악대",
+"nameEn": "Noxian Drummer",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/222.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "223/298",
+"set": "OGN",
+"no": "223",
+"code": "OGN-223/298",
+"name": "봉우리 수호자",
+"nameEn": "Peak Guardian",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/223.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "224/298",
+"set": "OGN",
+"no": "224",
+"code": "OGN-224/298",
+"name": "인양",
+"nameEn": "Salvage",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/224.jpg",
+"pN": 1500,
+"pF": 5000,
+"src": "ogn"
+},
+{
+"id": "225/298",
+"set": "OGN",
+"no": "225",
+"code": "OGN-225/298",
+"name": "솔라리 대장",
+"nameEn": "Solari Chief",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/225.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "226/298",
+"set": "OGN",
+"no": "226",
+"code": "OGN-226/298",
+"name": "유령 부인",
+"nameEn": "Spectral Matron",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/226.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "227/298",
+"set": "OGN",
+"no": "227",
+"code": "OGN-227/298",
+"name": "솔라리의 상징",
+"nameEn": "Symbol of the Solari",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/227.jpg",
+"pN": 300,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "228/298",
+"set": "OGN",
+"no": "228",
+"code": "OGN-228/298",
+"name": "선봉대 투구",
+"nameEn": "Vanguard Helm",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/228.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "229/298",
+"set": "OGN",
+"no": "229",
+"code": "OGN-229/298",
+"name": "복수",
+"nameEn": "Vengeance",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/229.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "230/298",
+"set": "OGN",
+"no": "230",
+"code": "OGN-230/298",
+"name": "알버스 페로스",
+"nameEn": "Albus Ferros",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/230.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "231/298",
+"set": "OGN",
+"no": "231",
+"code": "OGN-231/298",
+"name": "사령관 레드로스",
+"nameEn": "Commander Ledros",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/231.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "232/298",
+"set": "OGN",
+"no": "232",
+"code": "OGN-232/298",
+"name": "피오라 승리자",
+"nameEn": "Fiora, Victorious",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/232.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "233/298",
+"set": "OGN",
+"no": "233",
+"code": "OGN-233/298",
+"name": "웅장한 책략",
+"nameEn": "Grand Strategem",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/233.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "234/298",
+"set": "OGN",
+"no": "234",
+"code": "OGN-234/298",
+"name": "길들인 드래곤",
+"nameEn": "Harnessed Dragon",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/234.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "235/298",
+"set": "OGN",
+"no": "235",
+"code": "OGN-235/298",
+"name": "카르마 정신 집중",
+"nameEn": "Karma, Channeler",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/235.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "236/298",
+"set": "OGN",
+"no": "236",
+"code": "OGN-236/298",
+"name": "카서스 영원",
+"nameEn": "Karthus, Eternal",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/236.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "237/298",
+"set": "OGN",
+"no": "237",
+"code": "OGN-237/298",
+"name": "왕의 칙령",
+"nameEn": "King's Edict",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/237.jpg",
+"pN": null,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "238/298",
+"set": "OGN",
+"no": "238",
+"code": "OGN-238/298",
+"name": "레오나 결연",
+"nameEn": "Leona, Determined",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/238.jpg",
+"pN": null,
+"pF": 600,
+"src": "ogn"
+},
+{
+"id": "238a/298",
+"set": "OGN",
+"no": "238a",
+"code": "OGN-238a/298",
+"name": "레오나 결연",
+"nameEn": "Leona, Determined",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/238a.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "239/298",
+"set": "OGN",
+"no": "239",
+"code": "OGN-239/298",
+"name": "기계 복음",
+"nameEn": "Machine Evangel",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/239.jpg",
+"pN": null,
+"pF": 700,
+"src": "ogn"
+},
+{
+"id": "240/298",
+"set": "OGN",
+"no": "240",
+"code": "OGN-240/298",
+"name": "세트 두목",
+"nameEn": "Sett, Kingpin",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/240.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "240a/298",
+"set": "OGN",
+"no": "240a",
+"code": "OGN-240a/298",
+"name": "세트 두목",
+"nameEn": "Sett, Kingpin",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/240a.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "241/298",
+"set": "OGN",
+"no": "241",
+"code": "OGN-241/298",
+"name": "쉔 킨코우",
+"nameEn": "Shen, Kinkou",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/241.jpg",
+"pN": null,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "242/298",
+"set": "OGN",
+"no": "242",
+"code": "OGN-242/298",
+"name": "미끼 갈고리",
+"nameEn": "Baited Hook",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/242.jpg",
+"pN": null,
+"pF": 8000,
+"src": "ogn"
+},
+{
+"id": "243/298",
+"set": "OGN",
+"no": "243",
+"code": "OGN-243/298",
+"name": "다리우스 처형자",
+"nameEn": "Darius, Executioner",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/243.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "243a/298",
+"set": "OGN",
+"no": "243a",
+"code": "OGN-243a/298",
+"name": "다리우스 처형자",
+"nameEn": "Darius, Executioner",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/243a.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "244/298",
+"set": "OGN",
+"no": "244",
+"code": "OGN-244/298",
+"name": "신성한 심판",
+"nameEn": "Divine Judgment",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/244.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "245/298",
+"set": "OGN",
+"no": "245",
+"code": "OGN-245/298",
+"name": "단합의 문장",
+"nameEn": "Seal of Unity",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/245.jpg",
+"pN": null,
+"pF": 7500,
+"src": "ogn"
+},
+{
+"id": "246/298",
+"set": "OGN",
+"no": "246",
+"code": "OGN-246/298",
+"name": "빅토르 지도자",
+"nameEn": "Viktor, Leader",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/246.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "246a/298",
+"set": "OGN",
+"no": "246a",
+"code": "OGN-246a/298",
+"name": "빅토르 지도자",
+"nameEn": "Viktor, Leader",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/246a.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "247/298",
+"set": "OGN",
+"no": "247",
+"code": "OGN-247/298",
+"name": "카이사 공허의 딸",
+"nameEn": "Kai'Sa, Daughter of the Void",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/c/247.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "248/298",
+"set": "OGN",
+"no": "248",
+"code": "OGN-248/298",
+"name": "이케시아 폭우",
+"nameEn": "Icathian Rain",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/c/248.jpg",
+"pN": null,
+"pF": 7000,
+"src": "ogn"
+},
+{
+"id": "249/298",
+"set": "OGN",
+"no": "249",
+"code": "OGN-249/298",
+"name": "볼리베어 무자비한 폭풍",
+"nameEn": "Volibear, Relentless Storm",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/c/249.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "250/298",
+"set": "OGN",
+"no": "250",
+"code": "OGN-250/298",
+"name": "폭풍을 부르는 자",
+"nameEn": "Stormbringer",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/c/250.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "251/298",
+"set": "OGN",
+"no": "251",
+"code": "OGN-251/298",
+"name": "징크스 난폭한 말괄량이",
+"nameEn": "Jinx, Loose Cannon",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/251.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "252/298",
+"set": "OGN",
+"no": "252",
+"code": "OGN-252/298",
+"name": "초강력 초토화 로켓!",
+"nameEn": "Super Mega Death Rocket!",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/252.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "253/298",
+"set": "OGN",
+"no": "253",
+"code": "OGN-253/298",
+"name": "다리우스 녹서스의 실력자",
+"nameEn": "Darius, Hand of Noxus",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/c/253.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "254/298",
+"set": "OGN",
+"no": "254",
+"code": "OGN-254/298",
+"name": "녹서스의 단두대",
+"nameEn": "Noxian Guillotine",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/c/254.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "255/298",
+"set": "OGN",
+"no": "255",
+"code": "OGN-255/298",
+"name": "아리 구미호",
+"nameEn": "Ahri, Nine-Tailed Fox",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/c/255.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "256/298",
+"set": "OGN",
+"no": "256",
+"code": "OGN-256/298",
+"name": "여우불",
+"nameEn": "Fox-Fire",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/c/256.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "257/298",
+"set": "OGN",
+"no": "257",
+"code": "OGN-257/298",
+"name": "리 신 눈먼 수도승",
+"nameEn": "Lee Sin, Blind Monk",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/c/257.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "258/298",
+"set": "OGN",
+"no": "258",
+"code": "OGN-258/298",
+"name": "용의 분노",
+"nameEn": "Dragon's Rage",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/c/258.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "259/298",
+"set": "OGN",
+"no": "259",
+"code": "OGN-259/298",
+"name": "야스오 용서받지 못한 자",
+"nameEn": "Yasuo, Unforgiven",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/259.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "260/298",
+"set": "OGN",
+"no": "260",
+"code": "OGN-260/298",
+"name": "최후의 숨결",
+"nameEn": "Last Breath",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/260.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "261/298",
+"set": "OGN",
+"no": "261",
+"code": "OGN-261/298",
+"name": "레오나 여명의 빛",
+"nameEn": "Leona, Radiant Dawn",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/c/261.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "262/298",
+"set": "OGN",
+"no": "262",
+"code": "OGN-262/298",
+"name": "천공의 검",
+"nameEn": "Zenith Blade",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/c/262.jpg",
+"pN": null,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "263/298",
+"set": "OGN",
+"no": "263",
+"code": "OGN-263/298",
+"name": "티모 날쌘 정찰병",
+"nameEn": "Teemo, Swift Scout",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/263.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "264/298",
+"set": "OGN",
+"no": "264",
+"code": "OGN-264/298",
+"name": "유격 전투",
+"nameEn": "Guerilla Warfare",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/264.jpg",
+"pN": null,
+"pF": 2500,
+"src": "ogn"
+},
+{
+"id": "265/298",
+"set": "OGN",
+"no": "265",
+"code": "OGN-265/298",
+"name": "빅토르 아케인의 전령관",
+"nameEn": "Viktor, Herald of the Arcane",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/c/265.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "266/298",
+"set": "OGN",
+"no": "266",
+"code": "OGN-266/298",
+"name": "힘의 흡수",
+"nameEn": "Siphon Power",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/c/266.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "267/298",
+"set": "OGN",
+"no": "267",
+"code": "OGN-267/298",
+"name": "미스 포츈 현상금 사냥꾼",
+"nameEn": "Miss Fortune, Bounty Hunter",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/267.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "268/298",
+"set": "OGN",
+"no": "268",
+"code": "OGN-268/298",
+"name": "쌍권총 난사",
+"nameEn": "Bullet Time",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/268.jpg",
+"pN": null,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "269/298",
+"set": "OGN",
+"no": "269",
+"code": "OGN-269/298",
+"name": "세트 우두머리",
+"nameEn": "Sett, The Boss",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/c/269.jpg",
+"pN": null,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "270/298",
+"set": "OGN",
+"no": "270",
+"code": "OGN-270/298",
+"name": "대미 장식",
+"nameEn": "Showstopper",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/c/270.jpg",
+"pN": null,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "271/298",
+"set": "OGN",
+"no": "271",
+"code": "OGN-271/298",
+"name": "신병 (데마시아)",
+"nameEn": "Recruit (271) // Buff",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/271.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "272/298",
+"set": "OGN",
+"no": "272",
+"code": "OGN-272/298",
+"name": "신병 (녹서스)",
+"nameEn": "Recruit (272) // Buff",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/272.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "273/298",
+"set": "OGN",
+"no": "273",
+"code": "OGN-273/298",
+"name": "신병 (자운)",
+"nameEn": "Recruit (273) // Buff",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/273.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "274/298",
+"set": "OGN",
+"no": "274",
+"code": "OGN-274/298",
+"name": "정령",
+"nameEn": "Sprite (274) // Buff",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/274.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "275/298",
+"set": "OGN",
+"no": "275",
+"code": "OGN-275/298",
+"name": "단합의 제단",
+"nameEn": "Altar to Unity",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/275.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "276/298",
+"set": "OGN",
+"no": "276",
+"code": "OGN-276/298",
+"name": "수행자의 오르막",
+"nameEn": "Aspirant's Climb",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/276.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "277/298",
+"set": "OGN",
+"no": "277",
+"code": "OGN-277/298",
+"name": "뒷골목 술집",
+"nameEn": "Back-Alley Bar",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/277.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "278/298",
+"set": "OGN",
+"no": "278",
+"code": "OGN-278/298",
+"name": "벤들 나무",
+"nameEn": "Bandle Tree",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/278.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "279/298",
+"set": "OGN",
+"no": "279",
+"code": "OGN-279/298",
+"name": "요새화 진형",
+"nameEn": "Fortified Position",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/279.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "280/298",
+"set": "OGN",
+"no": "280",
+"code": "OGN-280/298",
+"name": "신의 버드나무 숲",
+"nameEn": "Grove of the God-Willow",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/280.jpg",
+"pN": 300,
+"pF": 3000,
+"src": "ogn"
+},
+{
+"id": "281/298",
+"set": "OGN",
+"no": "281",
+"code": "OGN-281/298",
+"name": "신성한 무덤",
+"nameEn": "Hallowed Tomb",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/281.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "282/298",
+"set": "OGN",
+"no": "282",
+"code": "OGN-282/298",
+"name": "히라나 수도원",
+"nameEn": "Monastery of Hirana",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/282.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "283/298",
+"set": "OGN",
+"no": "283",
+"code": "OGN-283/298",
+"name": "나보리 투기장",
+"nameEn": "Navori Fighting Pit",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/283.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "284/298",
+"set": "OGN",
+"no": "284",
+"code": "OGN-284/298",
+"name": "힘의 오벨리스크",
+"nameEn": "Obelisk of Power",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/284.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "285/298",
+"set": "OGN",
+"no": "285",
+"code": "OGN-285/298",
+"name": "약탈자의 노",
+"nameEn": "Reaver's Row",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/285.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "286/298",
+"set": "OGN",
+"no": "286",
+"code": "OGN-286/298",
+"name": "검투사 투기장",
+"nameEn": "Reckoner's Arena",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/286.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "287/298",
+"set": "OGN",
+"no": "287",
+"code": "OGN-287/298",
+"name": "폭풍의 인장",
+"nameEn": "Sigil of the Storm",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/287.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "288/298",
+"set": "OGN",
+"no": "288",
+"code": "OGN-288/298",
+"name": "별 봉우리",
+"nameEn": "Startipped Peak",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/288.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "289/298",
+"set": "OGN",
+"no": "289",
+"code": "OGN-289/298",
+"name": "타곤의 봉우리",
+"nameEn": "Targon's Peak",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/289.jpg",
+"pN": 300,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "290/298",
+"set": "OGN",
+"no": "290",
+"code": "OGN-290/298",
+"name": "투기장의 최고봉",
+"nameEn": "The Arena's Greatest",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/290.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "291/298",
+"set": "OGN",
+"no": "291",
+"code": "OGN-291/298",
+"name": "촛불 성소",
+"nameEn": "The Candlelit Sanctum",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/291.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "292/298",
+"set": "OGN",
+"no": "292",
+"code": "OGN-292/298",
+"name": "꿈꾸는 나무",
+"nameEn": "The Dreaming Tree",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/292.jpg",
+"pN": 200,
+"pF": 500,
+"src": "ogn"
+},
+{
+"id": "293/298",
+"set": "OGN",
+"no": "293",
+"code": "OGN-293/298",
+"name": "대광장",
+"nameEn": "The Grand Plaza",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/293.jpg",
+"pN": 300,
+"pF": 1000,
+"src": "ogn"
+},
+{
+"id": "294/298",
+"set": "OGN",
+"no": "294",
+"code": "OGN-294/298",
+"name": "트리파르 주둔지",
+"nameEn": "Trifarian War Camp",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/294.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "295/298",
+"set": "OGN",
+"no": "295",
+"code": "OGN-295/298",
+"name": "썩은 아귀 둥지",
+"nameEn": "Vilemaw's Lair",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/295.jpg",
+"pN": 300,
+"pF": 4000,
+"src": "ogn"
+},
+{
+"id": "296/298",
+"set": "OGN",
+"no": "296",
+"code": "OGN-296/298",
+"name": "공허의 문",
+"nameEn": "Void Gate",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/296.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "297/298",
+"set": "OGN",
+"no": "297",
+"code": "OGN-297/298",
+"name": "바람이 부는 언덕",
+"nameEn": "Windswept Hillock",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/297.jpg",
+"pN": 300,
+"pF": 1500,
+"src": "ogn"
+},
+{
+"id": "298/298",
+"set": "OGN",
+"no": "298",
+"code": "OGN-298/298",
+"name": "자운 땅굴",
+"nameEn": "Zaun Warrens",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/c/298.jpg",
+"pN": 300,
+"pF": 2000,
+"src": "ogn"
+},
+{
+"id": "299/298",
+"set": "OGN",
+"no": "299",
+"code": "OGN-299/298",
+"name": "카이사 공허의 딸 (오버넘버)",
+"nameEn": "Kai'Sa, Daughter of the Void (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/c/299.jpg",
+"pN": null,
+"pF": 65000,
+"src": "ogn"
+},
+{
+"id": "299*/298",
+"set": "OGN",
+"no": "299*",
+"code": "OGN-299*/298",
+"name": "카이사 공허의 딸 (시그니처)",
+"nameEn": "Kai'Sa, Daughter of the Void (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/c/299s.jpg",
+"pN": null,
+"pF": 550000,
+"src": "ogn"
+},
+{
+"id": "300/298",
+"set": "OGN",
+"no": "300",
+"code": "OGN-300/298",
+"name": "볼리베어 무자비한 폭풍 (오버넘버)",
+"nameEn": "Volibear, Relentless Storm (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/c/300.jpg",
+"pN": null,
+"pF": 30000,
+"src": "ogn"
+},
+{
+"id": "300*/298",
+"set": "OGN",
+"no": "300*",
+"code": "OGN-300*/298",
+"name": "볼리베어 무자비한 폭풍 (시그니처)",
+"nameEn": "Volibear, Relentless Storm (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/c/300s.jpg",
+"pN": null,
+"pF": 200000,
+"src": "ogn"
+},
+{
+"id": "301/298",
+"set": "OGN",
+"no": "301",
+"code": "OGN-301/298",
+"name": "징크스 난폭한 말괄량이 (오버넘버)",
+"nameEn": "Jinx, Loose Cannon (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/301.jpg",
+"pN": null,
+"pF": 30000,
+"src": "ogn"
+},
+{
+"id": "301*/298",
+"set": "OGN",
+"no": "301*",
+"code": "OGN-301*/298",
+"name": "징크스 난폭한 말괄량이 (시그니처)",
+"nameEn": "Jinx, Loose Cannon (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/301s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "302/298",
+"set": "OGN",
+"no": "302",
+"code": "OGN-302/298",
+"name": "다리우스 녹서스의 실력자 (오버넘버)",
+"nameEn": "Darius, Hand of Noxus (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/c/302.jpg",
+"pN": null,
+"pF": 20000,
+"src": "ogn"
+},
+{
+"id": "302*/298",
+"set": "OGN",
+"no": "302*",
+"code": "OGN-302*/298",
+"name": "다리우스 녹서스의 실력자 (시그니처)",
+"nameEn": "Darius, Hand of Noxus (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/c/302s.jpg",
+"pN": null,
+"pF": 200000,
+"src": "ogn"
+},
+{
+"id": "303/298",
+"set": "OGN",
+"no": "303",
+"code": "OGN-303/298",
+"name": "아리 구미호 (오버넘버)",
+"nameEn": "Ahri, Nine-Tailed Fox (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/c/303.jpg",
+"pN": null,
+"pF": 80000,
+"src": "ogn"
+},
+{
+"id": "303a/298",
+"set": "OGN",
+"no": "303a",
+"code": "OGN-303a/298",
+"name": "아리 구미호 (한복 오버넘버)",
+"nameEn": "Ahri, Nine-Tailed Fox (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "",
+"domain": [],
+"img": "https://cardham.app/img/c/303a-4.jpg",
+"pN": null,
+"pF": 1200000,
+"src": "ogn"
+},
+{
+"id": "303as/298",
+"set": "OGN",
+"no": "303as",
+"code": "OGN-303as/298",
+"name": "아리 구미호 (한복 시그니처)",
+"nameEn": "Ahri, Nine-Tailed Fox (Signature)",
+"rarity": "쇼케이스",
+"type": "",
+"domain": [],
+"img": "https://cardham.app/img/c/303as-3.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "303*/298",
+"set": "OGN",
+"no": "303*",
+"code": "OGN-303*/298",
+"name": "아리 구미호 (시그니처)",
+"nameEn": "Ahri, Nine-Tailed Fox (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/c/303s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "304/298",
+"set": "OGN",
+"no": "304",
+"code": "OGN-304/298",
+"name": "리 신 눈먼 수도승 (오버넘버)",
+"nameEn": "Lee Sin, Blind Monk (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/c/304.jpg",
+"pN": null,
+"pF": 30000,
+"src": "ogn"
+},
+{
+"id": "304*/298",
+"set": "OGN",
+"no": "304*",
+"code": "OGN-304*/298",
+"name": "리 신 눈먼 수도승 (시그니처)",
+"nameEn": "Lee Sin, Blind Monk (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/c/304s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "305/298",
+"set": "OGN",
+"no": "305",
+"code": "OGN-305/298",
+"name": "야스오 용서받지 못한 자 (오버넘버)",
+"nameEn": "Yasuo, Unforgiven (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/305.jpg",
+"pN": null,
+"pF": 25000,
+"src": "ogn"
+},
+{
+"id": "305*/298",
+"set": "OGN",
+"no": "305*",
+"code": "OGN-305*/298",
+"name": "야스오 용서받지 못한 자 (시그니처)",
+"nameEn": "Yasuo, Unforgiven (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/305s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "306/298",
+"set": "OGN",
+"no": "306",
+"code": "OGN-306/298",
+"name": "레오나 여명의 빛 (오버넘버)",
+"nameEn": "Leona, Radiant Dawn (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/c/306.jpg",
+"pN": null,
+"pF": 25000,
+"src": "ogn"
+},
+{
+"id": "306*/298",
+"set": "OGN",
+"no": "306*",
+"code": "OGN-306*/298",
+"name": "레오나 여명의 빛 (시그니처)",
+"nameEn": "Leona, Radiant Dawn (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/c/306s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "307/298",
+"set": "OGN",
+"no": "307",
+"code": "OGN-307/298",
+"name": "티모 날쌘 정찰병 (오버넘버)",
+"nameEn": "Teemo, Swift Scout (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/307.jpg",
+"pN": null,
+"pF": 35000,
+"src": "ogn"
+},
+{
+"id": "307*/298",
+"set": "OGN",
+"no": "307*",
+"code": "OGN-307*/298",
+"name": "티모 날쌘 정찰병 (시그니처)",
+"nameEn": "Teemo, Swift Scout (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/307s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "308/298",
+"set": "OGN",
+"no": "308",
+"code": "OGN-308/298",
+"name": "빅토르 아케인의 전령관 (오버넘버)",
+"nameEn": "Viktor, Herald of the Arcane (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/c/308.jpg",
+"pN": null,
+"pF": 35000,
+"src": "ogn"
+},
+{
+"id": "308*/298",
+"set": "OGN",
+"no": "308*",
+"code": "OGN-308*/298",
+"name": "빅토르 아케인의 전령관 (시그니처)",
+"nameEn": "Viktor, Herald of the Arcane (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/c/308s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "309/298",
+"set": "OGN",
+"no": "309",
+"code": "OGN-309/298",
+"name": "미스 포츈 현상금 사냥꾼 (오버넘버)",
+"nameEn": "Miss Fortune, Bounty Hunter (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/309.jpg",
+"pN": null,
+"pF": 35000,
+"src": "ogn"
+},
+{
+"id": "309*/298",
+"set": "OGN",
+"no": "309*",
+"code": "OGN-309*/298",
+"name": "미스 포츈 현상금 사냥꾼 (시그니처)",
+"nameEn": "Miss Fortune, Bounty Hunter (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/309s.jpg",
+"pN": null,
+"pF": 350000,
+"src": "ogn"
+},
+{
+"id": "310/298",
+"set": "OGN",
+"no": "310",
+"code": "OGN-310/298",
+"name": "세트 우두머리 (오버넘버)",
+"nameEn": "Sett, The Boss (Overnumbered)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/c/310.jpg",
+"pN": null,
+"pF": 32000,
+"src": "ogn"
+},
+{
+"id": "310*/298",
+"set": "OGN",
+"no": "310*",
+"code": "OGN-310*/298",
+"name": "세트 우두머리 (시그니처)",
+"nameEn": "Sett, The Boss (Signature)",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/c/310s.jpg",
+"pN": null,
+"pF": null,
+"src": "ogn"
+},
+{
+"id": "SFD-001",
+"set": "SFD",
+"no": "001",
+"code": "SFD-001/221",
+"name": "역경을 뚫고",
+"nameEn": "Against the Odds",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/001.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-002",
+"set": "SFD",
+"no": "002",
+"code": "SFD-002/221",
+"name": "무장한 습격자",
+"nameEn": "Armed Assailant",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/002.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-003",
+"set": "SFD",
+"no": "003",
+"code": "SFD-003/221",
+"name": "광기의 피",
+"nameEn": "Blood Rush",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/003.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-004",
+"set": "SFD",
+"no": "004",
+"code": "SFD-004/221",
+"name": "매복 덫",
+"nameEn": "Bushwhack",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/004.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-005",
+"set": "SFD",
+"no": "005",
+"code": "SFD-005/221",
+"name": "폭파",
+"nameEn": "Detonate",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/005.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-006",
+"set": "SFD",
+"no": "006",
+"code": "SFD-006/221",
+"name": "적극적인 용사냥개",
+"nameEn": "Eager Drakehound",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/006.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-007",
+"set": "SFD",
+"no": "007",
+"code": "SFD-007/221",
+"name": "보석 교란기",
+"nameEn": "Gem Jammer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/007.jpg?v=1208",
+"pN": 300,
+"pF": 1200,
+"src": "sfd"
+},
+{
+"id": "SFD-008",
+"set": "SFD",
+"no": "008",
+"code": "SFD-008/221",
+"name": "선임 감시자",
+"nameEn": "Sentinel Adept",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/008.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-009",
+"set": "SFD",
+"no": "009",
+"code": "SFD-009/221",
+"name": "톱날 단검",
+"nameEn": "Serrated Dirk",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/009.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-010",
+"set": "SFD",
+"no": "010",
+"code": "SFD-010/221",
+"name": "공허 정찰병",
+"nameEn": "Void Drone",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/010.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-011",
+"set": "SFD",
+"no": "011",
+"code": "SFD-011/221",
+"name": "절묘한 조준",
+"nameEn": "Angle Shot",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/011.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-012",
+"set": "SFD",
+"no": "012",
+"code": "SFD-012/221",
+"name": "공성퇴",
+"nameEn": "Battering Ram",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/012.jpg?v=1208",
+"pN": 300,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-013",
+"set": "SFD",
+"no": "013",
+"code": "SFD-013/221",
+"name": "폭파단 견습생",
+"nameEn": "Blast Corps Cadet",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/013.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-014",
+"set": "SFD",
+"no": "014",
+"code": "SFD-014/221",
+"name": "미노타우로스 검투사",
+"nameEn": "Minotaur Reckoner",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/014.jpg?v=1208",
+"pN": 300,
+"pF": 1400,
+"src": "sfd"
+},
+{
+"id": "SFD-015",
+"set": "SFD",
+"no": "015",
+"code": "SFD-015/221",
+"name": "걸터앉은 암흑룡",
+"nameEn": "Perched Grimwyrm",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/015.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-016",
+"set": "SFD",
+"no": "016",
+"code": "SFD-016/221",
+"name": "곡궁",
+"nameEn": "Recurve Bow",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/016.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-017",
+"set": "SFD",
+"no": "017",
+"code": "SFD-017/221",
+"name": "갑작스러운 폭풍",
+"nameEn": "Sudden Storm",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/017.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-018",
+"set": "SFD",
+"no": "018",
+"code": "SFD-018/221",
+"name": "새끼 공허충",
+"nameEn": "Void Hatchling",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/018.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-019",
+"set": "SFD",
+"no": "019",
+"code": "SFD-019/221",
+"name": "조립 장치",
+"nameEn": "Assembly Rig",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/019.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-020",
+"set": "SFD",
+"no": "020",
+"code": "SFD-020/221",
+"name": "드레이븐 토벌자",
+"nameEn": "Draven",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/020.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-020a",
+"set": "SFD",
+"no": "020a",
+"code": "SFD-020a/221",
+"name": "드레이븐 토벌자",
+"nameEn": "Draven",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/020a.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-021",
+"set": "SFD",
+"no": "021",
+"code": "SFD-021/221",
+"name": "강철의 선도자",
+"nameEn": "Ferrous Forerunner",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/021.jpg?v=1208",
+"pN": null,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-022",
+"set": "SFD",
+"no": "022",
+"code": "SFD-022/221",
+"name": "롱소드",
+"nameEn": "Long Sword",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/022.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-023",
+"set": "SFD",
+"no": "023",
+"code": "SFD-023/221",
+"name": "꿰뚫는 빛",
+"nameEn": "Piercing Light",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/023.jpg?v=1208",
+"pN": null,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-024",
+"set": "SFD",
+"no": "024",
+"code": "SFD-024/221",
+"name": "렐 자성",
+"nameEn": "Rell",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/024.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-025",
+"set": "SFD",
+"no": "025",
+"code": "SFD-025/221",
+"name": "렝가 습격",
+"nameEn": "Rengar",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/025.jpg?v=1208",
+"pN": null,
+"pF": 1200,
+"src": "sfd"
+},
+{
+"id": "SFD-026",
+"set": "SFD",
+"no": "026",
+"code": "SFD-026/221",
+"name": "럼블 다혈질",
+"nameEn": "Rumble",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/026.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-026a",
+"set": "SFD",
+"no": "026a",
+"code": "SFD-026a/221",
+"name": "럼블 다혈질",
+"nameEn": "Rumble",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/026a.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-027",
+"set": "SFD",
+"no": "027",
+"code": "SFD-027/221",
+"name": "모래 언덕 파괴자",
+"nameEn": "Dunebreaker",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/027.jpg?v=1208",
+"pN": null,
+"pF": 2300,
+"src": "sfd"
+},
+{
+"id": "SFD-028",
+"set": "SFD",
+"no": "028",
+"code": "SFD-028/221",
+"name": "루시안 총잡이",
+"nameEn": "Lucian",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/028.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-028a",
+"set": "SFD",
+"no": "028a",
+"code": "SFD-028a/221",
+"name": "루시안 총잡이",
+"nameEn": "Lucian",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/028a.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-029",
+"set": "SFD",
+"no": "029",
+"code": "SFD-029/221",
+"name": "렉사이 침투자",
+"nameEn": "Rek'Sai",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/029.jpg?v=1208",
+"pN": null,
+"pF": 7000,
+"src": "sfd"
+},
+{
+"id": "SFD-029a",
+"set": "SFD",
+"no": "029a",
+"code": "SFD-029a/221",
+"name": "렉사이 침투자",
+"nameEn": "Rek'Sai",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/029a.jpg?v=1208",
+"pN": null,
+"pF": 8000,
+"src": "sfd"
+},
+{
+"id": "SFD-030",
+"set": "SFD",
+"no": "030",
+"code": "SFD-030/221",
+"name": "아레이온의 강하",
+"nameEn": "Skyfall of Areion",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/030.jpg?v=1208",
+"pN": null,
+"pF": 5000,
+"src": "sfd"
+},
+{
+"id": "SFD-031",
+"set": "SFD",
+"no": "031",
+"code": "SFD-031/221",
+"name": "사막의 부름",
+"nameEn": "Desert's Call",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/031.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-032",
+"set": "SFD",
+"no": "032",
+"code": "SFD-032/221",
+"name": "무장 해제 갈퀴",
+"nameEn": "Disarming Rake",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/032.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-033",
+"set": "SFD",
+"no": "033",
+"code": "SFD-033/221",
+"name": "도란의 방패",
+"nameEn": "Doran's Shield",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/033.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-034",
+"set": "SFD",
+"no": "034",
+"code": "SFD-034/221",
+"name": "야생의 힘",
+"nameEn": "Feral Strength",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/034.jpg?v=1208",
+"pN": 300,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-035",
+"set": "SFD",
+"no": "035",
+"code": "SFD-035/221",
+"name": "통로의 수호자",
+"nameEn": "Guardian of the Passage",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/035.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-036",
+"set": "SFD",
+"no": "036",
+"code": "SFD-036/221",
+"name": "외로운 포로",
+"nameEn": "Lonely Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/036.jpg?v=1208",
+"pN": 300,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-037",
+"set": "SFD",
+"no": "037",
+"code": "SFD-037/221",
+"name": "나보리 정찰병",
+"nameEn": "Navori Scout",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/037.jpg?v=1208",
+"pN": 300,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-038",
+"set": "SFD",
+"no": "038",
+"code": "SFD-038/221",
+"name": "리본 무용수",
+"nameEn": "Ribbon Dancer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/038.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-039",
+"set": "SFD",
+"no": "039",
+"code": "SFD-039/221",
+"name": "왕실 수행원",
+"nameEn": "Royal Entourage",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/039.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-040",
+"set": "SFD",
+"no": "040",
+"code": "SFD-040/221",
+"name": "퍽!",
+"nameEn": "Thwonk!",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/040.jpg?v=1208",
+"pN": 300,
+"pF": 1400,
+"src": "sfd"
+},
+{
+"id": "SFD-041",
+"set": "SFD",
+"no": "041",
+"code": "SFD-041/221",
+"name": "수습 대장장이",
+"nameEn": "Apprentice Smith",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/041.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-042",
+"set": "SFD",
+"no": "042",
+"code": "SFD-042/221",
+"name": "야수화",
+"nameEn": "Brutalizer",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/042.jpg?v=1208",
+"pN": 1200,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-043",
+"set": "SFD",
+"no": "043",
+"code": "SFD-043/221",
+"name": "황제의 진영",
+"nameEn": "Emperor's Divide",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/043.jpg?v=1208",
+"pN": 500,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-044",
+"set": "SFD",
+"no": "044",
+"code": "SFD-044/221",
+"name": "군단 병참장교",
+"nameEn": "Legion Quartermaster",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/044.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-045",
+"set": "SFD",
+"no": "045",
+"code": "SFD-045/221",
+"name": "어림없다",
+"nameEn": "Not So Fast",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/045.jpg?v=1208",
+"pN": 1000,
+"pF": 3600,
+"src": "sfd"
+},
+{
+"id": "SFD-046",
+"set": "SFD",
+"no": "046",
+"code": "SFD-046/221",
+"name": "포로 간식",
+"nameEn": "Poro Snax",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/046.jpg?v=1208",
+"pN": 300,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-047",
+"set": "SFD",
+"no": "047",
+"code": "SFD-047/221",
+"name": "유인원 선조",
+"nameEn": "Simian Ancestor",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/047.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-048",
+"set": "SFD",
+"no": "048",
+"code": "SFD-048/221",
+"name": "스텔라콘치기",
+"nameEn": "Stellacorn Herder",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/048.jpg?v=1208",
+"pN": 1000,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-049",
+"set": "SFD",
+"no": "049",
+"code": "SFD-049/221",
+"name": "아펠리오스 고귀",
+"nameEn": "Aphelios",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/049.jpg?v=1208",
+"pN": null,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-050",
+"set": "SFD",
+"no": "050",
+"code": "SFD-050/221",
+"name": "아지르 초월체",
+"nameEn": "Azir",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/050.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-050a",
+"set": "SFD",
+"no": "050a",
+"code": "SFD-050a/221",
+"name": "아지르 초월체",
+"nameEn": "Azir",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/050a.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-051",
+"set": "SFD",
+"no": "051",
+"code": "SFD-051/221",
+"name": "수호 천사",
+"nameEn": "Guardian Angel",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/051.jpg?v=1208",
+"pN": null,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-052",
+"set": "SFD",
+"no": "052",
+"code": "SFD-052/221",
+"name": "검은 얼음의 심장",
+"nameEn": "Heart of Dark Ice",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/052.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-053",
+"set": "SFD",
+"no": "053",
+"code": "SFD-053/221",
+"name": "잔나 구원자",
+"nameEn": "Janna",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/053.jpg?v=1208",
+"pN": null,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-054",
+"set": "SFD",
+"no": "054",
+"code": "SFD-054/221",
+"name": "잭스 추종 불허",
+"nameEn": "Jax",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/054.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-054a",
+"set": "SFD",
+"no": "054a",
+"code": "SFD-054a/221",
+"name": "잭스 추종 불허",
+"nameEn": "Jax",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/054a.jpg?v=1208",
+"pN": null,
+"pF": 2600,
+"src": "sfd"
+},
+{
+"id": "SFD-055",
+"set": "SFD",
+"no": "055",
+"code": "SFD-055/221",
+"name": "쓸데없이 큰 요들",
+"nameEn": "Needlessly Large Yordle",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/055.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-056",
+"set": "SFD",
+"no": "056",
+"code": "SFD-056/221",
+"name": "스테락의 도전",
+"nameEn": "Sterak's Gage",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/056.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-057",
+"set": "SFD",
+"no": "057",
+"code": "SFD-057/221",
+"name": "이렐리아 열성",
+"nameEn": "Irelia",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/057.jpg?v=1208",
+"pN": null,
+"pF": 25000,
+"src": "sfd"
+},
+{
+"id": "SFD-057a",
+"set": "SFD",
+"no": "057a",
+"code": "SFD-057a/221",
+"name": "이렐리아 열성",
+"nameEn": "Irelia",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/057a.jpg?v=1208",
+"pN": null,
+"pF": 30000,
+"src": "sfd"
+},
+{
+"id": "SFD-058",
+"set": "SFD",
+"no": "058",
+"code": "SFD-058/221",
+"name": "오른 대장장이",
+"nameEn": "Ornn",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/058.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-058a",
+"set": "SFD",
+"no": "058a",
+"code": "SFD-058a/221",
+"name": "오른 대장장이",
+"nameEn": "Ornn",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/058a.jpg?v=1208",
+"pN": null,
+"pF": 3500,
+"src": "sfd"
+},
+{
+"id": "SFD-059",
+"set": "SFD",
+"no": "059",
+"code": "SFD-059/221",
+"name": "스벨손구르",
+"nameEn": "Svellsongur",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/059.jpg?v=1208",
+"pN": null,
+"pF": 9000,
+"src": "sfd"
+},
+{
+"id": "SFD-060",
+"set": "SFD",
+"no": "060",
+"code": "SFD-060/221",
+"name": "티아나 크라운가드",
+"nameEn": "Tianna Crownguard",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/060.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-061",
+"set": "SFD",
+"no": "061",
+"code": "SFD-061/221",
+"name": "야심 찬 기술자",
+"nameEn": "Aspiring Engineer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/061.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-062",
+"set": "SFD",
+"no": "062",
+"code": "SFD-062/221",
+"name": "방울 로봇",
+"nameEn": "Bubble Bot",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/062.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-063",
+"set": "SFD",
+"no": "063",
+"code": "SFD-063/221",
+"name": "화학공학 통",
+"nameEn": "Chemtech Cask",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/063.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-064",
+"set": "SFD",
+"no": "064",
+"code": "SFD-064/221",
+"name": "천 갑옷",
+"nameEn": "Cloth Armor",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/064.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-065",
+"set": "SFD",
+"no": "065",
+"code": "SFD-065/221",
+"name": "예측기",
+"nameEn": "Forecaster",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/065.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-066",
+"set": "SFD",
+"no": "066",
+"code": "SFD-066/221",
+"name": "차가운 손길",
+"nameEn": "Frigid Touch",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/066.jpg?v=1208",
+"pN": 300,
+"pF": 1100,
+"src": "sfd"
+},
+{
+"id": "SFD-067",
+"set": "SFD",
+"no": "067",
+"code": "SFD-067/221",
+"name": "새끼 서리털가죽",
+"nameEn": "Frostcoat Cub",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/067.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-068",
+"set": "SFD",
+"no": "068",
+"code": "SFD-068/221",
+"name": "기계광",
+"nameEn": "Gearhead",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/068.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-069",
+"set": "SFD",
+"no": "069",
+"code": "SFD-069/221",
+"name": "약탈자 포로",
+"nameEn": "Plundering Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/069.jpg?v=1208",
+"pN": 500,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-070",
+"set": "SFD",
+"no": "070",
+"code": "SFD-070/221",
+"name": "고통의 대가",
+"nameEn": "Wages of Pain",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/070.jpg?v=1208",
+"pN": 500,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-071",
+"set": "SFD",
+"no": "071",
+"code": "SFD-071/221",
+"name": "폭주 메크",
+"nameEn": "Breakneck Mech",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/071.jpg?v=1208",
+"pN": 300,
+"pF": 1300,
+"src": "sfd"
+},
+{
+"id": "SFD-072",
+"set": "SFD",
+"no": "072",
+"code": "SFD-072/221",
+"name": "드롭보더",
+"nameEn": "Dropboarder",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/072.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-073",
+"set": "SFD",
+"no": "073",
+"code": "SFD-073/221",
+"name": "실험적 마공학판",
+"nameEn": "Experimental Hexplate",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/073.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-074",
+"set": "SFD",
+"no": "074",
+"code": "SFD-074/221",
+"name": "소매치기",
+"nameEn": "Pickpocket",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/074.jpg?v=1208",
+"pN": 400,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-075",
+"set": "SFD",
+"no": "075",
+"code": "SFD-075/221",
+"name": "진보의 결실",
+"nameEn": "Prize of Progress",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/075.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-076",
+"set": "SFD",
+"no": "076",
+"code": "SFD-076/221",
+"name": "급속 제작",
+"nameEn": "Production Surge",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/076.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-077",
+"set": "SFD",
+"no": "077",
+"code": "SFD-077/221",
+"name": "로켓 세례",
+"nameEn": "Rocket Barrage",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/077.jpg?v=1208",
+"pN": 500,
+"pF": 2100,
+"src": "sfd"
+},
+{
+"id": "SFD-078",
+"set": "SFD",
+"no": "078",
+"code": "SFD-078/221",
+"name": "시간의 차원문",
+"nameEn": "Temporal Portal",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/078.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-079",
+"set": "SFD",
+"no": "079",
+"code": "SFD-079/221",
+"name": "바드 변화무쌍",
+"nameEn": "Bard",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/079.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-080",
+"set": "SFD",
+"no": "080",
+"code": "SFD-080/221",
+"name": "불꽃 풀무질",
+"nameEn": "Bellows Breath",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/080.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-081",
+"set": "SFD",
+"no": "081",
+"code": "SFD-081/221",
+"name": "타짜",
+"nameEn": "Card Sharp",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/081.jpg?v=1208",
+"pN": null,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-082",
+"set": "SFD",
+"no": "082",
+"code": "SFD-082/221",
+"name": "이즈리얼 맵시",
+"nameEn": "Ezreal",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/082.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-082a",
+"set": "SFD",
+"no": "082a",
+"code": "SFD-082a/221",
+"name": "이즈리얼 맵시",
+"nameEn": "Ezreal",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/082a.jpg?v=1208",
+"pN": null,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-083",
+"set": "SFD",
+"no": "083",
+"code": "SFD-083/221",
+"name": "마법공학 이상 현상",
+"nameEn": "Hextech Anomaly",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/083.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-084",
+"set": "SFD",
+"no": "084",
+"code": "SFD-084/221",
+"name": "제이스 진보의 주인공",
+"nameEn": "Jayce",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/084.jpg?v=1208",
+"pN": null,
+"pF": 1200,
+"src": "sfd"
+},
+{
+"id": "SFD-085",
+"set": "SFD",
+"no": "085",
+"code": "SFD-085/221",
+"name": "오른 대장장이 신",
+"nameEn": "Ornn",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/085.jpg?v=1208",
+"pN": null,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-085a",
+"set": "SFD",
+"no": "085a",
+"code": "SFD-085a/221",
+"name": "오른 대장장이 신",
+"nameEn": "Ornn",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/085a.jpg?v=1208",
+"pN": null,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-086",
+"set": "SFD",
+"no": "086",
+"code": "SFD-086/221",
+"name": "세계 지도집",
+"nameEn": "World Atlas",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/086.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-087",
+"set": "SFD",
+"no": "087",
+"code": "SFD-087/221",
+"name": "예감",
+"nameEn": "Premonition",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/087.jpg?v=1208",
+"pN": null,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-088",
+"set": "SFD",
+"no": "088",
+"code": "SFD-088/221",
+"name": "레나타 글라스크 흑막",
+"nameEn": "Renata Glasc",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/088.jpg?v=1208",
+"pN": null,
+"pF": 1600,
+"src": "sfd"
+},
+{
+"id": "SFD-088a",
+"set": "SFD",
+"no": "088a",
+"code": "SFD-088a/221",
+"name": "레나타 글라스크 흑막",
+"nameEn": "Renata Glasc",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/088a.jpg?v=1208",
+"pN": null,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-089",
+"set": "SFD",
+"no": "089",
+"code": "SFD-089/221",
+"name": "럼블 고철 수집가",
+"nameEn": "Rumble",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/089.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-089a",
+"set": "SFD",
+"no": "089a",
+"code": "SFD-089a/221",
+"name": "럼블 고철 수집가",
+"nameEn": "Rumble",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/089a.jpg?v=1208",
+"pN": null,
+"pF": 2800,
+"src": "sfd"
+},
+{
+"id": "SFD-090",
+"set": "SFD",
+"no": "090",
+"code": "SFD-090/221",
+"name": "Z 드라이브",
+"nameEn": "The Zero Drive",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/090.jpg?v=1208",
+"pN": null,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-091",
+"set": "SFD",
+"no": "091",
+"code": "SFD-091/221",
+"name": "부흐루 선장",
+"nameEn": "Buhru Captain",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/091.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-092",
+"set": "SFD",
+"no": "092",
+"code": "SFD-092/221",
+"name": "전투 요리사",
+"nameEn": "Combat Chef",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/092.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-093",
+"set": "SFD",
+"no": "093",
+"code": "SFD-093/221",
+"name": "불굴의 선봉대",
+"nameEn": "Dauntless Vanguard",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/093.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-094",
+"set": "SFD",
+"no": "094",
+"code": "SFD-094/221",
+"name": "흉악날개",
+"nameEn": "Direwing",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/094.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-095",
+"set": "SFD",
+"no": "095",
+"code": "SFD-095/221",
+"name": "도란의 검",
+"nameEn": "Doran's Blade",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/095.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-096",
+"set": "SFD",
+"no": "096",
+"code": "SFD-096/221",
+"name": "로렌트가 무기 관리인",
+"nameEn": "Laurent Bladekeeper",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/096.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-097",
+"set": "SFD",
+"no": "097",
+"code": "SFD-097/221",
+"name": "일단 한 대 맞아",
+"nameEn": "Punch First",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/097.jpg?v=1208",
+"pN": 800,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-098",
+"set": "SFD",
+"no": "098",
+"code": "SFD-098/221",
+"name": "바다 원숭이",
+"nameEn": "Sea Monkey",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/098.jpg?v=1208",
+"pN": 300,
+"pF": 1400,
+"src": "sfd"
+},
+{
+"id": "SFD-099",
+"set": "SFD",
+"no": "099",
+"code": "SFD-099/221",
+"name": "베테랑 포로",
+"nameEn": "Veteran Poro",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/099.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-100",
+"set": "SFD",
+"no": "100",
+"code": "SFD-100/221",
+"name": "요들 탐험가",
+"nameEn": "Yordle Explorer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/100.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-101",
+"set": "SFD",
+"no": "101",
+"code": "SFD-101/221",
+"name": "요정용",
+"nameEn": "Fae Dragon",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/101.jpg?v=1208",
+"pN": 300,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-102",
+"set": "SFD",
+"no": "102",
+"code": "SFD-102/221",
+"name": "주문포식자",
+"nameEn": "Hexdrinker",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/102.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-103",
+"set": "SFD",
+"no": "103",
+"code": "SFD-103/221",
+"name": "자울치",
+"nameEn": "Jaull-Fish",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/103.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-104",
+"set": "SFD",
+"no": "104",
+"code": "SFD-104/221",
+"name": "페트리사이트 기념비",
+"nameEn": "Petricite Monument",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/104.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-105",
+"set": "SFD",
+"no": "105",
+"code": "SFD-105/221",
+"name": "유물 사냥꾼",
+"nameEn": "Ruin Runner",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/105.jpg?v=1208",
+"pN": 800,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-106",
+"set": "SFD",
+"no": "106",
+"code": "SFD-106/221",
+"name": "무력 과시",
+"nameEn": "Show of Strength",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/106.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-107",
+"set": "SFD",
+"no": "107",
+"code": "SFD-107/221",
+"name": "무너뜨리기",
+"nameEn": "Strike Down",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/107.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-108",
+"set": "SFD",
+"no": "108",
+"code": "SFD-108/221",
+"name": "워모그의 갑옷",
+"nameEn": "Warmog's Armor",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/108.jpg?v=1208",
+"pN": 300,
+"pF": 1800,
+"src": "sfd"
+},
+{
+"id": "SFD-109",
+"set": "SFD",
+"no": "109",
+"code": "SFD-109/221",
+"name": "아크샨 말썽쟁이",
+"nameEn": "Akshan",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/109.jpg?v=1208",
+"pN": null,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-110",
+"set": "SFD",
+"no": "110",
+"code": "SFD-110/221",
+"name": "피오라 비교 불가",
+"nameEn": "Fiora",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/110.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-110a",
+"set": "SFD",
+"no": "110a",
+"code": "SFD-110a/221",
+"name": "피오라 비교 불가",
+"nameEn": "Fiora",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/110a.jpg?v=1208",
+"pN": null,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-111",
+"set": "SFD",
+"no": "111",
+"code": "SFD-111/221",
+"name": "내가 도와주지",
+"nameEn": "Here to Help",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/111.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-112",
+"set": "SFD",
+"no": "112",
+"code": "SFD-112/221",
+"name": "괴력팔 케이토",
+"nameEn": "Kato the Arm",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/112.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-113",
+"set": "SFD",
+"no": "113",
+"code": "SFD-113/221",
+"name": "루시안 무자비",
+"nameEn": "Lucian",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/113.jpg?v=1208",
+"pN": null,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-113a",
+"set": "SFD",
+"no": "113a",
+"code": "SFD-113a/221",
+"name": "루시안 무자비",
+"nameEn": "Lucian",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/113a.jpg?v=1208",
+"pN": null,
+"pF": 5200,
+"src": "sfd"
+},
+{
+"id": "SFD-114",
+"set": "SFD",
+"no": "114",
+"code": "SFD-114/221",
+"name": "행군 명령",
+"nameEn": "Marching Orders",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/114.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-115",
+"set": "SFD",
+"no": "115",
+"code": "SFD-115/221",
+"name": "삼위일체",
+"nameEn": "Trinity Force",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/115.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-116",
+"set": "SFD",
+"no": "116",
+"code": "SFD-116/221",
+"name": "요네 검사",
+"nameEn": "Yone",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/116.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-117",
+"set": "SFD",
+"no": "117",
+"code": "SFD-117/221",
+"name": "고대 환상 열석",
+"nameEn": "Ancient Henge",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/117.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-118",
+"set": "SFD",
+"no": "118",
+"code": "SFD-118/221",
+"name": "뼈분쇄자",
+"nameEn": "Boneshiver",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/118.jpg?v=1208",
+"pN": null,
+"pF": 5500,
+"src": "sfd"
+},
+{
+"id": "SFD-119",
+"set": "SFD",
+"no": "119",
+"code": "SFD-119/221",
+"name": "잭스 맹렬",
+"nameEn": "Jax",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/119.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-119a",
+"set": "SFD",
+"no": "119a",
+"code": "SFD-119a/221",
+"name": "잭스 맹렬",
+"nameEn": "Jax",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/119a.jpg?v=1208",
+"pN": null,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-120",
+"set": "SFD",
+"no": "120",
+"code": "SFD-120/221",
+"name": "시비르 야심",
+"nameEn": "Sivir",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/120.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-120a",
+"set": "SFD",
+"no": "120a",
+"code": "SFD-120a/221",
+"name": "시비르 야심",
+"nameEn": "Sivir",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/120a.jpg?v=1208",
+"pN": null,
+"pF": 3500,
+"src": "sfd"
+},
+{
+"id": "SFD-121",
+"set": "SFD",
+"no": "121",
+"code": "SFD-121/221",
+"name": "암시장 중개인",
+"nameEn": "Black Market Broker",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/121.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-122",
+"set": "SFD",
+"no": "122",
+"code": "SFD-122/221",
+"name": "공격 예고",
+"nameEn": "Called Shot",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/122.jpg?v=1208",
+"pN": 200,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-123",
+"set": "SFD",
+"no": "123",
+"code": "SFD-123/221",
+"name": "부패한 집행자",
+"nameEn": "Corrupt Enforcer",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/123.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-124",
+"set": "SFD",
+"no": "124",
+"code": "SFD-124/221",
+"name": "도란의 반지",
+"nameEn": "Doran's Ring",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/124.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-125",
+"set": "SFD",
+"no": "125",
+"code": "SFD-125/221",
+"name": "요정 짐꾼",
+"nameEn": "Fae Porter",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/125.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-126",
+"set": "SFD",
+"no": "126",
+"code": "SFD-126/221",
+"name": "충직한 강아지",
+"nameEn": "Loyal Pup",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/126.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-127",
+"set": "SFD",
+"no": "127",
+"code": "SFD-127/221",
+"name": "빙웬 사부",
+"nameEn": "Master Bingwen",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/127.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-128",
+"set": "SFD",
+"no": "128",
+"code": "SFD-128/221",
+"name": "극성 팬",
+"nameEn": "Overzealous Fan",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/128.jpg?v=1208",
+"pN": 300,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-129",
+"set": "SFD",
+"no": "129",
+"code": "SFD-129/221",
+"name": "유혹",
+"nameEn": "Temptation",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/129.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-130",
+"set": "SFD",
+"no": "130",
+"code": "SFD-130/221",
+"name": "보물 사냥꾼",
+"nameEn": "Treasure Hunter",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/130.jpg?v=1208",
+"pN": 300,
+"pF": 1100,
+"src": "sfd"
+},
+{
+"id": "SFD-131",
+"set": "SFD",
+"no": "131",
+"code": "SFD-131/221",
+"name": "고대의 전쟁광",
+"nameEn": "Ancient Warmonger",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/131.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-132",
+"set": "SFD",
+"no": "132",
+"code": "SFD-132/221",
+"name": "심해의 괴수",
+"nameEn": "Beast Below",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/132.jpg?v=1208",
+"pN": 300,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-133",
+"set": "SFD",
+"no": "133",
+"code": "SFD-133/221",
+"name": "신속의 장화",
+"nameEn": "Boots of Swiftness",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/133.jpg?v=1208",
+"pN": 800,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-134",
+"set": "SFD",
+"no": "134",
+"code": "SFD-134/221",
+"name": "수확의 낫",
+"nameEn": "Cull",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/134.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-135",
+"set": "SFD",
+"no": "135",
+"code": "SFD-135/221",
+"name": "전량 회수",
+"nameEn": "Factory Recall",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/135.jpg?v=1208",
+"pN": 300,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-136",
+"set": "SFD",
+"no": "136",
+"code": "SFD-136/221",
+"name": "강압 흥정",
+"nameEn": "Hard Bargain",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/136.jpg?v=1208",
+"pN": 1000,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-137",
+"set": "SFD",
+"no": "137",
+"code": "SFD-137/221",
+"name": "작살 분대",
+"nameEn": "Harpoon Squad",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/137.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-138",
+"set": "SFD",
+"no": "138",
+"code": "SFD-138/221",
+"name": "바람 소리꾼",
+"nameEn": "Windsinger",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/138.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-139",
+"set": "SFD",
+"no": "139",
+"code": "SFD-139/221",
+"name": "밤의 끝자락",
+"nameEn": "Edge of Night",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/139.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-140",
+"set": "SFD",
+"no": "140",
+"code": "SFD-140/221",
+"name": "피즈 재간둥이",
+"nameEn": "Fizz",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/140.jpg?v=1208",
+"pN": null,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-141",
+"set": "SFD",
+"no": "141",
+"code": "SFD-141/221",
+"name": "이렐리아 품위",
+"nameEn": "Irelia",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/141.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-141a",
+"set": "SFD",
+"no": "141a",
+"code": "SFD-141a/221",
+"name": "이렐리아 품위",
+"nameEn": "Irelia",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/141a.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-142",
+"set": "SFD",
+"no": "142",
+"code": "SFD-142/221",
+"name": "제이 메다르다",
+"nameEn": "Jae Medarda",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/142.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-143",
+"set": "SFD",
+"no": "143",
+"code": "SFD-143/221",
+"name": "시비르 용병",
+"nameEn": "Sivir",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/143.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-143a",
+"set": "SFD",
+"no": "143a",
+"code": "SFD-143a/221",
+"name": "시비르 용병",
+"nameEn": "Sivir",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/143a.jpg?v=1208",
+"pN": null,
+"pF": 2700,
+"src": "sfd"
+},
+{
+"id": "SFD-144",
+"set": "SFD",
+"no": "144",
+"code": "SFD-144/221",
+"name": "영혼의 굴레",
+"nameEn": "Spirit Wheel",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/144.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-145",
+"set": "SFD",
+"no": "145",
+"code": "SFD-145/221",
+"name": "휘릭휘릭",
+"nameEn": "Switcheroo",
+"rarity": "레어",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/145.jpg?v=1208",
+"pN": null,
+"pF": 3500,
+"src": "sfd"
+},
+{
+"id": "SFD-146",
+"set": "SFD",
+"no": "146",
+"code": "SFD-146/221",
+"name": "벡스 침울",
+"nameEn": "Vex",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/146.jpg?v=1208",
+"pN": null,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-147",
+"set": "SFD",
+"no": "147",
+"code": "SFD-147/221",
+"name": "침강",
+"nameEn": "Downwell",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/147.jpg?v=1208",
+"pN": null,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-148",
+"set": "SFD",
+"no": "148",
+"code": "SFD-148/221",
+"name": "드레이븐 대담무쌍",
+"nameEn": "Draven",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/148.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-148a",
+"set": "SFD",
+"no": "148a",
+"code": "SFD-148a/221",
+"name": "드레이븐 대담무쌍",
+"nameEn": "Draven",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/148a.jpg?v=1208",
+"pN": null,
+"pF": 3500,
+"src": "sfd"
+},
+{
+"id": "SFD-149",
+"set": "SFD",
+"no": "149",
+"code": "SFD-149/221",
+"name": "이즈리얼 신동",
+"nameEn": "Ezreal",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/149.jpg?v=1208",
+"pN": null,
+"pF": 7000,
+"src": "sfd"
+},
+{
+"id": "SFD-149a",
+"set": "SFD",
+"no": "149a",
+"code": "SFD-149a/221",
+"name": "이즈리얼 신동",
+"nameEn": "Ezreal",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/149a.jpg?v=1208",
+"pN": null,
+"pF": 9000,
+"src": "sfd"
+},
+{
+"id": "SFD-150",
+"set": "SFD",
+"no": "150",
+"code": "SFD-150/221",
+"name": "최후의 의식",
+"nameEn": "Last Rites",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/150.jpg?v=1208",
+"pN": null,
+"pF": 17000,
+"src": "sfd"
+},
+{
+"id": "SFD-151",
+"set": "SFD",
+"no": "151",
+"code": "SFD-151/221",
+"name": "힘의 유대",
+"nameEn": "Bonds of Strength",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/151.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-152",
+"set": "SFD",
+"no": "152",
+"code": "SFD-152/221",
+"name": "저명한 후원자",
+"nameEn": "Eminent Benefactor",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/152.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-153",
+"set": "SFD",
+"no": "153",
+"code": "SFD-153/221",
+"name": "전령의 눈",
+"nameEn": "Eye of the Herald",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/153.jpg?v=1208",
+"pN": 300,
+"pF": 900,
+"src": "sfd"
+},
+{
+"id": "SFD-154",
+"set": "SFD",
+"no": "154",
+"code": "SFD-154/221",
+"name": "근위병!",
+"nameEn": "Guards!",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/154.jpg?v=1208",
+"pN": 300,
+"pF": 1200,
+"src": "sfd"
+},
+{
+"id": "SFD-155",
+"set": "SFD",
+"no": "155",
+"code": "SFD-155/221",
+"name": "정직한 중개인",
+"nameEn": "Honest Broker",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/155.jpg?v=1208",
+"pN": 300,
+"pF": 1200,
+"src": "sfd"
+},
+{
+"id": "SFD-156",
+"set": "SFD",
+"no": "156",
+"code": "SFD-156/221",
+"name": "로렌트가 결투가",
+"nameEn": "Laurent Duelist",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/156.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-157",
+"set": "SFD",
+"no": "157",
+"code": "SFD-157/221",
+"name": "왕실 근위대",
+"nameEn": "Royal Guard",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/157.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-158",
+"set": "SFD",
+"no": "158",
+"code": "SFD-158/221",
+"name": "모래술사",
+"nameEn": "Sandshifter",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/158.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-159",
+"set": "SFD",
+"no": "159",
+"code": "SFD-159/221",
+"name": "믿음직한 공성사냥개",
+"nameEn": "Trusty Ramhound",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/159.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-160",
+"set": "SFD",
+"no": "160",
+"code": "SFD-160/221",
+"name": "자운 펑크족",
+"nameEn": "Zaun Punk",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/160.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-161",
+"set": "SFD",
+"no": "161",
+"code": "SFD-161/221",
+"name": "B.F. 대검",
+"nameEn": "B.F. Sword",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/161.jpg?v=1208",
+"pN": 500,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-162",
+"set": "SFD",
+"no": "162",
+"code": "SFD-162/221",
+"name": "목숨값",
+"nameEn": "Blood Money",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/162.jpg?v=1208",
+"pN": 300,
+"pF": 1400,
+"src": "sfd"
+},
+{
+"id": "SFD-163",
+"set": "SFD",
+"no": "163",
+"code": "SFD-163/221",
+"name": "죽음의 마수",
+"nameEn": "Deathgrip",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/163.jpg?v=1208",
+"pN": 800,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-164",
+"set": "SFD",
+"no": "164",
+"code": "SFD-164/221",
+"name": "모래 아래로",
+"nameEn": "Drag Under",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/164.jpg?v=1208",
+"pN": 300,
+"pF": 2900,
+"src": "sfd"
+},
+{
+"id": "SFD-165",
+"set": "SFD",
+"no": "165",
+"code": "SFD-165/221",
+"name": "글라스크가 바텐더",
+"nameEn": "Glasc Mixologist",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/165.jpg?v=1208",
+"pN": 500,
+"pF": 1400,
+"src": "sfd"
+},
+{
+"id": "SFD-166",
+"set": "SFD",
+"no": "166",
+"code": "SFD-166/221",
+"name": "병력 소집",
+"nameEn": "Rally the Troops",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/166.jpg?v=1208",
+"pN": 300,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-167",
+"set": "SFD",
+"no": "167",
+"code": "SFD-167/221",
+"name": "이름 없는 영웅",
+"nameEn": "Unsung Hero",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/167.jpg?v=1208",
+"pN": 300,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-168",
+"set": "SFD",
+"no": "168",
+"code": "SFD-168/221",
+"name": "선봉대 무기고",
+"nameEn": "Vanguard Armory",
+"rarity": "언커먼",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/168.jpg?v=1208",
+"pN": 700,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-169",
+"set": "SFD",
+"no": "169",
+"code": "SFD-169/221",
+"name": "기억의 제단",
+"nameEn": "Altar of Memories",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/169.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-170",
+"set": "SFD",
+"no": "170",
+"code": "SFD-170/221",
+"name": "렉사이 무리의 여왕",
+"nameEn": "Rek'Sai",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/170.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-170a",
+"set": "SFD",
+"no": "170a",
+"code": "SFD-170a/221",
+"name": "렉사이 무리의 여왕",
+"nameEn": "Rek'Sai",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/170a.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-171",
+"set": "SFD",
+"no": "171",
+"code": "SFD-171/221",
+"name": "레나타 글라스크 기업가",
+"nameEn": "Renata Glasc",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/171.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-171a",
+"set": "SFD",
+"no": "171a",
+"code": "SFD-171a/221",
+"name": "레나타 글라스크 기업가",
+"nameEn": "Renata Glasc",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/171a.jpg?v=1208",
+"pN": null,
+"pF": 2500,
+"src": "sfd"
+},
+{
+"id": "SFD-172",
+"set": "SFD",
+"no": "172",
+"code": "SFD-172/221",
+"name": "신성한 전지가위",
+"nameEn": "Sacred Shears",
+"rarity": "레어",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/172.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-173",
+"set": "SFD",
+"no": "173",
+"code": "SFD-173/221",
+"name": "소라카 방랑자",
+"nameEn": "Soraka",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/173.jpg?v=1208",
+"pN": null,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-174",
+"set": "SFD",
+"no": "174",
+"code": "SFD-174/221",
+"name": "보물 창고 골렘",
+"nameEn": "Trove Golem",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/174.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-175",
+"set": "SFD",
+"no": "175",
+"code": "SFD-175/221",
+"name": "지하의 거대괴수",
+"nameEn": "Undertitan",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/175.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-176",
+"set": "SFD",
+"no": "176",
+"code": "SFD-176/221",
+"name": "신 짜오 경계",
+"nameEn": "Xin Zhao",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/176.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-177",
+"set": "SFD",
+"no": "177",
+"code": "SFD-177/221",
+"name": "아지르 군주",
+"nameEn": "Azir",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/177.jpg?v=1208",
+"pN": null,
+"pF": 5000,
+"src": "sfd"
+},
+{
+"id": "SFD-177a",
+"set": "SFD",
+"no": "177a",
+"code": "SFD-177a/221",
+"name": "아지르 군주",
+"nameEn": "Azir",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/177a.jpg?v=1208",
+"pN": null,
+"pF": 7000,
+"src": "sfd"
+},
+{
+"id": "SFD-178",
+"set": "SFD",
+"no": "178",
+"code": "SFD-178/221",
+"name": "몰락한 왕의 검",
+"nameEn": "Blade of the Ruined King",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/178.jpg?v=1208",
+"pN": null,
+"pF": 2100,
+"src": "sfd"
+},
+{
+"id": "SFD-179",
+"set": "SFD",
+"no": "179",
+"code": "SFD-179/221",
+"name": "코리나 베라자",
+"nameEn": "Corina Veraza",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/179.jpg?v=1208",
+"pN": null,
+"pF": 1700,
+"src": "sfd"
+},
+{
+"id": "SFD-180",
+"set": "SFD",
+"no": "180",
+"code": "SFD-180/221",
+"name": "피오라 자격 있는 자",
+"nameEn": "Fiora",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/180.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-180a",
+"set": "SFD",
+"no": "180a",
+"code": "SFD-180a/221",
+"name": "피오라 자격 있는 자",
+"nameEn": "Fiora",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/180a.jpg?v=1208",
+"pN": null,
+"pF": 4500,
+"src": "sfd"
+},
+{
+"id": "SFD-181",
+"set": "SFD",
+"no": "181",
+"code": "SFD-181/221",
+"name": "기계 악동",
+"nameEn": "Mechanized Menace",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/181.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-182",
+"set": "SFD",
+"no": "182",
+"code": "SFD-182/221",
+"name": "위험 상태",
+"nameEn": "Danger Zone",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/182.jpg?v=1208",
+"pN": null,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-183",
+"set": "SFD",
+"no": "183",
+"code": "SFD-183/221",
+"name": "정화의 사도",
+"nameEn": "Purifier",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/183.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-184",
+"set": "SFD",
+"no": "184",
+"code": "SFD-184/221",
+"name": "끈질긴 추격",
+"nameEn": "Relentless Pursuit",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/184.jpg?v=1208",
+"pN": null,
+"pF": 1800,
+"src": "sfd"
+},
+{
+"id": "SFD-185",
+"set": "SFD",
+"no": "185",
+"code": "SFD-185/221",
+"name": "화려한 처형자",
+"nameEn": "Glorious Executioner",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/185.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-186",
+"set": "SFD",
+"no": "186",
+"code": "SFD-186/221",
+"name": "회전 도끼",
+"nameEn": "Spinning Axe",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/186.jpg?v=1208",
+"pN": null,
+"pF": 10000,
+"src": "sfd"
+},
+{
+"id": "SFD-187",
+"set": "SFD",
+"no": "187",
+"code": "SFD-187/221",
+"name": "공허의 복병",
+"nameEn": "Void Burrower",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/187.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-188",
+"set": "SFD",
+"no": "188",
+"code": "SFD-188/221",
+"name": "공허의 돌진",
+"nameEn": "Void Rush",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/188.jpg?v=1208",
+"pN": null,
+"pF": 5000,
+"src": "sfd"
+},
+{
+"id": "SFD-189",
+"set": "SFD",
+"no": "189",
+"code": "SFD-189/221",
+"name": "거산의 화염",
+"nameEn": "Fire Below the Mountain",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/189.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-190",
+"set": "SFD",
+"no": "190",
+"code": "SFD-190/221",
+"name": "대장간 불꽃 망토",
+"nameEn": "Forgefire Cape",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/190.jpg?v=1208",
+"pN": null,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-191",
+"set": "SFD",
+"no": "191",
+"code": "SFD-191/221",
+"name": "라바돈의 죽음왕관",
+"nameEn": "Rabadon's Deathcrown",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/191.jpg?v=1208",
+"pN": null,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-192",
+"set": "SFD",
+"no": "192",
+"code": "SFD-192/221",
+"name": "슈렐리아의 진혼곡",
+"nameEn": "Shurelya's Requiem",
+"rarity": "에픽",
+"type": "도구",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/192.jpg?v=1208",
+"pN": null,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-193",
+"set": "SFD",
+"no": "193",
+"code": "SFD-193/221",
+"name": "무기의 달인",
+"nameEn": "Grandmaster at Arms",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/193.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-194",
+"set": "SFD",
+"no": "194",
+"code": "SFD-194/221",
+"name": "반격",
+"nameEn": "Counter Strike",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/194.jpg?v=1208",
+"pN": null,
+"pF": 1800,
+"src": "sfd"
+},
+{
+"id": "SFD-195",
+"set": "SFD",
+"no": "195",
+"code": "SFD-195/221",
+"name": "칼날 무희",
+"nameEn": "Blade Dancer",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/195.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-196",
+"set": "SFD",
+"no": "196",
+"code": "SFD-196/221",
+"name": "저항의 춤",
+"nameEn": "Defiant Dance",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/196.jpg?v=1208",
+"pN": null,
+"pF": 40000,
+"src": "sfd"
+},
+{
+"id": "SFD-197",
+"set": "SFD",
+"no": "197",
+"code": "SFD-197/221",
+"name": "사막의 황제",
+"nameEn": "Emperor of the Sands",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/197.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-198",
+"set": "SFD",
+"no": "198",
+"code": "SFD-198/221",
+"name": "일어나라!",
+"nameEn": "Arise!",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/198.jpg?v=1208",
+"pN": null,
+"pF": 18000,
+"src": "sfd"
+},
+{
+"id": "SFD-199",
+"set": "SFD",
+"no": "199",
+"code": "SFD-199/221",
+"name": "무모한 탐험가",
+"nameEn": "Prodigal Explorer",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/199.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-200",
+"set": "SFD",
+"no": "200",
+"code": "SFD-200/221",
+"name": "비전 이동",
+"nameEn": "Arcane Shift",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/200.jpg?v=1208",
+"pN": null,
+"pF": 5000,
+"src": "sfd"
+},
+{
+"id": "SFD-201",
+"set": "SFD",
+"no": "201",
+"code": "SFD-201/221",
+"name": "화공 남작",
+"nameEn": "Chem-Baroness",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/201.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-202",
+"set": "SFD",
+"no": "202",
+"code": "SFD-202/221",
+"name": "적대적 인수",
+"nameEn": "Hostile Takeover",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/202.jpg?v=1208",
+"pN": null,
+"pF": 1800,
+"src": "sfd"
+},
+{
+"id": "SFD-203",
+"set": "SFD",
+"no": "203",
+"code": "SFD-203/221",
+"name": "전장의 여제",
+"nameEn": "Battle Mistress",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/203.jpg?v=1208",
+"pN": null,
+"pF": 800,
+"src": "sfd"
+},
+{
+"id": "SFD-204",
+"set": "SFD",
+"no": "204",
+"code": "SFD-204/221",
+"name": "사냥 개시",
+"nameEn": "On the Hunt",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/204.jpg?v=1208",
+"pN": null,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-205",
+"set": "SFD",
+"no": "205",
+"code": "SFD-205/221",
+"name": "결투의 대가",
+"nameEn": "Grand Duelist",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/205.jpg?v=1208",
+"pN": null,
+"pF": 700,
+"src": "sfd"
+},
+{
+"id": "SFD-206",
+"set": "SFD",
+"no": "206",
+"code": "SFD-206/221",
+"name": "응수",
+"nameEn": "Riposte",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/206.jpg?v=1208",
+"pN": null,
+"pF": 4000,
+"src": "sfd"
+},
+{
+"id": "SFD-207",
+"set": "SFD",
+"no": "207",
+"code": "SFD-207/221",
+"name": "황제의 연단",
+"nameEn": "Emperor's Dais",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/207.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-208",
+"set": "SFD",
+"no": "208",
+"code": "SFD-208/221",
+"name": "포로 뭉치 대장간",
+"nameEn": "Forge of the Fluft",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/208.jpg?v=1208",
+"pN": 300,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-209",
+"set": "SFD",
+"no": "209",
+"code": "SFD-209/221",
+"name": "망각의 기념물",
+"nameEn": "Forgotten Monument",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/209.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-210",
+"set": "SFD",
+"no": "210",
+"code": "SFD-210/221",
+"name": "전설의 전당",
+"nameEn": "Hall of Legends",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/210.jpg?v=1208",
+"pN": 300,
+"pF": 1000,
+"src": "sfd"
+},
+{
+"id": "SFD-211",
+"set": "SFD",
+"no": "211",
+"code": "SFD-211/221",
+"name": "마라이 첨탑",
+"nameEn": "Marai Spire",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/211.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-212",
+"set": "SFD",
+"no": "212",
+"code": "SFD-212/221",
+"name": "지뢰밭",
+"nameEn": "Minefield",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/212.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-213",
+"set": "SFD",
+"no": "213",
+"code": "SFD-213/221",
+"name": "오른의 대장간",
+"nameEn": "Ornn's Forge",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/213.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-214",
+"set": "SFD",
+"no": "214",
+"code": "SFD-214/221",
+"name": "힘의 넥서스",
+"nameEn": "Power Nexus",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/214.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-215",
+"set": "SFD",
+"no": "215",
+"code": "SFD-215/221",
+"name": "레이븐블룸 예술학교",
+"nameEn": "Ravenbloom Conservatory",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/215.jpg?v=1208",
+"pN": 300,
+"pF": 2000,
+"src": "sfd"
+},
+{
+"id": "SFD-216",
+"set": "SFD",
+"no": "216",
+"code": "SFD-216/221",
+"name": "바위가 떨어지는 길",
+"nameEn": "Rockfall Path",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/216.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-217",
+"set": "SFD",
+"no": "217",
+"code": "SFD-217/221",
+"name": "권좌",
+"nameEn": "Seat of Power",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/217.jpg?v=1208",
+"pN": 300,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-218",
+"set": "SFD",
+"no": "218",
+"code": "SFD-218/221",
+"name": "가라앉은 사원",
+"nameEn": "Sunken Temple",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/218.jpg?v=1208",
+"pN": 300,
+"pF": 3000,
+"src": "sfd"
+},
+{
+"id": "SFD-219",
+"set": "SFD",
+"no": "219",
+"code": "SFD-219/221",
+"name": "종이나무",
+"nameEn": "The Papertree",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/219.jpg?v=1208",
+"pN": 300,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-220",
+"set": "SFD",
+"no": "220",
+"code": "SFD-220/221",
+"name": "보물 궤짝",
+"nameEn": "Treasure Hoard",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/220.jpg?v=1208",
+"pN": 300,
+"pF": 1500,
+"src": "sfd"
+},
+{
+"id": "SFD-221",
+"set": "SFD",
+"no": "221",
+"code": "SFD-221/221",
+"name": "가려진 신전",
+"nameEn": "Veiled Temple",
+"rarity": "언커먼",
+"type": "전장",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/221.jpg?v=1208",
+"pN": 300,
+"pF": 500,
+"src": "sfd"
+},
+{
+"id": "SFD-222",
+"set": "SFD",
+"no": "222",
+"code": "SFD-222/221",
+"name": "분노의 문장",
+"nameEn": "Seal of Rage",
+"rarity": "쇼케이스",
+"type": "도구",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/222.jpg?v=1208",
+"pN": null,
+"pF": 35000,
+"src": "sfd"
+},
+{
+"id": "SFD-223",
+"set": "SFD",
+"no": "223",
+"code": "SFD-223/221",
+"name": "베인 사냥꾼",
+"nameEn": "Vayne",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/223.jpg?v=1208",
+"pN": null,
+"pF": 80000,
+"src": "sfd"
+},
+{
+"id": "SFD-223*",
+"set": "SFD",
+"no": "223*",
+"code": "SFD-223*/221",
+"name": "베인 사냥꾼",
+"nameEn": "Vayne",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/223s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-224",
+"set": "SFD",
+"no": "224",
+"code": "SFD-224/221",
+"name": "아펠리오스 고귀",
+"nameEn": "Aphelios",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/224.jpg?v=1208",
+"pN": null,
+"pF": 45000,
+"src": "sfd"
+},
+{
+"id": "SFD-224*",
+"set": "SFD",
+"no": "224*",
+"code": "SFD-224*/221",
+"name": "아펠리오스 고귀",
+"nameEn": "Aphelios",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/224s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-225",
+"set": "SFD",
+"no": "225",
+"code": "SFD-225/221",
+"name": "이렐리아 열성",
+"nameEn": "Irelia",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/225.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-225*",
+"set": "SFD",
+"no": "225*",
+"code": "SFD-225*/221",
+"name": "이렐리아 열성",
+"nameEn": "Irelia",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/225s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-226",
+"set": "SFD",
+"no": "226",
+"code": "SFD-226/221",
+"name": "집중의 문장",
+"nameEn": "Seal of Focus",
+"rarity": "쇼케이스",
+"type": "도구",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/226.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-227",
+"set": "SFD",
+"no": "227",
+"code": "SFD-227/221",
+"name": "아리 호기심",
+"nameEn": "Ahri",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/227.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-227*",
+"set": "SFD",
+"no": "227*",
+"code": "SFD-227*/221",
+"name": "아리 호기심",
+"nameEn": "Ahri",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/227s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-228",
+"set": "SFD",
+"no": "228",
+"code": "SFD-228/221",
+"name": "바드 변화무쌍",
+"nameEn": "Bard",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/228.jpg?v=1208",
+"pN": null,
+"pF": 40000,
+"src": "sfd"
+},
+{
+"id": "SFD-228*",
+"set": "SFD",
+"no": "228*",
+"code": "SFD-228*/221",
+"name": "바드 변화무쌍",
+"nameEn": "Bard",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/228s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-229",
+"set": "SFD",
+"no": "229",
+"code": "SFD-229/221",
+"name": "통찰의 문장",
+"nameEn": "Seal of Insight",
+"rarity": "쇼케이스",
+"type": "도구",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/229.jpg?v=1208",
+"pN": null,
+"pF": 21000,
+"src": "sfd"
+},
+{
+"id": "SFD-230",
+"set": "SFD",
+"no": "230",
+"code": "SFD-230/221",
+"name": "티모 전략가",
+"nameEn": "Teemo",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/230.jpg?v=1208",
+"pN": null,
+"pF": 55000,
+"src": "sfd"
+},
+{
+"id": "SFD-230*",
+"set": "SFD",
+"no": "230*",
+"code": "SFD-230*/221",
+"name": "티모 전략가",
+"nameEn": "Teemo",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/230s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-231",
+"set": "SFD",
+"no": "231",
+"code": "SFD-231/221",
+"name": "힘의 문장",
+"nameEn": "Seal of Strength",
+"rarity": "쇼케이스",
+"type": "도구",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/231.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-232",
+"set": "SFD",
+"no": "232",
+"code": "SFD-232/221",
+"name": "세트 싸움꾼",
+"nameEn": "Sett",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/232.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-232*",
+"set": "SFD",
+"no": "232*",
+"code": "SFD-232*/221",
+"name": "세트 싸움꾼",
+"nameEn": "Sett",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/232s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-233",
+"set": "SFD",
+"no": "233",
+"code": "SFD-233/221",
+"name": "요네 검사",
+"nameEn": "Yone",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/233.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-233*",
+"set": "SFD",
+"no": "233*",
+"code": "SFD-233*/221",
+"name": "요네 검사",
+"nameEn": "Yone",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/233s.jpg?v=1208",
+"pN": null,
+"pF": 300000,
+"src": "sfd"
+},
+{
+"id": "SFD-234",
+"set": "SFD",
+"no": "234",
+"code": "SFD-234/221",
+"name": "불화의 문장",
+"nameEn": "Seal of Discord",
+"rarity": "쇼케이스",
+"type": "도구",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/234.jpg?v=1208",
+"pN": null,
+"pF": 40000,
+"src": "sfd"
+},
+{
+"id": "SFD-235",
+"set": "SFD",
+"no": "235",
+"code": "SFD-235/221",
+"name": "야스오 바람을 타는 자",
+"nameEn": "Yasuo",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/235.jpg?v=1208",
+"pN": null,
+"pF": 30000,
+"src": "sfd"
+},
+{
+"id": "SFD-235*",
+"set": "SFD",
+"no": "235*",
+"code": "SFD-235*/221",
+"name": "야스오 바람을 타는 자",
+"nameEn": "Yasuo",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/235s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-236",
+"set": "SFD",
+"no": "236",
+"code": "SFD-236/221",
+"name": "다리우스 처형자",
+"nameEn": "Darius",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/236.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-236*",
+"set": "SFD",
+"no": "236*",
+"code": "SFD-236*/221",
+"name": "다리우스 처형자",
+"nameEn": "Darius",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/236s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-237",
+"set": "SFD",
+"no": "237",
+"code": "SFD-237/221",
+"name": "카르마 정신 집중",
+"nameEn": "Karma",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/237.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-237*",
+"set": "SFD",
+"no": "237*",
+"code": "SFD-237*/221",
+"name": "카르마 정신 집중",
+"nameEn": "Karma",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/237s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-238",
+"set": "SFD",
+"no": "238",
+"code": "SFD-238/221",
+"name": "단합의 문장",
+"nameEn": "Seal of Unity",
+"rarity": "쇼케이스",
+"type": "도구",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/238.jpg?v=1208",
+"pN": null,
+"pF": 27000,
+"src": "sfd"
+},
+{
+"id": "SFD-239",
+"set": "SFD",
+"no": "239",
+"code": "SFD-239/221",
+"name": "소라카 방랑자",
+"nameEn": "Soraka",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/239.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-239*",
+"set": "SFD",
+"no": "239*",
+"code": "SFD-239*/221",
+"name": "소라카 방랑자",
+"nameEn": "Soraka",
+"rarity": "쇼케이스",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/239s.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-240",
+"set": "SFD",
+"no": "240",
+"code": "SFD-240/221",
+"name": "기계 악동",
+"nameEn": "Mechanized Menace",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/240.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-241",
+"set": "SFD",
+"no": "241",
+"code": "SFD-241/221",
+"name": "정화의 사도",
+"nameEn": "Purifier",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/241.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-242",
+"set": "SFD",
+"no": "242",
+"code": "SFD-242/221",
+"name": "화려한 처형자",
+"nameEn": "Glorious Executioner",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/242.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-243",
+"set": "SFD",
+"no": "243",
+"code": "SFD-243/221",
+"name": "공허의 복병",
+"nameEn": "Void Burrower",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"분노",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/243.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-244",
+"set": "SFD",
+"no": "244",
+"code": "SFD-244/221",
+"name": "거산의 화염",
+"nameEn": "Fire Below the Mountain",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/244.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-245",
+"set": "SFD",
+"no": "245",
+"code": "SFD-245/221",
+"name": "무기의 달인",
+"nameEn": "Grandmaster at Arms",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/245.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-246",
+"set": "SFD",
+"no": "246",
+"code": "SFD-246/221",
+"name": "칼날 무희",
+"nameEn": "Blade Dancer",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/246.jpg?v=1208",
+"pN": null,
+"pF": 90000,
+"src": "sfd"
+},
+{
+"id": "SFD-247",
+"set": "SFD",
+"no": "247",
+"code": "SFD-247/221",
+"name": "사막의 황제",
+"nameEn": "Emperor of the Sands",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"평정",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/247.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-248",
+"set": "SFD",
+"no": "248",
+"code": "SFD-248/221",
+"name": "무모한 탐험가",
+"nameEn": "Prodigal Explorer",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"정신",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/248.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-249",
+"set": "SFD",
+"no": "249",
+"code": "SFD-249/221",
+"name": "화공 남작",
+"nameEn": "Chem-Baroness",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/249.jpg?v=1208",
+"pN": null,
+"pF": 42000,
+"src": "sfd"
+},
+{
+"id": "SFD-250",
+"set": "SFD",
+"no": "250",
+"code": "SFD-250/221",
+"name": "전장의 여제",
+"nameEn": "Battle Mistress",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/250.jpg?v=1208",
+"pN": null,
+"pF": 42000,
+"src": "sfd"
+},
+{
+"id": "SFD-251",
+"set": "SFD",
+"no": "251",
+"code": "SFD-251/221",
+"name": "결투의 대가",
+"nameEn": "Grand Duelist",
+"rarity": "쇼케이스",
+"type": "레전드",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/251.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-T03",
+"set": "SFD",
+"no": "T03",
+"code": "SFD-T03",
+"name": "골드",
+"nameEn": "Gold",
+"rarity": "커먼",
+"type": "도구",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/t03.jpg?v=1208",
+"pN": 100,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R01",
+"set": "SFD",
+"no": "R01",
+"code": "SFD-R01",
+"name": "분노 룬",
+"nameEn": "Fury Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/r01.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R01a",
+"set": "SFD",
+"no": "R01a",
+"code": "SFD-R01a",
+"name": "분노 룬",
+"nameEn": "Fury Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/s/sfd/r01a.jpg?v=1208",
+"pN": null,
+"pF": 8100,
+"src": "sfd"
+},
+{
+"id": "SFD-R02",
+"set": "SFD",
+"no": "R02",
+"code": "SFD-R02",
+"name": "평정 룬",
+"nameEn": "Calm Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/r02.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R02a",
+"set": "SFD",
+"no": "R02a",
+"code": "SFD-R02a",
+"name": "평정 룬",
+"nameEn": "Calm Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/s/sfd/r02a.jpg?v=1208",
+"pN": null,
+"pF": 8100,
+"src": "sfd"
+},
+{
+"id": "SFD-R03",
+"set": "SFD",
+"no": "R03",
+"code": "SFD-R03",
+"name": "정신 룬",
+"nameEn": "Mind Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/r03.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R03a",
+"set": "SFD",
+"no": "R03a",
+"code": "SFD-R03a",
+"name": "정신 룬",
+"nameEn": "Mind Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/s/sfd/r03a.jpg?v=1208",
+"pN": null,
+"pF": 8100,
+"src": "sfd"
+},
+{
+"id": "SFD-R04",
+"set": "SFD",
+"no": "R04",
+"code": "SFD-R04",
+"name": "신체 룬",
+"nameEn": "Body Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/r04.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R04a",
+"set": "SFD",
+"no": "R04a",
+"code": "SFD-R04a",
+"name": "신체 룬",
+"nameEn": "Body Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/s/sfd/r04a.jpg?v=1208",
+"pN": null,
+"pF": 8100,
+"src": "sfd"
+},
+{
+"id": "SFD-R05",
+"set": "SFD",
+"no": "R05",
+"code": "SFD-R05",
+"name": "혼돈 룬",
+"nameEn": "Chaos Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/r05.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R05a",
+"set": "SFD",
+"no": "R05a",
+"code": "SFD-R05a",
+"name": "혼돈 룬",
+"nameEn": "Chaos Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/s/sfd/r05a.jpg?v=1208",
+"pN": null,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R06",
+"set": "SFD",
+"no": "R06",
+"code": "SFD-R06",
+"name": "질서 룬",
+"nameEn": "Order Rune",
+"rarity": "커먼",
+"type": "룬",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/r06.jpg?v=1208",
+"pN": 300,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-R06a",
+"set": "SFD",
+"no": "R06a",
+"code": "SFD-R06a",
+"name": "질서 룬",
+"nameEn": "Order Rune",
+"rarity": "쇼케이스",
+"type": "룬",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/s/sfd/r06a.jpg?v=1208",
+"pN": null,
+"pF": 8100,
+"src": "sfd"
+},
+{
+"id": "SFD-T01",
+"set": "SFD",
+"no": "T01",
+"code": "SFD-T01",
+"name": "메크",
+"nameEn": "Mech",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/t01.jpg?v=1208",
+"pN": 100,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "SFD-T02",
+"set": "SFD",
+"no": "T02",
+"code": "SFD-T02",
+"name": "모래 병사",
+"nameEn": "Sand Soldier",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"무색"
+],
+"img": "https://cardham.app/img/s/sfd/t02.jpg?v=1208",
+"pN": 100,
+"pF": null,
+"src": "sfd"
+},
+{
+"id": "OGS-001",
+"set": "OGS",
+"no": "001",
+"code": "OGS-001/024",
+"name": "애니 화염",
+"nameEn": "Annie Fiery",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/401.jpg",
+"pN": 1500,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-002",
+"set": "OGS",
+"no": "002",
+"code": "OGS-002/024",
+"name": "불의 폭풍",
+"nameEn": "Firestorm",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/402.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-003",
+"set": "OGS",
+"no": "003",
+"code": "OGS-003/024",
+"name": "소각",
+"nameEn": "Incinerate",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"분노"
+],
+"img": "https://cardham.app/img/c/403.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-004",
+"set": "OGS",
+"no": "004",
+"code": "OGS-004/024",
+"name": "마스터 이 사색",
+"nameEn": "Master Yi Meditative",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/404.jpg",
+"pN": 400,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-005",
+"set": "OGS",
+"no": "005",
+"code": "OGS-005/024",
+"name": "서풍의 현자",
+"nameEn": "Zephyr Sage",
+"rarity": "언커먼",
+"type": "유닛",
+"domain": [
+"평정"
+],
+"img": "https://cardham.app/img/c/405.jpg",
+"pN": 200,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-006",
+"set": "OGS",
+"no": "006",
+"code": "OGS-006/024",
+"name": "럭스 광명",
+"nameEn": "Lux Illuminated",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"정신"
+],
+"img": "https://cardham.app/img/c/406.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-007",
+"set": "OGS",
+"no": "007",
+"code": "OGS-007/024",
+"name": "가렌 강건",
+"nameEn": "Garen Rugged",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/407.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-008",
+"set": "OGS",
+"no": "008",
+"code": "OGS-008/024",
+"name": "신사의 결투",
+"nameEn": "Gentlemen's Duel",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/408.jpg",
+"pN": 200,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-009",
+"set": "OGS",
+"no": "009",
+"code": "OGS-009/024",
+"name": "마스터 이 연마",
+"nameEn": "Master Yi Honed",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"신체"
+],
+"img": "https://cardham.app/img/c/409.jpg",
+"pN": 1200,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-010",
+"set": "OGS",
+"no": "010",
+"code": "OGS-010/024",
+"name": "애니 고집불통",
+"nameEn": "Annie Stubborn",
+"rarity": "레어",
+"type": "유닛",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/410.jpg",
+"pN": 3500,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-011",
+"set": "OGS",
+"no": "011",
+"code": "OGS-011/024",
+"name": "점멸",
+"nameEn": "Flash",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/411.jpg",
+"pN": 7000,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-011P",
+"set": "OGS",
+"no": "011P",
+"code": "OGS-011/024 · P",
+"name": "점멸 프로모",
+"nameEn": "Flash (Promo)",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"혼돈"
+],
+"img": "https://cardham.app/img/c/411p.jpg",
+"pN": null,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-012",
+"set": "OGS",
+"no": "012",
+"code": "OGS-012/024",
+"name": "폭발하는 힘",
+"nameEn": "Blast of Power",
+"rarity": "커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/412.jpg",
+"pN": 200,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-013",
+"set": "OGS",
+"no": "013",
+"code": "OGS-013/024",
+"name": "가렌 지휘관",
+"nameEn": "Garen Commander",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/413.jpg",
+"pN": 900,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-014",
+"set": "OGS",
+"no": "014",
+"code": "OGS-014/024",
+"name": "럭스 크라운가드",
+"nameEn": "Lux Crownguard",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/414.jpg",
+"pN": 3300,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-015",
+"set": "OGS",
+"no": "015",
+"code": "OGS-015/024",
+"name": "선봉대 모집",
+"nameEn": "Recruit the Vanguard",
+"rarity": "언커먼",
+"type": "주문",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/415.jpg",
+"pN": 700,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-016",
+"set": "OGS",
+"no": "016",
+"code": "OGS-016/024",
+"name": "선봉대 수행원",
+"nameEn": "Vanguard Attendant",
+"rarity": "커먼",
+"type": "유닛",
+"domain": [
+"질서"
+],
+"img": "https://cardham.app/img/c/416.jpg",
+"pN": 200,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-017",
+"set": "OGS",
+"no": "017",
+"code": "OGS-017/024",
+"name": "애니 어둠의 아이 입문자",
+"nameEn": "Annie – Dark Child (Starter)",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/417.jpg",
+"pN": 5000,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-018",
+"set": "OGS",
+"no": "018",
+"code": "OGS-018/024",
+"name": "티버 애니",
+"nameEn": "Tibbers Annie",
+"rarity": "에픽",
+"type": "유닛",
+"domain": [
+"분노",
+"혼돈"
+],
+"img": "https://cardham.app/img/c/418.jpg",
+"pN": 400,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-019",
+"set": "OGS",
+"no": "019",
+"code": "OGS-019/024",
+"name": "마스터 이 우주 검사 입문자",
+"nameEn": "Master Yi – Wuju Bladesman (Starter)",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/c/419.jpg",
+"pN": 6000,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-020",
+"set": "OGS",
+"no": "020",
+"code": "OGS-020/024",
+"name": "최후의 전사 이",
+"nameEn": "Highlander Yi",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"평정",
+"신체"
+],
+"img": "https://cardham.app/img/c/420.jpg",
+"pN": 800,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-021",
+"set": "OGS",
+"no": "021",
+"code": "OGS-021/024",
+"name": "럭스 광명의 소녀 입문자",
+"nameEn": "Lux – Lady of Luminosity (Starter)",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/c/421.jpg",
+"pN": 4000,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-022",
+"set": "OGS",
+"no": "022",
+"code": "OGS-022/024",
+"name": "최후의 섬광 럭스",
+"nameEn": "Final Spark Lux",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/c/422.jpg",
+"pN": 900,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-023",
+"set": "OGS",
+"no": "023",
+"code": "OGS-023/024",
+"name": "가렌 데마시아의 힘 입문자",
+"nameEn": "Garen – Might of Demacia (Starter)",
+"rarity": "레어",
+"type": "레전드",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/c/423.jpg",
+"pN": 900,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "OGS-024",
+"set": "OGS",
+"no": "024",
+"code": "OGS-024/024",
+"name": "결정타 가렌",
+"nameEn": "Decisive Strike Garen",
+"rarity": "에픽",
+"type": "주문",
+"domain": [
+"신체",
+"질서"
+],
+"img": "https://cardham.app/img/c/424.jpg",
+"pN": 300,
+"pF": null,
+"src": "ogs"
+},
+{
+"id": "KDA-001",
+"set": "KDA",
+"no": "KDA-001",
+"code": "KDA-001",
+"name": "쿠튀르 아리",
+"nameEn": "Ahri – Nine-Tailed Fox",
+"rarity": "쿠튀르",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/intl/kda-001.jpg",
+"pN": null,
+"pF": 90000,
+"src": "extra"
+},
+{
+"id": "KDA-004",
+"set": "KDA",
+"no": "KDA-004",
+"code": "KDA-004",
+"name": "쿠튀르 아칼리",
+"nameEn": "Akali – Rogue Assassin",
+"rarity": "쿠튀르",
+"type": "레전드",
+"domain": [
+"분노",
+"평정"
+],
+"img": "https://cardham.app/img/intl/kda-004.jpg",
+"pN": null,
+"pF": 85000,
+"src": "extra"
+},
+{
+"id": "KDA-003",
+"set": "KDA",
+"no": "KDA-003",
+"code": "KDA-003",
+"name": "쿠튀르 카이사",
+"nameEn": "Kai'Sa – Daughter of the Void",
+"rarity": "쿠튀르",
+"type": "레전드",
+"domain": [
+"분노",
+"정신"
+],
+"img": "https://cardham.app/img/intl/kda-003.jpg",
+"pN": null,
+"pF": 80000,
+"src": "extra"
+},
+{
+"id": "KDA-002",
+"set": "KDA",
+"no": "KDA-002",
+"code": "KDA-002",
+"name": "쿠튀르 이블린",
+"nameEn": "Evelynn – Agony's Embrace",
+"rarity": "쿠튀르",
+"type": "레전드",
+"domain": [
+"신체",
+"혼돈"
+],
+"img": "https://cardham.app/img/intl/kda-002.jpg",
+"pN": null,
+"pF": 70000,
+"src": "extra"
+},
+{
+"id": "KDA-005",
+"set": "KDA",
+"no": "KDA-005",
+"code": "KDA-005",
+"name": "쿠튀르 전장 (꽉 찬 원형극장)",
+"nameEn": "Packed Amphitheater (battlefield)",
+"rarity": "쿠튀르",
+"type": "전장",
+"domain": [],
+"img": "https://cardham.app/img/intl/kda-005.jpg",
+"pN": null,
+"pF": 25000,
+"src": "extra"
+},
+{
+"id": "BRG-303a-9",
+"set": "BRG",
+"no": "BRG-303a-9",
+"code": "BRG-303a-9",
+"name": "한복 아리 구미호 오버넘버 · BRG 9",
+"nameEn": "Ahri, Nine-Tailed Fox · Hanbok overnumber · BRG 9",
+"rarity": "등급",
+"type": "레전드",
+"domain": [
+"평정",
+"정신"
+],
+"img": "https://cardham.app/img/intl/brg-303a-9.jpg",
+"pN": null,
+"pF": 990000,
+"src": "extra"
+},
+{
+"id": "BRG-308s-9",
+"set": "BRG",
+"no": "BRG-308s-9",
+"code": "BRG-308s-9",
+"name": "빅토르 아케인의 전령관 시그니처 · BRG 9",
+"nameEn": "Viktor, Herald of the Arcane · Signature · BRG 9",
+"rarity": "등급",
+"type": "레전드",
+"domain": [
+"정신",
+"질서"
+],
+"img": "https://cardham.app/img/intl/brg-308s-9.jpg",
+"pN": null,
+"pF": 290000,
+"src": "extra"
+}
+]

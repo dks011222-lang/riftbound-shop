@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>0가보자0의 리프트바운드 판매창</title>
+<meta name="description" content="리프트바운드 카드 싱글 판매 — 오리진·스피릿포지드·증명의 전장·쿠튀르·등급 카드, 노말/포일 가격과 주문서">
+<meta name="theme-color" content="#12101c">
+<style>
+  :root{
+    --paper:#f2ece1;
+    --paper-2:#e8e0d1;
+    --card:#fffdf7;
+    --ink:#16141f;
+    --muted:#6d6878;
+    --line:#dcd3c2;
+    --accent:#5b3df5;
+    --accent-ink:#fff;
+    --gold:#b8860b;
+    --gold-soft:#f6e7b4;
+    --ok:#0b7a53;
+    --warn:#a3541f;
+    --tile-shadow:0 1px 0 rgba(22,20,31,.06), 0 10px 22px -14px rgba(22,20,31,.4);
+    --display:"Black Han Sans", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    --sans:"Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0d0b15;
+      --paper-2:#15121f;
+      --card:#181527;
+      --ink:#f3f0ea;
+      --muted:#9c97ad;
+      --line:#2a2438;
+      --accent:#8f7bff;
+      --accent-ink:#0d0b15;
+      --gold:#e8c063;
+      --gold-soft:#3a2f14;
+      --ok:#43d39b;
+      --warn:#f0a86a;
+      --tile-shadow:0 1px 0 rgba(255,255,255,.04), 0 14px 26px -18px rgba(0,0,0,.9);
+    }
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{
+    background:
+      radial-gradient(120% 60% at 50% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%),
+      var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    line-height:1.45;
+    padding-bottom:calc(104px + env(safe-area-inset-bottom));
+    -webkit-text-size-adjust:100%;
+  }
+  .mono{font-family:var(--mono); font-variant-numeric:tabular-nums}
+  button{font:inherit; color:inherit; cursor:pointer}
+  a{color:inherit}
+
+  /* ---------- 간판 ---------- */
+  .sign{position:relative; overflow:hidden; border-bottom:1px solid var(--line)}
+  .sign::before{
+    content:""; position:absolute; inset:0;
+    background:repeating-linear-gradient(115deg,
+      color-mix(in srgb, var(--accent) 9%, transparent) 0 2px, transparent 2px 14px);
+    opacity:.9; pointer-events:none;
+  }
+  .sign-in{position:relative; max-width:1080px; margin:0 auto; padding:22px 16px 18px}
+  .kicker{
+    margin:0 0 6px; font-family:var(--mono); font-size:11px; letter-spacing:.22em;
+    text-transform:uppercase; color:var(--muted)
+  }
+  h1{
+    margin:0; font-family:var(--display); font-weight:400;
+    font-size:clamp(27px, 8.4vw, 44px); line-height:1.1; letter-spacing:-.01em;
+  }
+  h1 em{font-style:normal; color:var(--accent)}
+  .shopstats{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .stat{
+    display:flex; align-items:baseline; gap:6px;
+    padding:7px 11px; border:1px solid var(--line); border-radius:999px;
+    background:color-mix(in srgb, var(--card) 70%, transparent);
+    font-size:12px; color:var(--muted)
+  }
+  .stat b{font-family:var(--mono); font-size:14px; color:var(--ink)}
+
+  /* ---------- 안내 띠 ---------- */
+  .banner{
+    position:relative; z-index:1;
+    display:flex; gap:9px; align-items:flex-start;
+    margin:12px 16px 0; padding:11px 13px;
+    border:1px solid color-mix(in srgb, var(--gold) 55%, var(--line));
+    border-radius:12px;
+    background:color-mix(in srgb, var(--gold-soft) 65%, var(--card));
+    color:var(--ink); font-size:12.5px; line-height:1.5;
+  }
+  .banner b{color:var(--gold)}
+  .banner p{margin:0}
+  @media (min-width:760px){ .banner{max-width:1048px; margin-left:auto; margin-right:auto} }
+
+  /* ---------- 배송 규칙 ---------- */
+  .rules{
+    display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px;
+    scrollbar-width:none
+  }
+  .rules::-webkit-scrollbar{display:none}
+  .rules div{
+    flex:0 0 auto; padding:8px 12px; border-radius:11px;
+    background:var(--paper-2); border:1px solid var(--line);
+    font-size:11.5px; color:var(--muted); white-space:nowrap
+  }
+  .rules b{color:var(--ink); font-weight:700}
+  @media (min-width:760px){ .rules{max-width:1080px; margin:0 auto} }
+
+  /* ---------- 도구 모음 ---------- */
+  .toolbar{position:sticky; top:0; z-index:30; padding:10px 0 8px; background:color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .toolbar-in{max-width:1080px; margin:0 auto; padding:0 16px; display:grid; gap:8px; min-width:0}
+  .searchrow{display:flex; gap:8px; align-items:center; min-width:0}
+  .search{
+    flex:1 1 auto; min-width:0; display:flex; align-items:center; gap:8px;
+    padding:0 12px; height:42px; border-radius:12px;
+    background:var(--card); border:1px solid var(--line)
+  }
+  .search svg{flex:0 0 auto; opacity:.5}
+  .search input{flex:1 1 auto; min-width:0; border:0; background:transparent; color:var(--ink); font-size:15px; outline:none; padding:0}
+  .search input::placeholder{color:var(--muted)}
+  .clear{border:0; background:var(--paper-2); border-radius:9px; width:26px; height:26px; flex:0 0 auto; display:none; place-items:center; font-size:13px}
+  .search.has .clear{display:grid}
+
+  .tabs{display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; scrollbar-width:none; min-width:0}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:0 0 auto; border:1px solid var(--line); background:var(--card);
+    padding:8px 13px; border-radius:999px; font-size:13px; color:var(--muted); font-weight:600;
+    transition:transform .12s ease, background .15s, color .15s, border-color .15s
+  }
+  .tab:active{transform:scale(.96)}
+  .tab small{font-family:var(--mono); font-size:10.5px; opacity:.65; margin-left:4px}
+  .tab.on{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+
+  .filters{display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; min-width:0}
+  .filters::-webkit-scrollbar{display:none}
+  .filters select{
+    flex:0 0 auto; appearance:none; padding:7px 26px 7px 11px; border-radius:10px;
+    border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:12px; font-weight:600;
+    background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+    background-position:calc(100% - 14px) 53%, calc(100% - 9px) 53%;
+    background-size:5px 5px, 5px 5px; background-repeat:no-repeat
+  }
+  .filters select.on{border-color:var(--accent); color:var(--accent)}
+
+  /* ---------- 카드 그리드 ---------- */
+  main{max-width:1080px; margin:0 auto; padding:14px 16px 0}
+  .count{font-size:12px; color:var(--muted); margin:0 0 10px}
+  .count b{font-family:var(--mono); color:var(--ink)}
+  .grid{display:grid; gap:10px; grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (min-width:560px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (min-width:820px){ .grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px} }
+  @media (min-width:1040px){ .grid{grid-template-columns:repeat(5,minmax(0,1fr))} }
+
+  .tile{
+    display:flex; flex-direction:column; min-width:0;
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    overflow:hidden; box-shadow:var(--tile-shadow);
+  }
+  .art{
+    position:relative; display:block; width:100%; border:0; padding:0;
+    aspect-ratio:5/7; background:var(--paper-2); overflow:hidden;
+  }
+  .art img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .25s ease
+  }
+  .art:active img{transform:scale(1.03)}
+  .art .ph{
+    position:absolute; inset:0; display:none; flex-direction:column; justify-content:center;
+    align-items:center; gap:6px; padding:10px; text-align:center;
+    background:linear-gradient(150deg, color-mix(in srgb, var(--accent) 30%, var(--paper-2)), var(--paper-2) 65%);
+    color:var(--ink)
+  }
+  .art.noimg img{display:none}
+  .art.noimg .ph{display:flex}
+  .ph b{font-family:var(--mono); font-size:12px; opacity:.8}
+  .ph i{font-style:normal; font-size:12px; font-weight:700; line-height:1.3; opacity:.95}
+  .ph span{font-size:10.5px; color:var(--muted)}
+
+  .no-badge{
+    position:absolute; left:7px; bottom:7px; z-index:2;
+    padding:3px 6px; border-radius:6px; font-family:var(--mono); font-size:10px;
+    background:rgba(12,10,18,.72); color:#fff; backdrop-filter:blur(4px);
+    letter-spacing:.02em
+  }
+  .rar-badge{
+    position:absolute; right:7px; top:7px; z-index:2;
+    padding:3px 7px; border-radius:999px; font-size:10px; font-weight:800; letter-spacing:.01em;
+    background:rgba(255,255,255,.9); color:#1b1726
+  }
+  .rar-badge[data-r="에픽"]{background:#f0c14b; color:#2a1d00}
+  .rar-badge[data-r="레어"]{background:#bfe1ff; color:#0b2d4a}
+  .rar-badge[data-r="언커먼"]{background:#d3f2d8; color:#0d3519}
+  .rar-badge[data-r="쇼케이스"]{background:linear-gradient(100deg,#ffd9f2,#d9e6ff 60%,#fff3c9); color:#3c1240}
+  .rar-badge[data-r="쿠튀르"]{background:#1b1726; color:#f7d9ff}
+  .rar-badge[data-r="등급"]{background:#2b2b2b; color:#ffd97a}
+
+  .body{padding:8px 9px 9px; display:flex; flex-direction:column; gap:6px; min-width:0}
+  .body h3{
+    margin:0; font-size:12.5px; font-weight:800; line-height:1.3; letter-spacing:-.01em;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.6em
+  }
+  .meta{margin:0; font-size:10.5px; color:var(--muted); display:flex; gap:4px; flex-wrap:wrap}
+  .meta i{font-style:normal; padding:1px 5px; border-radius:5px; background:var(--paper-2)}
+
+  .buy{display:grid; gap:4px; margin-top:auto}
+  .pbtn{
+    display:flex; align-items:center; justify-content:space-between; gap:4px;
+    border:1px solid var(--line); background:var(--paper-2); border-radius:9px;
+    padding:6px 8px; font-size:11px; font-weight:700; color:var(--ink);
+    transition:transform .1s ease, background .15s, border-color .15s
+  }
+  .pbtn span{color:var(--muted); font-weight:600}
+  .pbtn b{font-family:var(--mono); font-size:11.5px}
+  .pbtn:active{transform:scale(.97)}
+  .pbtn.on{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, var(--card))}
+  .pbtn.on span{color:var(--accent)}
+  .pbtn.off{opacity:.45; cursor:default; background:transparent}
+  .pbtn .n{
+    display:none; min-width:16px; height:16px; padding:0 4px; border-radius:999px;
+    background:var(--accent); color:var(--accent-ink); font-family:var(--mono); font-size:10px;
+    line-height:16px; text-align:center
+  }
+  .pbtn.on .n{display:inline-block}
+
+  .more-wrap{max-width:1080px; margin:16px auto 0; padding:0 16px}
+  .more{
+    width:100%; height:46px; border-radius:12px; border:1px dashed var(--line);
+    background:transparent; color:var(--muted); font-weight:700; font-size:13px
+  }
+  .empty{text-align:center; padding:40px 10px; color:var(--muted); font-size:13px}
+  .empty b{display:block; color:var(--ink); font-size:15px; margin-bottom:6px}
+
+  footer{max-width:1080px; margin:26px auto 0; padding:0 16px 8px; font-size:11px; color:var(--muted); line-height:1.7}
+  footer b{color:var(--ink)}
+
+  /* ---------- 장바구니 바 ---------- */
+  .cartbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:40;
+    padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+    background:color-mix(in srgb, var(--card) 94%, transparent);
+    border-top:1px solid var(--line); backdrop-filter:blur(12px);
+    display:flex; gap:10px; align-items:center;
+    box-shadow:0 -10px 30px -20px rgba(0,0,0,.6)
+  }
+  .cartbar-in{max-width:1080px; margin:0 auto; width:100%; display:flex; gap:10px; align-items:center}
+  .cartsum{flex:1 1 auto; min-width:0}
+  .cartsum .l1{font-size:11px; color:var(--muted)}
+  .cartsum .l2{font-family:var(--mono); font-size:17px; font-weight:700}
+  .go{
+    flex:0 0 auto; border:0; border-radius:12px; padding:12px 16px;
+    background:var(--accent); color:var(--accent-ink); font-weight:800; font-size:13.5px
+  }
+  .go:disabled{background:var(--paper-2); color:var(--muted)}
+
+  /* ---------- 시트 ---------- */
+  .sheet{
+    position:fixed; inset:0; z-index:60; display:none; align-items:flex-end; justify-content:center;
+    background:rgba(10,8,16,.55); backdrop-filter:blur(3px)
+  }
+  .sheet.open{display:flex}
+  .sheet-in{
+    width:100%; max-width:560px; max-height:88vh; overflow-y:auto;
+    background:var(--card); border-radius:18px 18px 0 0; padding:14px 14px calc(16px + env(safe-area-inset-bottom));
+    border-top:1px solid var(--line); animation:up .22s ease
+  }
+  @keyframes up{from{transform:translateY(18px); opacity:.6} to{transform:none; opacity:1}}
+  .sheet-head{display:flex; align-items:center; justify-content:space-between; margin-bottom:10px}
+  .sheet-head h2{margin:0; font-size:16px}
+  .x{border:0; background:var(--paper-2); width:30px; height:30px; border-radius:999px; font-size:15px}
+  .lines{display:grid; gap:6px; margin-bottom:12px}
+  .line{
+    display:flex; gap:8px; align-items:center; padding:8px 9px; border-radius:11px;
+    background:var(--paper-2); font-size:12px
+  }
+  .line .ln{flex:1 1 auto; min-width:0}
+  .line .ln b{display:block; font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .line .ln span{color:var(--muted); font-family:var(--mono); font-size:10.5px}
+  .step{display:flex; align-items:center; gap:0; border:1px solid var(--line); border-radius:9px; overflow:hidden; background:var(--card)}
+  .step button{width:26px; height:26px; border:0; background:transparent; font-size:14px; font-weight:700}
+  .step b{min-width:20px; text-align:center; font-family:var(--mono); font-size:12px}
+  .line .sub{font-family:var(--mono); font-size:11.5px; font-weight:700; min-width:56px; text-align:right}
+  .ship{display:grid; gap:5px; margin-bottom:12px}
+  .ship label{
+    display:flex; align-items:center; justify-content:space-between; gap:8px;
+    padding:9px 10px; border:1px solid var(--line); border-radius:10px; font-size:12.5px; cursor:pointer
+  }
+  .ship label:has(input:checked){border-color:var(--accent); background:color-mix(in srgb, var(--accent) 8%, var(--card))}
+  .ship input{margin:0 8px 0 0; accent-color:var(--accent)}
+  .ship em{font-style:normal; font-family:var(--mono); font-size:12px; font-weight:700}
+  .hint{font-size:11.5px; font-weight:700; color:var(--ok); margin:0 0 6px}
+  .sum{border-top:1px dashed var(--line); padding-top:9px; margin-bottom:12px; display:grid; gap:3px; font-size:12.5px}
+  .sum div{display:flex; justify-content:space-between}
+  .sum .total{font-size:15px; font-weight:800; margin-top:3px; color:var(--accent)}
+  .acts{display:grid; gap:7px}
+  .btn{
+    width:100%; border:0; border-radius:12px; padding:12px; font-size:13.5px; font-weight:800;
+    text-align:center; text-decoration:none; display:block
+  }
+  .btn-a{background:var(--accent); color:var(--accent-ink)}
+  .btn-b{background:var(--paper-2); color:var(--ink)}
+  .btn-k{background:#fee500; color:#191919}
+  .btn-c{background:transparent; color:var(--muted); font-weight:700; font-size:12px}
+  details.txt{margin-top:8px; font-size:11.5px; color:var(--muted)}
+  details.txt summary{cursor:pointer; font-weight:700}
+  details.txt pre{
+    margin:8px 0 0; padding:10px; background:var(--paper-2); border-radius:10px;
+    white-space:pre-wrap; word-break:break-word; color:var(--ink); font-size:11.5px;
+    user-select:text; -webkit-user-select:text; font-family:var(--mono)
+  }
+
+  /* ---------- 라이트박스 ---------- */
+  .lightbox{position:fixed; inset:0; z-index:70; display:none; padding:20px; background:rgba(8,6,12,.82); backdrop-filter:blur(6px)}
+  .lightbox.open{display:grid; place-items:center}
+  .lightbox img{max-width:100%; max-height:80vh; border-radius:12px; box-shadow:0 30px 60px -20px #000}
+  .lightbox .cap{color:#fff; font-size:12px; text-align:center; margin-top:10px; opacity:.85}
+  .lbx{position:absolute; top:calc(12px + env(safe-area-inset-top)); right:14px; border:0; width:34px; height:34px; border-radius:999px; background:rgba(255,255,255,.16); color:#fff; font-size:16px}
+
+  .toast{
+    position:fixed; left:50%; bottom:calc(88px + env(safe-area-inset-bottom)); transform:translate(-50%,10px);
+    background:#17131f; color:#fff; padding:9px 15px; border-radius:999px; font-size:12.5px; font-weight:700;
+    opacity:0; pointer-events:none; transition:opacity .18s, transform .18s; z-index:80; max-width:88vw; text-align:center
+  }
+  .toast.show{opacity:1; transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="sign">
+  <div class="sign-in">
+    <p class="kicker">Riftbound Singles · 0가보자0</p>
+    <h1>0가보자0의<br><em>리프트바운드</em> 판매창</h1>
+    <div class="shopstats">
+      <div class="stat">판매 카드 <b id="stKinds">0</b>종</div>
+      <div class="stat">세트 <b id="stSets">0</b>개</div>
+      <div class="stat">기준 <b>2026-12-15</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="banner">
+  <span>🧪</span>
+  <p><b>테스트 모드</b> — cardham.app에 올라온 카드 종류·가격(노말/포일)을 전부 옮겨 왔습니다. 실재고는 아직 반영 전이라 종류당 최대 3장까지 담아 볼 수 있어요. 주문서·배송비 계산을 미리 확인해 보세요.</p>
+</div>
+
+<div class="rules">
+  <div><b>반값택배·준등기</b> 3만원↑ 무료 / 미만 2,000원</div>
+  <div><b>일반택배</b> 5만원↑ 무료 / 미만 4,000원</div>
+  <div><b>직거래</b> 0원</div>
+  <div><b>주문 방법</b> 담기 → 장바구니 → 주문서 이미지/텍스트 → 카톡 전송</div>
+</div>
+
+<div class="toolbar">
+  <div class="toolbar-in">
+    <div class="searchrow">
+      <label class="search" id="searchWrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="카드 이름 · 번호 (예: 아리, SFD-039, 029a)">
+        <button class="clear" id="qClear" aria-label="검색 지우기">✕</button>
+      </label>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="filters">
+      <select id="fRar" aria-label="레어도"><option value="">레어도 전체</option></select>
+      <select id="fType" aria-label="타입"><option value="">타입 전체</option></select>
+      <select id="fSort" aria-label="정렬">
+        <option value="no">번호순</option>
+        <option value="priceAsc">가격 낮은순</option>
+        <option value="priceDesc">가격 높은순</option>
+        <option value="name">이름순</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<main>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+  <div id="emptyBox"></div>
+</main>
+
+<div class="more-wrap" id="moreWrap" hidden>
+  <button class="more" id="moreBtn">더 보기</button>
+</div>
+
+<footer>
+  <b>0가보자0</b> · 리프트바운드 싱글 카드 판매<br>
+  카드 목록·가격 기준: cardham.app (2026-12-15) · 카드 이미지는 cardham.app에서 불러옵니다.<br>
+  문의·주문: 카카오톡 오픈채팅 <span class="mono">open.kakao.com/o/sr3Zvu1i</span>
+</footer>
+
+<div class="cartbar">
+  <div class="cartbar-in">
+    <div class="cartsum">
+      <div class="l1">담은 카드 <b id="barCount" class="mono">0</b>장</div>
+      <div class="l2" id="barTotal">0원</div>
+    </div>
+    <button class="go" id="openCart" disabled>장바구니 · 주문서</button>
+  </div>
+</div>
+
+<div class="sheet" id="cartSheet">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <h2>🧾 주문서 확인</h2>
+      <button class="x" id="closeCart" aria-label="닫기">✕</button>
+    </div>
+    <div class="lines" id="cartLines"></div>
+
+    <div class="ship" id="shipBox">
+      <label><span><input type="radio" name="ship" value="half" checked>GS25 반값택배 (3만원↑ 무료)</span><em id="feeHalf">2,000원</em></label>
+      <label><span><input type="radio" name="ship" value="semi">준등기 (3만원↑ 무료)</span><em id="feeSemi">2,000원</em></label>
+      <label><span><input type="radio" name="ship" value="parcel">일반택배 (5만원↑ 무료)</span><em id="feeParcel">4,000원</em></label>
+      <label><span><input type="radio" name="ship" value="direct">직거래 (장소·시간 협의)</span><em>0원</em></label>
+    </div>
+
+    <p class="hint" id="freeHint"></p>
+    <div class="sum">
+      <div><span>카드 합계</span><b class="mono" id="sumCards">0원</b></div>
+      <div><span>배송비</span><b class="mono" id="sumShip">0원</b></div>
+      <div class="total"><span>받으실 금액</span><b class="mono" id="sumFinal">0원</b></div>
+    </div>
+
+    <div class="acts">
+      <button class="btn btn-a" id="receiptBtn">🖼️ 주문서 이미지(PNG) 저장</button>
+      <a class="btn btn-k" href="https://open.kakao.com/o/sr3Zvu1i" target="_blank" rel="noopener">0가보자0 카드구매 채팅방 열기</a>
+      <button class="btn btn-b" id="clearBtn">장바구니 비우기</button>
+    </div>
+
+    <details class="txt">
+      <summary>📋 주문서 텍스트 (길게 눌러 복사)</summary>
+      <pre id="orderTextPreview"></pre>
+    </details>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="lbx" id="lbClose" aria-label="닫기">✕</button>
+  <div>
+    <img id="lbImg" alt="">
+    <div class="cap" id="lbCap"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* 카드 데이터 (cardham.app 2026-12-15 기준 · build_page.py가 채웁니다) */
+const RAW = /*__CARD_DATA__*/null;
+const TEST_STOCK = 3;
+
+const SETS = [
+  ["ALL", "전체"],
+  ["OGN", "오리진"],
+  ["SFD", "스피릿포지드"],
+  ["OGS", "증명의 전장"],
+  ["EX",  "쿠튀르·등급"]
+];
+const SETNAME = {OGN:"오리진", SFD:"스피릿포지드", OGS:"증명의 전장", KDA:"쿠튀르", BRG:"등급 카드"};
+const ORD = {OGN:0, SFD:1, OGS:2, KDA:3, BRG:4};
+
+const fmt = n => Number(n).toLocaleString("ko-KR") + "원";
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));
+const pkey = (id, t) => id + "|" + t;
+
+const CARDS = RAW.map(c => ({
+  ...c,
+  _q: (c.n + " " + c.c + " " + c.e).toLowerCase().replace(/\s+/g, ""),
+  _pr: Math.min(c.pn || Infinity, c.pf || Infinity)
+}));
+
+let state = { set: "ALL", q: "", rar: "", type: "", sort: "no", limit: 72 };
+let view = [];
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem("rb_cart") || "{}") || {}; } catch (e) { cart = {}; }
+
+const $ = id => document.getElementById(id);
+const grid = $("grid");
+
+/* ---------- 상단 통계 ---------- */
+(function stats(){
+  const sellable = CARDS.filter(c => c.pn || c.pf).length;
+  $("stKinds").textContent = sellable.toLocaleString("ko-KR");
+  $("stSets").textContent = new Set(CARDS.map(c => c.s)).size;
+})();
+
+/* ---------- 탭 ---------- */
+(function buildTabs(){
+  const box = $("tabs");
+  SETS.forEach(([k, label]) => {
+    const n = k === "ALL" ? CARDS.length : CARDS.filter(c => (k === "EX" ? (c.s === "KDA" || c.s === "BRG") : c.s === k)).length;
+    const b = document.createElement("button");
+    b.className = "tab" + (k === state.set ? " on" : "");
+    b.dataset.set = k;
+    b.innerHTML = label + '<small>' + n + '</small>';
+    b.onclick = () => {
+      state.set = k; state.limit = 72;
+      [...box.children].forEach(x => x.classList.toggle("on", x.dataset.set === k));
+      render();
+      window.scrollTo({ top: Math.max(0, document.querySelector(".toolbar").offsetTop - 2), behavior: "smooth" });
+    };
+    box.appendChild(b);
+  });
+})();
+
+/* ---------- 필터 셀렉트 ---------- */
+(function buildSelects(){
+  const rar = [...new Set(CARDS.map(c => c.r))].filter(Boolean);
+  const orderRar = ["커먼","언커먼","레어","에픽","쇼케이스","쿠튀르","등급"];
+  rar.sort((a,b) => (orderRar.indexOf(a)+1||99) - (orderRar.indexOf(b)+1||99));
+  rar.forEach(r => $("fRar").insertAdjacentHTML("beforeend", '<option value="' + esc(r) + '">' + esc(r) + '</option>'));
+  const types = [...new Set(CARDS.map(c => c.t))].filter(Boolean);
+  const orderType = ["유닛","주문","도구","전장","룬","레전드","기타"];
+  types.sort((a,b) => (orderType.indexOf(a)+1||99) - (orderType.indexOf(b)+1||99));
+  types.forEach(t => $("fType").insertAdjacentHTML("beforeend", '<option value="' + esc(t) + '">' + esc(t) + '</option>'));
+  $("fRar").onchange = e => { state.rar = e.target.value; state.limit = 72; e.target.classList.toggle("on", !!e.target.value); render(); };
+  $("fType").onchange = e => { state.type = e.target.value; state.limit = 72; e.target.classList.toggle("on", !!e.target.value); render(); };
+  $("fSort").onchange = e => { state.sort = e.target.value; render(); };
+})();
+
+/* ---------- 검색 ---------- */
+let qTimer = null;
+$("q").addEventListener("input", e => {
+  const v = e.target.value;
+  $("searchWrap").classList.toggle("has", !!v);
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => { state.q = v.trim().toLowerCase().replace(/\s+/g, ""); state.limit = 72; render(); }, 110);
+});
+$("qClear").onclick = () => { $("q").value = ""; $("searchWrap").classList.remove("has"); state.q = ""; state.limit = 72; render(); $("q").focus(); };
+
+/* ---------- 필터/정렬 ---------- */
+function filtered(){
+  const list = CARDS.filter(c => {
+    if (state.set === "EX") { if (c.s !== "KDA" && c.s !== "BRG") return false; }
+    else if (state.set !== "ALL" && c.s !== state.set) return false;
+    if (state.rar && c.r !== state.rar) return false;
+    if (state.type && c.t !== state.type) return false;
+    if (state.q && !c._q.includes(state.q)) return false;
+    return true;
+  });
+  const num = c => parseInt(String(c.c).replace(/[^0-9].*$/, ""), 10) || 0;
+  const suffix = c => String(c.c).includes("*") ? 1 : 0;
+  const sorters = {
+    no: (a,b) => (ORD[a.s]-ORD[b.s]) || (num(a)-num(b)) || (suffix(a)-suffix(b)),
+    priceAsc: (a,b) => (a._pr - b._pr) || (ORD[a.s]-ORD[b.s]) || (num(a)-num(b)),
+    priceDesc: (a,b) => ((b.pn||b.pf||0) - (a.pn||a.pf||0)) || (ORD[a.s]-ORD[b.s]),
+    name: (a,b) => a.n.localeCompare(b.n, "ko")
+  };
+  return list.sort(sorters[state.sort] || sorters.no);
+}
+
+/* ---------- 타일 ---------- */
+function tile(c){
+  const nQ = cart[pkey(c.id,"N")] || 0, fQ = cart[pkey(c.id,"F")] || 0;
+  const pbtn = (t, price, qty) => {
+    if (!price) {
+      return '<button class="pbtn off" disabled><span>' + (t === "N" ? "노말" : "포일") + '</span><b>—</b></button>';
+    }
+    return '<button class="pbtn' + (qty ? " on" : "") + '" data-add="' + esc(c.id) + '" data-t="' + t + '">'
+      + '<span>' + (t === "N" ? "노말" : "포일") + '<i class="n">' + (qty || "") + '</i></span>'
+      + '<b>' + fmt(price) + '</b></button>';
+  };
+  return '<article class="tile">'
+    + '<button class="art" data-img="' + esc(c.i) + '" data-cap="' + esc(c.c + " · " + c.n) + '" aria-label="' + esc(c.n) + ' 크게 보기">'
+    +   '<img loading="lazy" decoding="async" src="' + esc(c.i) + '" alt="' + esc(c.n) + '">'
+    +   '<span class="ph"><b>' + esc(c.c) + '</b><i>' + esc(c.n) + '</i><span>' + esc(SETNAME[c.s] || c.s) + '</span></span>'
+    +   '<span class="no-badge">' + esc(c.c) + '</span>'
+    +   '<span class="rar-badge" data-r="' + esc(c.r) + '">' + esc(c.r) + '</span>'
+    + '</button>'
+    + '<div class="body">'
+    +   '<h3>' + esc(c.n) + '</h3>'
+    +   '<p class="meta"><i>' + esc(c.t) + '</i>' + (c.d ? '<i>' + esc(c.d) + '</i>' : '') + '</p>'
+    +   '<div class="buy">' + pbtn("N", c.pn, nQ) + pbtn("F", c.pf, fQ) + '</div>'
+    + '</div>'
+    + '</article>';
+}
+
+function render(){
+  view = filtered();
+  grid.innerHTML = view.slice(0, state.limit).map(tile).join("");
+  bindImages();
+  const shown = Math.min(state.limit, view.length);
+  $("count").innerHTML = '카드 <b>' + view.length.toLocaleString("ko-KR") + '</b>종 중 <b>' + shown + '</b>종 표시 · 노말/포일 버튼을 눌러 담으세요';
+  $("emptyBox").innerHTML = view.length ? "" : '<div class="empty"><b>찾는 카드가 없어요</b>이름이나 번호를 다르게 입력하거나 필터를 풀어 보세요.</div>';
+  $("moreWrap").hidden = shown >= view.length;
+  $("moreBtn").textContent = "더 보기 (" + (view.length - shown).toLocaleString("ko-KR") + "종 남음)";
+  renderBar();
+}
+
+function bindImages(){
+  grid.querySelectorAll(".art img").forEach(img => {
+    if (img.dataset.b) return;
+    img.dataset.b = "1";
+    const fail = () => img.closest(".art").classList.add("noimg");
+    img.addEventListener("error", fail);
+    if (img.complete && img.naturalWidth === 0) fail();
+  });
+}
+
+$("moreBtn").onclick = () => { state.limit += 96; render(); };
+
+/* ---------- 담기 ---------- */
+grid.addEventListener("click", e => {
+  const add = e.target.closest("[data-add]");
+  if (add) { addCard(add.dataset.add, add.dataset.t); return; }
+  const art = e.target.closest(".art");
+  if (art) openLightbox(art.dataset.img, art.dataset.cap);
+});
+
+function capOf(c){ return TEST_STOCK; }
+
+function addCard(id, t){
+  const c = CARDS.find(x => x.id === id);
+  if (!c) return;
+  const price = t === "N" ? c.pn : c.pf;
+  if (!price) { toast("이 인쇄는 판매 목록에 없어요"); return; }
+  const k = pkey(id, t);
+  const next = (cart[k] || 0) + 1;
+  if (next > capOf(c)) { toast("테스트 모드에서는 종류당 " + capOf(c) + "장까지 담을 수 있어요"); return; }
+  cart[k] = next;
+  saveCart();
+  toast(c.n + " · " + (t === "N" ? "노말" : "포일") + " 담았어요");
+  refreshTile(id);
+  renderBar();
+  if ($("cartSheet").classList.contains("open")) renderCart();
+}
+
+function refreshTile(id){
+  const c = CARDS.find(x => x.id === id);
+  const el = [...grid.querySelectorAll("[data-add]")].find(b => b.dataset.add === id);
+  if (!el || !c) return;
+  const art = el.closest(".tile");
+  if (art) art.outerHTML = tile(c);
+  bindImages();
+}
+
+function setQty(id, t, q){
+  const c = CARDS.find(x => x.id === id);
+  const k = pkey(id, t);
+  if (q <= 0) delete cart[k];
+  else if (q > capOf(c)) { toast("테스트 모드에서는 종류당 " + capOf(c) + "장까지 담을 수 있어요"); return; }
+  else cart[k] = q;
+  saveCart();
+  refreshTile(id);
+  renderBar();
+  renderCart();
+}
+
+function saveCart(){
+  try { localStorage.setItem("rb_cart", JSON.stringify(cart)); } catch (e) {}
+  if (Object.keys(cart).length === 0) { try { localStorage.removeItem("rb_cart"); } catch (e) {} }
+}
+
+/* ---------- 합계 ---------- */
+function totals(){
+  let count = 0, cards = 0, rows = [];
+  for (const [k, q] of Object.entries(cart)) {
+    const [id, t] = k.split("|");
+    const c = CARDS.find(x => x.id === id);
+    if (!c || !q) continue;
+    const price = t === "N" ? c.pn : c.pf;
+    if (!price) continue;
+    const sub = price * q;
+    count += q; cards += sub;
+    rows.push({ c, t, q, sub });
+  }
+  const ship = document.querySelector('input[name="ship"]:checked')?.value || "half";
+  let fee = 0, label = "GS25 반값택배";
+  if (ship === "half") { label = "GS25 반값택배"; fee = cards >= 30000 ? 0 : 2000; }
+  else if (ship === "semi") { label = "준등기"; fee = cards >= 30000 ? 0 : 2000; }
+  else if (ship === "parcel") { label = "일반택배"; fee = cards >= 50000 ? 0 : 4000; }
+  else { label = "직거래"; fee = 0; }
+  return { count, cards, fee, label, final: cards + fee, rows };
+}
+
+function renderBar(){
+  const { count, cards } = totals();
+  $("barCount").textContent = count;
+  $("barTotal").textContent = fmt(cards);
+  $("openCart").disabled = count === 0;
+}
+
+/* ---------- 장바구니 시트 ---------- */
+function renderCart(){
+  const t = totals();
+  const box = $("cartLines");
+  if (!t.rows.length) {
+    box.innerHTML = '<div class="empty" style="padding:22px 6px"><b>아직 담은 카드가 없어요</b>카드의 노말/포일 버튼을 눌러 담아 보세요.</div>';
+  } else {
+    box.innerHTML = t.rows.map(r =>
+      '<div class="line">'
+      + '<div class="ln"><b>' + esc(r.c.n) + '</b><span>' + esc(r.c.c) + ' · ' + (r.t === "N" ? "노말" : "포일") + ' · ' + fmt(r.t === "N" ? r.c.pn : r.c.pf) + '</span></div>'
+      + '<div class="step"><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="-1">−</button><b>' + r.q + '</b><button data-step="' + esc(r.c.id) + '" data-t="' + r.t + '" data-d="1">+</button></div>'
+      + '<div class="sub mono">' + fmt(r.sub) + '</div>'
+      + '</div>').join("");
+    box.querySelectorAll("[data-step]").forEach(b => {
+      b.onclick = () => {
+        const k = pkey(b.dataset.step, b.dataset.t);
+        setQty(b.dataset.step, b.dataset.t, (cart[k] || 0) + Number(b.dataset.d));
+      };
+    });
+  }
+  $("feeHalf").textContent = t.cards >= 30000 ? "무료" : "2,000원";
+  $("feeSemi").textContent = t.cards >= 30000 ? "무료" : "2,000원";
+  $("feeParcel").textContent = t.cards >= 50000 ? "무료" : "4,000원";
+  $("sumCards").textContent = fmt(t.cards);
+  $("sumShip").textContent = t.fee ? fmt(t.fee) : "무료";
+  $("sumFinal").textContent = fmt(t.final);
+  const hint = $("freeHint");
+  if (t.cards >= 50000) hint.textContent = "✅ 반값·준등기·일반택배 모두 무료배송!";
+  else if (t.cards >= 30000) hint.textContent = "✅ 반값·준등기 무료배송 · " + fmt(50000 - t.cards) + " 더 담으면 일반택배도 무료";
+  else if (t.cards > 0) hint.textContent = "💡 " + fmt(30000 - t.cards) + " 더 담으면 반값·준등기 무료배송";
+  else hint.textContent = "";
+  $("orderTextPreview").textContent = orderText();
+}
+
+function orderText(){
+  const t = totals();
+  const lines = ["[리프트바운드 카드 주문서 · 0가보자0]", "작성: " + new Date().toLocaleString("ko-KR"), "--------------------"];
+  t.rows.forEach(r => lines.push("· " + r.c.c + " " + r.c.n + " / " + (r.t === "N" ? "노말" : "포일") + " × " + r.q + " = " + fmt(r.sub)));
+  lines.push("--------------------");
+  lines.push("카드 합계: " + fmt(t.cards));
+  lines.push("수령 방식: " + t.label + " (" + (t.fee ? fmt(t.fee) : "무료") + ")");
+  lines.push("받으실 금액: " + fmt(t.final));
+  return lines.join("\n");
+}
+
+$("openCart").onclick = () => { renderCart(); $("cartSheet").classList.add("open"); };
+$("closeCart").onclick = () => $("cartSheet").classList.remove("open");
+$("cartSheet").addEventListener("click", e => { if (e.target === $("cartSheet")) $("cartSheet").classList.remove("open"); });
+$("shipBox").addEventListener("change", renderCart);
+$("clearBtn").onclick = () => {
+  cart = {}; saveCart();
+  grid.querySelectorAll("[data-add]").forEach(b => b.classList.remove("on"));
+  render(); renderCart();
+  toast("장바구니를 비웠어요");
+};
+
+/* ---------- 주문서 이미지 ---------- */
+$("receiptBtn").onclick = () => {
+  const t = totals();
+  if (!t.rows.length) { toast("담은 카드가 없어요"); return; }
+  const W = 760, rowH = 42, head = 250, H = head + t.rows.length * rowH + 150;
+  const cv = document.createElement("canvas");
+  cv.width = W; cv.height = H;
+  const g = cv.getContext("2d");
+  g.fillStyle = "#fffdf7"; g.fillRect(0, 0, W, H);
+  g.fillStyle = "#16141f"; g.font = "bold 27px 'Black Han Sans', sans-serif";
+  g.fillText("0가보자0 리프트바운드 주문서", 36, 56);
+  g.fillStyle = "#6d6878"; g.font = "15px sans-serif";
+  g.fillText(new Date().toLocaleString("ko-KR"), 36, 86);
+  g.strokeStyle = "#dcd3c2"; g.lineWidth = 2;
+  g.beginPath(); g.moveTo(36, 108); g.lineTo(W - 36, 108); g.stroke();
+  let y = 146;
+  g.font = "16px sans-serif";
+  t.rows.forEach(r => {
+    g.fillStyle = "#16141f";
+    g.fillText(r.c.c + "  " + r.c.n + " / " + (r.t === "N" ? "노말" : "포일") + " × " + r.q, 36, y);
+    g.textAlign = "right"; g.fillText(fmt(r.sub), W - 36, y); g.textAlign = "left";
+    y += rowH;
+  });
+  g.beginPath(); g.moveTo(36, y); g.lineTo(W - 36, y); g.stroke();
+  y += 38; g.fillStyle = "#4b4657"; g.font = "15px sans-serif";
+  g.fillText("카드 합계", 36, y); g.textAlign = "right"; g.fillText(fmt(t.cards), W - 36, y); g.textAlign = "left";
+  y += 30; g.fillText("배송 (" + t.label + ")", 36, y); g.textAlign = "right"; g.fillText(t.fee ? fmt(t.fee) : "무료", W - 36, y); g.textAlign = "left";
+  y += 44; g.fillStyle = "#5b3df5"; g.font = "bold 25px sans-serif";
+  g.fillText("받으실 금액", 36, y); g.textAlign = "right"; g.fillText(fmt(t.final), W - 36, y); g.textAlign = "left";
+  y += 34; g.fillStyle = "#9c97ad"; g.font = "13px sans-serif";
+  g.fillText("0가보자0 · 카카오톡 오픈채팅 open.kakao.com/o/sr3Zvu1i", 36, y);
+
+  const a = document.createElement("a");
+  a.download = "riftbound-order-" + Date.now() + ".png";
+  a.href = cv.toDataURL("image/png");
+  a.click();
+  toast("주문서 이미지를 저장했어요");
+};
+
+/* ---------- 라이트박스 ---------- */
+function openLightbox(src, cap){
+  const img = $("lbImg");
+  img.src = src;
+  img.onerror = () => { img.alt = "이미지를 불러오지 못했어요 (미니앱에서는 카드 그림이 열리지 않아요)"; };
+  $("lbCap").textContent = cap || "";
+  $("lightbox").classList.add("open");
+}
+$("lbClose").onclick = () => $("lightbox").classList.remove("open");
+$("lightbox").onclick = e => { if (e.target.id !== "lbImg") $("lightbox").classList.remove("open"); };
+
+/* ---------- 토스트 ---------- */
+let tT = null;
+function toast(msg){
+  const el = $("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(tT);
+  tT = setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+/* ---------- 시작 ---------- */
+render();
+</script>
+</body>
+</html>

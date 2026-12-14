@@ -1,0 +1,5 @@
+data/site.html
+data/inventory.json
+data/sets.json
+data/cardtext.json
+__pycache__/
